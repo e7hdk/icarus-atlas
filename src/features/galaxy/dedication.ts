@@ -8,9 +8,17 @@ import { TYPE_GLOW, type CharacterType } from '@/types/character';
  *  A dedication changes how a star LOOKS and how its badge reads, never where
  *  it stands: the layout engine does not read this file, so the galaxy's
  *  places, rings and gates are untouched. */
+/** One gift behind a door: a sealed score, and the music it is performed to. */
+export interface DoorGift {
+  /** The sealed gift, under public/. */
+  sealed: string;
+  /** The music the gift is performed to, under public/: the performance keeps its time. */
+  music?: string;
+}
+
 /** A door at the foot of a dedicated star's panel: it leads to a page of its
- *  own, where a sealed gift (src/features/dedication) opens to the one who
- *  knows its answer. The gift ships only as ciphertext. */
+ *  own, where what the door keeps (src/features/dedication) opens to the one
+ *  who knows its answer. A gift ships only as ciphertext. */
 export interface DedicationDoor {
   /** The door's page. */
   route: string;
@@ -18,10 +26,10 @@ export interface DedicationDoor {
   whisper: string;
   /** What the door asks; the answer is a day. */
   prompt: string;
-  /** The sealed gift, under public/. */
-  sealed: string;
-  /** The music the gift is performed to, under public/: the performance keeps its time. */
-  music?: string;
+  /** The gifts behind the door, in the order they were given. One answer
+   *  opens them all: each is sealed under the key of the first
+   *  (scripts/seal-dedication.ts, `--beside`). */
+  gifts: readonly DoorGift[];
   /** The star's world radius on the gift's stage. A performance is written in
    *  the distances of the sky it was scored in, round the star as it then was;
    *  the stage keeps both (the sky at REFERENCE_SPACING), whatever the atlas
@@ -67,8 +75,7 @@ export const DEDICATIONS: Readonly<Record<string, Dedication>> = {
       route: '/talia',
       whisper: 'I am Talia',
       prompt: 'Then tell the sky the day you were born.',
-      sealed: '/dedication/talia.json',
-      music: '/audio/dawn-on-the-lyre.mp3',
+      gifts: [{ sealed: '/dedication/talia.json', music: '/audio/dawn-on-the-lyre.mp3' }, { sealed: '/dedication/talia-2.json', music: '/audio/the-hanging-lyre-note.mp3' }],
       stageSize: 2.4,
     },
   },

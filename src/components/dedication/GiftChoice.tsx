@@ -1,0 +1,107 @@
+'use client';
+
+import type { CSSProperties } from 'react';
+import type { OpenedGift } from '@/features/dedication/gifts';
+import { plainLine } from '@/features/dedication/score';
+import type { Dedication } from '@/features/galaxy/dedication';
+
+const NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+const COUNTS = ['', 'One poem', 'Two poems', 'Three poems', 'Four poems', 'Five poems', 'Six poems', 'Seven poems'];
+
+/** The numeral a door's gift goes by: the gifts carry no titles of their own. */
+export const giftNumeral = (index: number): string => NUMERALS[index] ?? String(index + 1);
+
+const wayClass = 'flex-1 border px-4 py-2.5 text-center font-display text-[10.5px] uppercase tracking-[0.2em] transition-all';
+
+/** The gifts of a door that keeps more than one, over the sky: each by its
+ *  numeral and its first line, as an untitled poem is known, with the two ways
+ *  into it. One the device has not opened yet, where it has opened another, is
+ *  marked new. */
+export function GiftChoice({
+  dedication,
+  gifts,
+  fresh,
+  greeting,
+  onWatch,
+  onRead,
+  onLeave,
+}: {
+  dedication: Dedication;
+  gifts: OpenedGift[];
+  /** The places (OpenedGift.index) of the gifts to mark as new. */
+  fresh: ReadonlySet<number>;
+  greeting?: string;
+  onWatch: (gift: OpenedGift) => void;
+  onRead: (gift: OpenedGift) => void;
+  onLeave: () => void;
+}) {
+  const clip: CSSProperties = { backgroundImage: `linear-gradient(90deg, ${dedication.from}, ${dedication.to})`, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' };
+
+  return (
+    <div className="fixed inset-0 z-40 flex flex-col items-center justify-end overflow-y-auto overscroll-contain px-5 pb-[max(7vh,3.2rem)] pt-20 motion-safe:animate-[gift-rise_1400ms_cubic-bezier(0.2,0.7,0.2,1)_500ms_both]">
+      <div className="pointer-events-none fixed inset-x-0 bottom-0 h-[78vh] bg-gradient-to-t from-cosmos-deep/95 via-cosmos-deep/70 to-transparent" />
+      {/* On a phone the cards reach up to the star: where there is a greeting, it alone stands over them. */}
+      <div className={`relative w-28 shrink-0 items-center gap-2.5 ${greeting ? 'hidden sm:flex' : 'flex'}`} aria-hidden>
+        <span className="h-px flex-1" style={{ background: `linear-gradient(to right, transparent, ${dedication.from}99)` }} />
+        <span className="h-1.5 w-1.5 rotate-45 border" style={{ borderColor: `${dedication.to}cc`, background: `${dedication.from}33`, boxShadow: `0 0 10px ${dedication.color}88` }} />
+        <span className="h-px flex-1" style={{ background: `linear-gradient(to left, transparent, ${dedication.to}99)` }} />
+      </div>
+      <p className={`relative mt-4 font-display text-[10px] uppercase tracking-[0.36em] ${greeting ? 'max-sm:hidden' : ''}`} style={clip}>
+        {COUNTS[gifts.length] ?? `${gifts.length} poems`}
+      </p>
+      {greeting && <p className="relative text-center sm:mt-3 font-body text-[24px] italic text-aether [text-shadow:0_2px_22px_rgba(5,2,15,0.95)]">{greeting}</p>}
+
+      <ol className="relative mt-5 grid w-full max-w-[46rem] gap-3 sm:mt-7 sm:grid-cols-2 sm:gap-4">
+        {gifts.map((gift) => {
+          const { score } = gift;
+          const isNew = fresh.has(gift.index);
+          const minutes = Math.max(1, Math.round(score.end / 60));
+          return (
+            <li
+              key={gift.index}
+              className="flex flex-col border px-5 py-3.5 backdrop-blur-md sm:px-6 sm:py-5"
+              style={{
+                borderColor: `${dedication.color}${isNew ? '8c' : '3d'}`,
+                background: 'rgb(9 5 28 / 0.62)',
+                boxShadow: isNew ? `0 0 34px ${dedication.color}24, inset 0 0 22px ${dedication.color}0f` : undefined,
+              }}
+            >
+              <div className="flex items-baseline justify-between gap-3">
+                <span className="font-display text-[22px] tracking-[0.2em]" style={clip}>
+                  {giftNumeral(gift.index)}
+                </span>
+                {isNew && (
+                  <span className="flex items-center gap-2 font-display text-[9px] uppercase tracking-[0.32em]" style={{ color: dedication.to }}>
+                    <span className="h-1.5 w-1.5 rounded-full motion-safe:animate-pulse" style={{ background: dedication.to, boxShadow: `0 0 9px ${dedication.to}` }} aria-hidden />
+                    New
+                  </span>
+                )}
+              </div>
+              <p className="mt-2 font-body text-[19px] italic leading-snug text-aether/95 sm:min-h-[3.1em]">“{plainLine(score.poem[0])}…”</p>
+              <p className="mt-2 font-display text-[9px] uppercase tracking-[0.26em] text-aether-faint">
+                {score.poem.length} lines · {minutes} min
+              </p>
+              <div className="mt-3.5 flex gap-2.5 sm:mt-4">
+                <button
+                  type="button"
+                  onClick={() => onWatch(gift)}
+                  className={wayClass}
+                  style={{ borderColor: `${dedication.color}73`, color: dedication.color, background: `${dedication.color}14` }}
+                >
+                  Watch
+                </button>
+                <button type="button" onClick={() => onRead(gift)} className={`${wayClass} border-glass-border text-aether-muted hover:border-white/30 hover:text-aether`}>
+                  Read
+                </button>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+
+      <button type="button" onClick={onLeave} className="relative mt-6 shrink-0 font-display text-[10px] uppercase tracking-[0.26em] text-aether-faint transition-colors hover:text-aether">
+        Return to the galaxy
+      </button>
+    </div>
+  );
+}

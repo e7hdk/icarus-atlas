@@ -6,19 +6,40 @@
  *  file the site ships. The passphrase is read from the environment variable
  *  DEDICATION_KEY and is written nowhere.
  *
- *  Run with: pnpm seal-dedication <score module> <out file> */
+ *  A door that keeps several gifts opens them all with one key: every gift
+ *  after the first is sealed `--beside` the first, which gives it the first's
+ *  salt. The passphrase must then open the first gift, or nothing is written.
+ *
+ *  Run with: pnpm seal-dedication <score module> <out file> [--beside <sealed file>] */
 
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { giftSchema, type GiftScore } from '../src/features/dedication/score';
-import { deriveKey, openSealed, sealJson } from '../src/features/dedication/seal';
+import { deriveKey, openSealed, sealJson, type Sealed } from '../src/features/dedication/seal';
+
+/** The key derivation of the seal a new gift is to share its key with, once
+ *  the passphrase has been shown to open that seal. */
+async function derivationBeside(file: string, passphrase: string): Promise<Sealed['kdf']> {
+  const first = JSON.parse(readFileSync(resolve(file), 'utf8')) as Sealed;
+  try {
+    await openSealed<unknown>(first, await deriveKey(passphrase, first.kdf));
+  } catch {
+    throw new Error(`The passphrase does not open ${file}: the gifts of one door are sealed under one passphrase`);
+  }
+  return first.kdf;
+}
 
 async function main(): Promise<void> {
-  const [source, out] = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  const besideAt = args.indexOf('--beside');
+  const beside = besideAt >= 0 ? args.splice(besideAt, 2)[1] : undefined;
+  const [source, out] = args;
   const passphrase = process.env.DEDICATION_KEY;
-  if (!source || !out || !passphrase) {
-    console.error('Usage: pnpm seal-dedication <score module> <out file>, the passphrase in the environment variable DEDICATION_KEY');
+  if (!source || !out || !passphrase || (besideAt >= 0 && !beside)) {
+    console.error(
+      'Usage: pnpm seal-dedication <score module> <out file> [--beside <sealed file>], the passphrase in the environment variable DEDICATION_KEY',
+    );
     process.exit(1);
   }
 
@@ -35,7 +56,7 @@ async function main(): Promise<void> {
     if (note.to < note.from || note.to > gift.poem.length) throw new Error(`Note off the poem: ${note.from}–${note.to}`);
   }
 
-  const sealed = await sealJson(gift, passphrase);
+  const sealed = await sealJson(gift, passphrase, beside ? await derivationBeside(beside, passphrase) : undefined);
   // The proof: the file opens again under the same passphrase, to the same score.
   const again = await openSealed<GiftScore>(sealed, await deriveKey(passphrase, sealed.kdf));
   if (JSON.stringify(again) !== JSON.stringify(gift)) throw new Error('The seal did not open to what it closed');
@@ -44,7 +65,8 @@ async function main(): Promise<void> {
   const text = `${JSON.stringify(sealed)}\n`;
   writeFileSync(out, text);
   const minutes = `${Math.floor(gift.end / 60)}:${String(Math.round(gift.end % 60)).padStart(2, '0')}`;
-  console.log(`Sealed ${gift.poem.length} lines, ${gift.cues.length} cues, ${minutes} → ${out} (${text.length} bytes)`);
+  const shared = beside ? `, under the key of ${beside}` : '';
+  console.log(`Sealed ${gift.poem.length} lines, ${gift.cues.length} cues, ${minutes} → ${out} (${text.length} bytes)${shared}`);
 }
 
 main().catch((error: unknown) => {

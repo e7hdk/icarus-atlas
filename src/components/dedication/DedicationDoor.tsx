@@ -11,11 +11,11 @@ import { discRadiusOf } from '@/components/galaxy/discRadius';
 import { DoorUnavailable } from '@/components/ui/DoorUnavailable';
 import { Link } from '@/components/ui/Link';
 import { ATLAS_FILES } from '@/features/atlas/files';
-import { loadAtlasFile, useAtlasFile } from '@/features/atlas/useAtlasFile';
+import { useAtlasFile } from '@/features/atlas/useAtlasFile';
 import { Director, StageClock, resolveShot, type StagePiece, type StageSky } from '@/features/dedication/director';
+import { forgetKey, keepKey, keptKey, markSeen, openGifts, seenGifts, type DoorRefusal, type OpenedGift } from '@/features/dedication/gifts';
 import { GiftMusic, type MusicRefusal } from '@/features/dedication/music';
-import { giftSchema, type GiftScore } from '@/features/dedication/score';
-import { canUnseal, exportKey, importKey, openSealed, type Sealed } from '@/features/dedication/seal';
+import { canUnseal, exportKey, importKey } from '@/features/dedication/seal';
 import { resetStage, stage } from '@/features/dedication/stage';
 import { useDoorStore } from '@/features/dedication/store';
 import { dedicationOf, type Dedication, type DedicationDoor as DoorConfig } from '@/features/galaxy/dedication';
@@ -23,18 +23,20 @@ import { REFERENCE_SPACING } from '@/features/galaxy/spacing';
 import { useGalaxyStore } from '@/features/galaxy/store';
 import { useGalaxyPositions } from '@/features/galaxy/usePositions';
 import { DoorLock } from './DoorLock';
+import { GiftChoice, giftNumeral } from './GiftChoice';
 import { GiftDoors, GiftLeaf } from './GiftLeaf';
 import { GiftPerformance } from './GiftPerformance';
 import { StagePieces } from './pieces/StagePieces';
 
 /** The page behind a dedicated star's door (src/features/galaxy/dedication.ts).
  *  It is the atlas's own galaxy, hushed round the one star, and over it in turn:
- *  the door's question, the performance of the gift, and the leaf it stays on.
- *  The gift arrives sealed (src/features/dedication/seal.ts) and is opened here,
+ *  the door's question, the performance of a gift, and the leaf it stays on.
+ *  A gift arrives sealed (src/features/dedication/seal.ts) and is opened here,
  *  in the visitor's browser, by the answer; the device then keeps the key, so
- *  the door asks once. */
+ *  the door asks once. A door that keeps several gifts opens them all with
+ *  that one answer, and lets the visitor choose among them (`choosing`). */
 
-type Phase = 'arriving' | 'lock' | 'welcome' | 'playing' | 'ended' | 'reading';
+type Phase = 'arriving' | 'lock' | 'welcome' | 'choosing' | 'playing' | 'ended' | 'reading';
 
 interface Show {
   director: Director;
@@ -46,7 +48,6 @@ interface Show {
 const REST_FLOOR = 0.3;
 const REST_DISTANCE = 30;
 const CENTRE: CameraAim = { right: 0, up: 0 };
-const KEPT = 'icarus-dedication:';
 
 /** Runs the show inside the canvas, a frame at a time, before the stars are drawn. */
 function StageDriver({ show }: { show: RefObject<Show | null> }) {
@@ -92,12 +93,19 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
   const reading = useMemo(() => ({ aim: CENTRE, labels: false, sizes: { [starId]: door.stageSize } }), [starId, door.stageSize]);
   const router = useRouter();
   const [phase, setPhase] = useState<Phase>('arriving');
-  const [gift, setGift] = useState<GiftScore | null>(null);
+  /** What the door keeps, once opened, and the gift now performed or read. */
+  const [gifts, setGifts] = useState<OpenedGift[] | null>(null);
+  const [chosen, setChosen] = useState<OpenedGift | null>(null);
+  /** The sealed files of the gifts this device has opened before. */
+  const [seen, setSeen] = useState<ReadonlySet<string>>(new Set());
+  /** The words for the one who comes back with the door already open. */
+  const [greeting, setGreeting] = useState<string | undefined>(undefined);
   const [risen, setRisen] = useState(false);
   /** The set pieces of the show now running, drawn in the canvas. */
   const [pieces, setPieces] = useState<StagePiece[]>([]);
   const show = useRef<Show | null>(null);
-  const music = useRef<GiftMusic | null>(null);
+  /** Each gift's music, by its place among the door's gifts. */
+  const music = useRef<(GiftMusic | null)[]>([]);
 
   const view = useCallback(
     (): StageSky => ({
@@ -139,28 +147,31 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
     useGalaxyStore.getState().select(null);
     const drawBack = rest(true);
     const rise = window.setTimeout(() => setRisen(true), 80);
-    // The gift's music loads while the door still asks; a visitor who has the
+    // The gifts' music loads while the door still asks; a visitor who has the
     // atlas's music off hears none, and the show keeps its own time.
     const { musicEnabled, musicVolume } = useGalaxyStore.getState();
-    const tune = door.music && musicEnabled ? new GiftMusic(door.music, Math.min(1, musicVolume * 1.8)) : null;
-    music.current = tune;
-    const bless = () => tune?.bless();
+    const tunes = door.gifts.map((entry) => (entry.music && musicEnabled ? new GiftMusic(entry.music, Math.min(1, musicVolume * 1.8)) : null));
+    music.current = tunes;
+    const bless = () => tunes.forEach((tune) => tune?.bless());
     const gestures = ['pointerup', 'touchend', 'click', 'keydown'] as const;
     for (const gesture of gestures) window.addEventListener(gesture, bless, { capture: true });
     let live = true;
     void (async () => {
-      const kept = canUnseal() ? localStorage.getItem(KEPT + starId) : null;
+      const kept = canUnseal() ? keptKey(starId) : null;
       if (kept) {
+        const before = seenGifts(starId, door.gifts);
         try {
-          const sealed = await loadAtlasFile<Sealed>(door.sealed);
-          const opened = giftSchema.parse(await openSealed<unknown>(sealed, await importKey(kept)));
+          const { opened } = await openGifts(door.gifts, () => importKey(kept));
           if (!live) return;
-          setGift(opened);
-          setPhase('welcome');
+          setGifts(opened);
+          setChosen(opened[0]);
+          setSeen(before);
+          setGreeting(`Welcome back, ${opened[0].score.title}.`);
+          setPhase(opened.length > 1 ? 'choosing' : 'welcome');
           return;
-        } catch {
+        } catch (refusal) {
           // A gift sealed anew no longer opens under the old key: ask again.
-          localStorage.removeItem(KEPT + starId);
+          if ((refusal as DoorRefusal) === 'unknown') forgetKey(starId);
         }
       }
       if (live) setPhase('lock');
@@ -170,8 +181,8 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
       window.clearTimeout(drawBack);
       window.clearTimeout(rise);
       for (const gesture of gestures) window.removeEventListener(gesture, bless, { capture: true });
-      tune?.dispose();
-      music.current = null;
+      tunes.forEach((tune) => tune?.dispose());
+      music.current = [];
       show.current = null;
       resetStage();
       const galaxy = useGalaxyStore.getState();
@@ -183,7 +194,7 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
       doorState.setSpoken(-1);
       doorState.setEnded(false);
     };
-  }, [rest, starId, door.sealed, door.music]);
+  }, [rest, starId, door.gifts]);
 
   // The performance reaching its end opens the ways on.
   useEffect(
@@ -220,13 +231,35 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
     );
   }, []);
 
+  /** The gift has been opened on this device: the door stops calling it new. */
+  const note = useCallback(
+    (gift: OpenedGift) => {
+      setSeen((before) => {
+        const sealed = door.gifts[gift.index].sealed;
+        if (before.has(sealed)) return before;
+        const after = new Set(before).add(sealed);
+        markSeen(starId, after);
+        return after;
+      });
+    },
+    [door.gifts, starId],
+  );
+
   const begin = useCallback(
-    (score: GiftScore) => {
+    (gift: OpenedGift) => {
+      const { score } = gift;
       const clock = new StageClock(score.end);
       clock.playing = true;
       const director = new Director(score, view(), { lit: [starId], floor: REST_FLOOR });
-      const current: Show = { director, clock, music: music.current };
+      // One gift's music at a time: another's, left sounding, is stilled.
+      music.current.forEach((tune, index) => {
+        if (index !== gift.index) tune?.pause();
+      });
+      const current: Show = { director, clock, music: music.current[gift.index] ?? null };
       show.current = current;
+      setChosen(gift);
+      setGreeting(undefined);
+      note(gift);
       setPieces(director.pieces);
       strike(current);
       // A handle for automated checks, as the galaxy keeps one: the running show's clock.
@@ -237,19 +270,38 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
       doorState.setPlaying(true);
       setPhase('playing');
     },
-    [view, starId, strike],
+    [view, starId, strike, note],
   );
 
   const open = useCallback(
-    (score: GiftScore, key: CryptoKey) => {
+    (opened: OpenedGift[], key: CryptoKey) => {
+      // The record of what was opened here begins with the key: a device that
+      // keeps a key and no record is one from before the door kept any.
+      const before = seenGifts(starId, door.gifts);
       exportKey(key).then(
-        (raw) => localStorage.setItem(KEPT + starId, raw),
+        (raw) => {
+          keepKey(starId, raw);
+          markSeen(starId, before);
+        },
         () => {},
       );
-      setGift(score);
-      begin(score);
+      setGifts(opened);
+      setSeen(before);
+      // A door with one gift begins it the moment it opens; one with more lets it be chosen.
+      if (opened.length === 1) begin(opened[0]);
+      else setPhase('choosing');
     },
-    [begin, starId],
+    [begin, starId, door.gifts],
+  );
+
+  const read = useCallback(
+    (gift: OpenedGift) => {
+      setChosen(gift);
+      setGreeting(undefined);
+      note(gift);
+      setPhase('reading');
+    },
+    [note],
   );
 
   const toggle = useCallback(() => {
@@ -290,7 +342,28 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
     setPhase('ended');
   }, [rest]);
 
+  /** Back to the door's gifts, the sky at rest behind them. */
+  const choose = useCallback(() => {
+    show.current?.music?.stop();
+    show.current = null;
+    setPieces([]);
+    useDoorStore.getState().setPlaying(false);
+    rest(false);
+    setPhase('choosing');
+  }, [rest]);
+
   const leave = useCallback(() => router.push(`/?fly=${starId}`), [router, starId]);
+
+  const gift = chosen?.score ?? null;
+  const several = gifts !== null && gifts.length > 1;
+  const others = !several ? undefined : gifts.length === 2 ? 'The other poem' : 'The other poems';
+  /** New: a gift not yet opened on a device that has opened another. */
+  const fresh = useMemo(() => {
+    const places = new Set<number>();
+    if (seen.size === 0 || !gifts) return places;
+    for (const entry of gifts) if (!seen.has(door.gifts[entry.index].sealed)) places.add(entry.index);
+    return places;
+  }, [seen, gifts, door.gifts]);
 
   return (
     <div className="fixed inset-0 bg-cosmos-deep">
@@ -302,7 +375,7 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
         </GalaxyCanvas>
       </div>
 
-      {(phase === 'lock' || phase === 'welcome') && (
+      {(phase === 'lock' || phase === 'welcome' || phase === 'choosing') && (
         <Link
           href={`/?fly=${starId}`}
           className="fixed left-4 top-[max(0.9rem,env(safe-area-inset-top))] z-50 font-display text-[10px] uppercase tracking-[0.26em] text-aether-faint transition-colors hover:text-aether sm:left-6"
@@ -311,14 +384,28 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
         </Link>
       )}
       {phase === 'lock' && <DoorLock dedication={dedication} door={door} onOpen={open} />}
-      {phase === 'welcome' && gift && (
-        <GiftDoors dedication={dedication} greeting={`Welcome back, ${gift.title}.`} onWatch={() => begin(gift)} onRead={() => setPhase('reading')} onLeave={leave} />
+      {phase === 'welcome' && chosen && (
+        <GiftDoors dedication={dedication} greeting={greeting} onWatch={() => begin(chosen)} onRead={() => read(chosen)} onLeave={leave} />
       )}
+      {phase === 'choosing' && gifts && <GiftChoice dedication={dedication} gifts={gifts} fresh={fresh} greeting={greeting} onWatch={begin} onRead={read} onLeave={leave} />}
       {phase === 'playing' && gift && (
         <GiftPerformance gift={gift} dedication={dedication} characters={sky.characters} onToggle={toggle} onStep={step} onLeave={fold} />
       )}
-      {phase === 'ended' && gift && <GiftDoors dedication={dedication} onWatch={() => begin(gift)} onRead={() => setPhase('reading')} onLeave={leave} />}
-      {phase === 'reading' && gift && <GiftLeaf gift={gift} dedication={dedication} characters={sky.characters} onWatch={() => begin(gift)} onLeave={leave} />}
+      {phase === 'ended' && chosen && (
+        <GiftDoors dedication={dedication} others={others} onWatch={() => begin(chosen)} onRead={() => read(chosen)} onOthers={choose} onLeave={leave} />
+      )}
+      {phase === 'reading' && chosen && gift && (
+        <GiftLeaf
+          gift={gift}
+          dedication={dedication}
+          characters={sky.characters}
+          numeral={several ? giftNumeral(chosen.index) : undefined}
+          others={others}
+          onWatch={() => begin(chosen)}
+          onOthers={choose}
+          onLeave={leave}
+        />
+      )}
     </div>
   );
 }

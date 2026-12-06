@@ -63,10 +63,19 @@ export async function openSealed<T>(sealed: Sealed, key: CryptoKey): Promise<T> 
   return JSON.parse(decoder.decode(plain)) as T;
 }
 
-export async function sealJson(value: unknown, passphrase: string, iterations = SEAL_ITERATIONS): Promise<Sealed> {
-  const salt = crypto.getRandomValues(new Uint8Array(new ArrayBuffer(16)));
+/** Seals `value` under the passphrase. `beside` is the key derivation of a seal
+ *  already closed under the same passphrase: given it, the new seal takes the
+ *  same salt, and so the same key opens both (a door that keeps several gifts
+ *  asks its question once, and a device that kept the key for one has it for
+ *  all). Each seal still has an initialisation vector of its own. */
+export async function sealJson(value: unknown, passphrase: string, beside?: Sealed['kdf']): Promise<Sealed> {
   const iv = crypto.getRandomValues(new Uint8Array(new ArrayBuffer(12)));
-  const kdf: Sealed['kdf'] = { name: 'PBKDF2', hash: 'SHA-256', iterations, salt: toBase64(salt) };
+  const kdf: Sealed['kdf'] = beside ?? {
+    name: 'PBKDF2',
+    hash: 'SHA-256',
+    iterations: SEAL_ITERATIONS,
+    salt: toBase64(crypto.getRandomValues(new Uint8Array(new ArrayBuffer(16)))),
+  };
   const key = await deriveKey(passphrase, kdf);
   const data = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, encoder.encode(JSON.stringify(value)));
   return { v: 1, kdf, iv: toBase64(iv), data: toBase64(new Uint8Array(data)) };

@@ -1,10 +1,9 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { loadAtlasFile } from '@/features/atlas/useAtlasFile';
 import type { Dedication, DedicationDoor } from '@/features/galaxy/dedication';
-import { giftSchema, type GiftScore } from '@/features/dedication/score';
-import { canUnseal, dayPassphrase, deriveKey, openSealed, type Sealed } from '@/features/dedication/seal';
+import { openGifts, type DoorRefusal, type OpenedGift } from '@/features/dedication/gifts';
+import { canUnseal, dayPassphrase, deriveKey } from '@/features/dedication/seal';
 
 type Hearing = 'idle' | 'listening' | 'unknown' | 'insecure' | 'unreachable';
 
@@ -18,8 +17,8 @@ const SAID: Record<Exclude<Hearing, 'idle'>, string> = {
 const digits = (value: string, length: number) => value.replace(/\D/g, '').slice(0, length);
 
 /** The door's question. Its answer is a day, given as three numbers; the day
- *  is never compared with anything kept here. It is turned into a key, and the
- *  sealed gift either opens under that key or does not. */
+ *  is never compared with anything kept here. It is turned into a key, and
+ *  what the door keeps either opens under that key or does not. */
 export function DoorLock({
   dedication,
   door,
@@ -27,7 +26,7 @@ export function DoorLock({
 }: {
   dedication: Dedication;
   door: DedicationDoor;
-  onOpen: (gift: GiftScore, key: CryptoKey) => void;
+  onOpen: (gifts: OpenedGift[], key: CryptoKey) => void;
 }) {
   const [day, setDay] = useState('');
   const [month, setMonth] = useState('');
@@ -44,20 +43,13 @@ export function DoorLock({
       return;
     }
     setHearing('listening');
-    let sealed: Sealed;
     try {
-      sealed = await loadAtlasFile<Sealed>(door.sealed);
-    } catch {
-      setHearing('unreachable');
-      return;
+      const { opened, key } = await openGifts(door.gifts, (kdf) => deriveKey(dayPassphrase(Number(day), Number(month), Number(year)), kdf));
+      onOpen(opened, key);
+    } catch (refusal) {
+      setHearing((refusal as DoorRefusal) === 'unreachable' ? 'unreachable' : 'unknown');
     }
-    try {
-      const key = await deriveKey(dayPassphrase(Number(day), Number(month), Number(year)), sealed.kdf);
-      onOpen(giftSchema.parse(await openSealed<unknown>(sealed, key)), key);
-    } catch {
-      setHearing('unknown');
-    }
-  }, [day, month, year, door.sealed, onOpen]);
+  }, [day, month, year, door.gifts, onOpen]);
 
   // The last digit of the year is the asking: no button stands between.
   useEffect(() => {
