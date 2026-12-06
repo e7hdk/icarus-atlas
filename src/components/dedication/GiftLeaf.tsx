@@ -17,13 +17,21 @@ export function GiftLeaf({
   gift,
   dedication,
   characters,
+  numeral,
+  others,
   onWatch,
+  onOthers,
   onLeave,
 }: {
   gift: GiftScore;
   dedication: Dedication;
   characters: SkyCharacter[];
+  /** The gift's numeral, where the door keeps more than one. */
+  numeral?: string;
+  /** The way to the door's other gifts, and what it is called. */
+  others?: string;
   onWatch: () => void;
+  onOthers?: () => void;
   onLeave: () => void;
 }) {
   const types = useMemo(() => new Map<string, CharacterType>(characters.map((character) => [character.id, character.type])), [characters]);
@@ -55,6 +63,7 @@ export function GiftLeaf({
           <h1 className="mt-5 font-display text-[30px] tracking-[0.3em] sm:text-[38px]" style={{ ...clip, paddingLeft: '0.3em' }}>
             {gift.title.toUpperCase()}
           </h1>
+          {numeral && <p className="mt-3 font-display text-[12px] tracking-[0.34em] text-aether-faint">{numeral}</p>}
         </header>
 
         <ol className="gift-poem">
@@ -106,6 +115,11 @@ export function GiftLeaf({
           >
             Watch it again
           </button>
+          {others && onOthers && (
+            <button type="button" onClick={onOthers} className={`${doorClass} border-glass-border text-aether-muted hover:border-white/30 hover:text-aether`}>
+              {others}
+            </button>
+          )}
           <button type="button" onClick={onLeave} className={`${doorClass} border-glass-border text-aether-muted hover:border-white/30 hover:text-aether`}>
             Return to the galaxy
           </button>
@@ -120,14 +134,19 @@ export function GiftLeaf({
 export function GiftDoors({
   dedication,
   greeting,
+  others,
   onWatch,
   onRead,
+  onOthers,
   onLeave,
 }: {
   dedication: Dedication;
   greeting?: string;
+  /** The way to the door's other gifts, and what it is called. */
+  others?: string;
   onWatch: () => void;
   onRead: () => void;
+  onOthers?: () => void;
   onLeave: () => void;
 }) {
   return (
@@ -142,7 +161,19 @@ export function GiftDoors({
           {greeting ? 'Watch it' : 'Watch it again'}
         </button>
       </div>
-      <button type="button" onClick={onLeave} className="relative mt-6 font-display text-[10px] uppercase tracking-[0.26em] text-aether-faint transition-colors hover:text-aether">
+      {others && onOthers && (
+        <button
+          type="button"
+          onClick={onOthers}
+          className="relative mt-6 flex items-center gap-3 font-display text-[10.5px] uppercase tracking-[0.26em] opacity-90 transition-opacity hover:opacity-100"
+          style={{ color: dedication.color }}
+        >
+          <span className="h-px w-6" style={{ background: `linear-gradient(to right, transparent, ${dedication.from}bb)` }} aria-hidden />
+          {others}
+          <span className="h-px w-6" style={{ background: `linear-gradient(to left, transparent, ${dedication.to}bb)` }} aria-hidden />
+        </button>
+      )}
+      <button type="button" onClick={onLeave} className={`relative ${others && onOthers ? 'mt-5' : 'mt-6'} font-display text-[10px] uppercase tracking-[0.26em] text-aether-faint transition-colors hover:text-aether`}>
         Return to the galaxy
       </button>
     </div>

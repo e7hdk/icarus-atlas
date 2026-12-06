@@ -14,6 +14,14 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.9.2',
+    codename: 'A Second Gift',
+    date: '2026-12-06',
+    lines: [
+      'The door in the star now keeps two gifts. The one answer opens both, and a device that has been through the door before is not asked again: it is shown which is new. Each may be watched as the sky performs it, or read on its leaf.',
+    ],
+  },
+  {
     version: '0.9.1',
     codename: 'The Wide Cosmos',
     date: '2026-11-27',
