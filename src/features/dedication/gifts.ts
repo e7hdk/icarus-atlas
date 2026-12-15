@@ -54,6 +54,17 @@ export async function openGifts(
   return { opened, key };
 }
 
+/** The gifts of a door that are open to all, in the clear: no key is asked.
+ *  Rejects with 'unreachable' when one cannot be fetched or read. */
+export async function openPublic(gifts: readonly DoorGift[]): Promise<OpenedGift[]> {
+  const open = gifts.flatMap((gift, index) => (gift.open ? [{ index, href: gift.open }] : []));
+  try {
+    return await Promise.all(open.map(async ({ index, href }) => ({ index, score: giftSchema.parse(await loadAtlasFile<unknown>(href)) })));
+  } catch {
+    throw 'unreachable' satisfies DoorRefusal;
+  }
+}
+
 /** What a device remembers of a door: the key that opened it, and which of
  *  its gifts have been opened there. */
 const KEPT = 'icarus-dedication:';

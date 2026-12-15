@@ -10,7 +10,12 @@
  *  after the first is sealed `--beside` the first, which gives it the first's
  *  salt. The passphrase must then open the first gift, or nothing is written.
  *
- *  Run with: pnpm seal-dedication <score module> <out file> [--beside <sealed file>] */
+ *  A gift its giver has made public is written once more beside its seal, in
+ *  the clear (`--open`): checked as a sealed one is, and read by anyone who
+ *  comes to the door (DoorGift.open). It asks for no passphrase. Only a gift
+ *  its giver has said may be read by all is ever written so.
+ *
+ *  Run with: pnpm seal-dedication <score module> <out file> [--beside <sealed file> | --open] */
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -34,11 +39,13 @@ async function main(): Promise<void> {
   const args = process.argv.slice(2);
   const besideAt = args.indexOf('--beside');
   const beside = besideAt >= 0 ? args.splice(besideAt, 2)[1] : undefined;
+  const openAt = args.indexOf('--open');
+  const inTheClear = openAt >= 0 && args.splice(openAt, 1).length === 1;
   const [source, out] = args;
   const passphrase = process.env.DEDICATION_KEY;
-  if (!source || !out || !passphrase || (besideAt >= 0 && !beside)) {
+  if (!source || !out || (!passphrase && !inTheClear) || (besideAt >= 0 && !beside) || (inTheClear && besideAt >= 0)) {
     console.error(
-      'Usage: pnpm seal-dedication <score module> <out file> [--beside <sealed file>], the passphrase in the environment variable DEDICATION_KEY',
+      'Usage: pnpm seal-dedication <score module> <out file> [--beside <sealed file> | --open], the passphrase in the environment variable DEDICATION_KEY (none with --open)',
     );
     process.exit(1);
   }
@@ -56,6 +63,15 @@ async function main(): Promise<void> {
     if (note.to < note.from || note.to > gift.poem.length) throw new Error(`Note off the poem: ${note.from}–${note.to}`);
   }
 
+  const minutes = `${Math.floor(gift.end / 60)}:${String(Math.round(gift.end % 60)).padStart(2, '0')}`;
+  if (inTheClear) {
+    mkdirSync(dirname(resolve(out)), { recursive: true });
+    const text = `${JSON.stringify(gift)}\n`;
+    writeFileSync(out, text);
+    console.log(`Wrote ${gift.poem.length} lines, ${gift.cues.length} cues, ${minutes} in the clear → ${out} (${text.length} bytes)`);
+    return;
+  }
+  if (!passphrase) return;
   const sealed = await sealJson(gift, passphrase, beside ? await derivationBeside(beside, passphrase) : undefined);
   // The proof: the file opens again under the same passphrase, to the same score.
   const again = await openSealed<GiftScore>(sealed, await deriveKey(passphrase, sealed.kdf));
@@ -64,7 +80,6 @@ async function main(): Promise<void> {
   mkdirSync(dirname(resolve(out)), { recursive: true });
   const text = `${JSON.stringify(sealed)}\n`;
   writeFileSync(out, text);
-  const minutes = `${Math.floor(gift.end / 60)}:${String(Math.round(gift.end % 60)).padStart(2, '0')}`;
   const shared = beside ? `, under the key of ${beside}` : '';
   console.log(`Sealed ${gift.poem.length} lines, ${gift.cues.length} cues, ${minutes} → ${out} (${text.length} bytes)${shared}`);
 }
