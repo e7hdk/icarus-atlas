@@ -13,6 +13,9 @@ export function DedicationWhisper({ id, dive = false, className = '' }: { id: st
   const dedication = dedicationOf(id);
   const door = dedication?.door;
   if (!dedication || !door) return null;
+  // Once a gift is open to all, the panel invites everyone; the whisper then
+  // waits on the sealed gift's card.
+  const words = door.invitation && door.gifts.some((gift) => gift.open) ? door.invitation : door.whisper;
 
   const enter = () => {
     if (!dive) {
@@ -32,7 +35,7 @@ export function DedicationWhisper({ id, dive = false, className = '' }: { id: st
       style={{ color: dedication.color }}
     >
       <span className="h-px w-7" style={{ background: `linear-gradient(to right, transparent, ${dedication.from}bb)` }} aria-hidden />
-      <span style={{ textShadow: `0 0 12px ${dedication.color}66` }}>{door.whisper}</span>
+      <span style={{ textShadow: `0 0 12px ${dedication.color}66` }}>{words}</span>
       <span className="h-px w-7" style={{ background: `linear-gradient(to left, transparent, ${dedication.to}bb)` }} aria-hidden />
     </button>
   );

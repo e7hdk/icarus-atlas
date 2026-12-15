@@ -14,6 +14,14 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.9.3',
+    codename: 'The Poem Unsealed',
+    date: '2026-12-15',
+    lines: [
+      'The first of the two poems behind the door in the star is sealed no longer: its giver has opened it to all. Whoever comes to Thalia’s door may watch the sky perform it, or read it on its leaf. The second stays sealed, and opens still only to her answer.',
+    ],
+  },
+  {
     version: '0.9.2',
     codename: 'A Second Gift',
     date: '2026-12-06',

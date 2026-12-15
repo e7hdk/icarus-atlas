@@ -12,18 +12,29 @@ import { TYPE_GLOW, type CharacterType } from '@/types/character';
 export interface DoorGift {
   /** The sealed gift, under public/. */
   sealed: string;
+  /** The same gift in the clear, under public/, once its giver has made it
+   *  public: anyone who comes to the door may watch and read it. The sealed
+   *  copy stays, for the first gift is the door's proof of its answer and the
+   *  later ones share its key. */
+  open?: string;
   /** The music the gift is performed to, under public/: the performance keeps its time. */
   music?: string;
 }
 
 /** A door at the foot of a dedicated star's panel: it leads to a page of its
  *  own, where what the door keeps (src/features/dedication) opens to the one
- *  who knows its answer. A gift ships only as ciphertext. */
+ *  who knows its answer. A gift ships as ciphertext, unless its giver has
+ *  made it public (`DoorGift.open`). */
 export interface DedicationDoor {
   /** The door's page. */
   route: string;
-  /** The words at the foot of the panel that lead there. */
+  /** The words that lead to the door's question: at the foot of the panel
+   *  while every gift is sealed, and on a sealed gift's card once one is open. */
   whisper: string;
+  /** The words at the foot of the panel once a gift is open to all. */
+  invitation?: string;
+  /** What a sealed gift's card says to one who has not opened the door. */
+  kept?: string;
   /** What the door asks; the answer is a day. */
   prompt: string;
   /** The gifts behind the door, in the order they were given. One answer
@@ -74,8 +85,13 @@ export const DEDICATIONS: Readonly<Record<string, Dedication>> = {
     door: {
       route: '/talia',
       whisper: 'I am Talia',
+      invitation: 'The poems written for her',
+      kept: 'It opens to her alone.',
       prompt: 'Then tell the sky the day you were born.',
-      gifts: [{ sealed: '/dedication/talia.json', music: '/audio/dawn-on-the-lyre.mp3' }, { sealed: '/dedication/talia-2.json', music: '/audio/the-hanging-lyre-note.mp3' }],
+      gifts: [
+        { sealed: '/dedication/talia.json', open: '/dedication/talia.open.json', music: '/audio/dawn-on-the-lyre.mp3' },
+        { sealed: '/dedication/talia-2.json', music: '/audio/the-hanging-lyre-note.mp3' },
+      ],
       stageSize: 2.4,
     },
   },

@@ -23,10 +23,13 @@ export function DoorLock({
   dedication,
   door,
   onOpen,
+  onBack,
 }: {
   dedication: Dedication;
   door: DedicationDoor;
   onOpen: (gifts: OpenedGift[], key: CryptoKey) => void;
+  /** Back to the gifts that are open to all, where the door has any. */
+  onBack?: () => void;
 }) {
   const [day, setDay] = useState('');
   const [month, setMonth] = useState('');
@@ -147,6 +150,11 @@ export function DoorLock({
           Open
         </button>
       </form>
+      {onBack && (
+        <button type="button" onClick={onBack} className="relative mt-3 font-display text-[10px] uppercase tracking-[0.26em] text-aether-faint transition-colors hover:text-aether">
+          Back to the poems
+        </button>
+      )}
     </div>
   );
 }
