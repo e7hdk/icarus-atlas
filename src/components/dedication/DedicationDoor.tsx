@@ -50,6 +50,10 @@ interface Show {
 const REST_FLOOR = 0.3;
 const REST_DISTANCE = 30;
 const CENTRE: CameraAim = { right: 0, up: 0 };
+/** How loud a gift's music plays: the level it was scored at (the atlas's
+ *  default music volume, raised as a show's own track is). The door keeps it
+ *  whatever the atlas's music switch and slider say elsewhere. */
+const GIFT_VOLUME = 0.81;
 
 /** Runs the show inside the canvas, a frame at a time, before the stars are drawn. */
 function StageDriver({ show }: { show: RefObject<Show | null> }) {
@@ -110,15 +114,15 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
   const music = useRef<(GiftMusic | null | undefined)[]>([]);
 
   /** A gift's music, made the first time the gift may be played: a sealed
-   *  gift's track is not fetched for one who cannot open it. A visitor who
-   *  has the atlas's music off hears none, and the show keeps its own time. */
+   *  gift's track is not fetched for one who cannot open it. The music is part
+   *  of the gift: it plays even for a visitor who has turned the atlas's
+   *  ambient music off, which governs the atlas's own score and nothing here. */
   const tuneFor = useCallback(
     (index: number): GiftMusic | null => {
       const made = music.current[index];
       if (made !== undefined) return made;
       const track = door.gifts[index]?.music;
-      const { musicEnabled, musicVolume } = useGalaxyStore.getState();
-      const tune = track && musicEnabled ? new GiftMusic(track, Math.min(1, musicVolume * 1.8)) : null;
+      const tune = track ? new GiftMusic(track, GIFT_VOLUME) : null;
       music.current[index] = tune;
       return tune;
     },

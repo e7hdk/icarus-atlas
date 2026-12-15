@@ -14,6 +14,14 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.9.4',
+    codename: 'The Lyre Kept',
+    date: '2026-12-15',
+    lines: [
+      'Behind the door in the star the poems are always performed with their music: it is part of the gift. The atlas’s ambient music, switched off in its panel, still falls silent everywhere else.',
+    ],
+  },
+  {
     version: '0.9.3',
     codename: 'The Poem Unsealed',
     date: '2026-12-15',
