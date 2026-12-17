@@ -9,9 +9,9 @@
   "cluster": "olympian-band",
   "summary": [
     {
-      "text": "King of the gods and lord of the broad sky, youngest child of Cronus and Rhea, who escaped his father's devouring belly by the trick of a swaddled stone, cast the Titans into Tartarus, and rules gods and men from Olympus as wielder of the thunderbolt and keeper of justice, oaths and the stranger's right.",
+      "text": "King of the gods and lord of the broad sky, son of Cronus and Rhea — their youngest child in Hesiod and Apollodorus, but in Homer the elder-born brother of Poseidon. He escaped his father's devouring belly by the trick of a swaddled stone, as Hesiod, Apollodorus and Hyginus tell, cast the Titans into Tartarus, and rules gods and men from Olympus as wielder of the thunderbolt and keeper of justice, oaths and the stranger's right.",
       "sources": ["hesiod", "homer", "apollodorus", "ovid", "hyginus"],
-      "citation": "Theogony 453–506, 881–885; Iliad 15.187–193; Bibliotheca 1.1.5–1.2.1"
+      "citation": "Theogony 453–506, 881–885; Iliad 13.355, 15.165–166, 15.187–193; Bibliotheca 1.1.5–1.2.1; Fabulae 139"
     }
   ],
   "story": [
@@ -45,14 +45,21 @@
       "topic": "athena-parentage"
     },
     {
-      "text": "When the wickedness of the Bronze Age reached its height, Zeus descended to earth in mortal guise to test the hearts of men. In Arcadia, the tyrant Lycaon scoffed at his divinity and served him human flesh at a banquet. In terrible wrath, Zeus overturned the table, struck the house with a thunderbolt, and transformed Lycaon into a howling wolf.",
-      "sources": ["ovid", "apollodorus"],
-      "citation": "Metamorphoses 1.209-243; Bibliotheca 3.8.1"
+      "text": "Zeus came down to earth in mortal guise to put the impiety of men to the proof, and in Arcadia the tellers part ways. Ovid's Lycaon, tyrant of Arcadia, mocked the prayers offered to the god, plotted to kill him in his sleep to test whether he were mortal, and, not content with that, served him the flesh of a Molossian hostage; Jove brought the house down upon its gods with avenging fire, and Lycaon fled into the silent fields and became a wolf. In Apollodorus it was Lycaon's sons who, at the instigation of Maenalus, set a native child's flesh before the god; Zeus in disgust upset the table at the place still called Trapezus and blasted Lycaon and his sons with thunderbolts, all but Nyctimus. Hyginus keeps the overturned table and the thunderbolt for the sons, and changes Lycaon himself into a wolf.",
+      "sources": ["ovid", "apollodorus", "hyginus"],
+      "citation": "Metamorphoses 1.209–243; Bibliotheca 3.8.1; Fabulae 176"
     },
     {
-      "text": "Still unsatisfied that mankind could be saved, Zeus unleashed a great deluge to drown the earth, commanding Poseidon to shatter the shores and the rivers to overflow. Only Deucalion and Pyrrha, forewarned by Prometheus, survived in a wooden chest. When the waters receded, Zeus pitied them and sent Hermes to grant them a single wish, through which they repopulated the earth by throwing stones over their shoulders.",
+      "text": "Then Zeus resolved to destroy the race of men by flood. In Ovid he loosed the rain-bearing South Wind, and his sea-blue brother Poseidon joined him, unleashing the rivers and striking the earth with his trident, until all was sea and only Deucalion and his wife, carried in a small boat to Parnassus, were left of so many thousands. Apollodorus makes it the destruction of the men of the Bronze Age: Deucalion, on Prometheus' advice, built a chest and drifted in it with Pyrrha nine days and nights to Parnassus, while all men perished except a few who fled to the high mountains.",
       "sources": ["ovid", "apollodorus"],
-      "citation": "Metamorphoses 1.260-415; Bibliotheca 1.7.2"
+      "citation": "Metamorphoses 1.260–329; Bibliotheca 1.7.2",
+      "topic": "flood-survivors"
+    },
+    {
+      "text": "When the waters fell, Ovid's pair sought counsel at the shrine of Themis, whose oracle bade them throw behind them the bones of their great mother; in Apollodorus Zeus sent Hermes to grant Deucalion whatever he would choose, and he chose men. Either way the stones they threw behind them became men and women.",
+      "sources": ["ovid", "apollodorus"],
+      "citation": "Metamorphoses 1.348–415; Bibliotheca 1.7.2",
+      "topic": "flood-repopulation"
     }
   ]
 }

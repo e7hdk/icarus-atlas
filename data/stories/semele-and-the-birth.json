@@ -54,12 +54,13 @@
     },
     {
       "title": "Sewn in the thigh",
-      "text": "Zeus snatched the six-month abortive child from the fire and sewed it in his thigh. When the appointed time came, he brought forth Dionysus on fragrant Mount Nysa — the god whom Hermes had carried from the womb according to some accounts. Hyginus places the thigh-sewing at Fabulae 179: the king of gods became both father and mother until the child could be born a second time.",
+      "text": "Zeus snatched the six-month abortive child from the fire and sewed it in his thigh. When the proper time came, he undid the stitches and gave birth to Dionysus, and entrusted him to Hermes. Ovid tells the thigh too: the unfinished infant was torn from his mother's womb and sewn into his father's thigh to fill out his mother's months. Hyginus has no thigh: Liber was born from Semele's womb, and Mercury snatched him from the fire and gave him to Nysus to be reared.",
       "sources": [
         "apollodorus",
+        "ovid",
         "hyginus"
       ],
-      "citation": "Apollod. 3.4.3; Hyg. Fab. 179"
+      "citation": "Apollod. 3.4.3; Ov. Met. 3.310–312; Hyg. Fab. 179"
     },
     {
       "title": "The one with two mothers",
@@ -107,7 +108,7 @@
     {
       "id": "hermes",
       "name": "Hermes",
-      "role": "He who snatched the infant from the womb in some accounts"
+      "role": "He to whom Zeus entrusted the newborn god, or in Hyginus who snatched him from the fire"
     }
   ],
   "places": [
@@ -118,7 +119,7 @@
     },
     {
       "name": "Mount Nysa",
-      "role": "Where Zeus brought forth Dionysus at term",
+      "role": "Where the nymphs reared the young god",
       "featureId": "mount-nysa"
     }
   ],

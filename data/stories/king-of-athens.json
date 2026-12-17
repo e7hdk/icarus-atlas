@@ -12,21 +12,21 @@
       "pausanias",
       "homer"
     ],
-    "citation": "Apollod. 3.5.9, 3.7.1, Epit. 1.11; Paus. 1.39.4; Hom. Il. 1.265"
+    "citation": "Apollod. 3.5.9, 3.7.1, Epit. 1.11; Paus. 1.22.3, 8.2.1; Hom. Il. 1.265"
   },
   "chapters": [
     {
       "title": "The synoecism",
-      "text": "King of Athens after his father, Theseus abolished the separate councils of the demes and created one council hall and one magistracy for the united people — the synoecism that made Attica a single city under the acropolis. He instituted the Panathenaea and divided the citizens into Eupatridae, Geomori, and Demiurgi, though the three orders were later abolished.",
+      "text": "King of Athens after his father, Theseus killed the fifty sons of Pallas and all who would oppose him, and took the whole government to himself. Pausanias says he united the many Athenian parishes into one state — the synoecism of Attica — and that the old Athenian festival took the name Panathenaea in his time, when the whole people kept it gathered together in a single city.",
       "sources": [
         "apollodorus",
         "pausanias"
       ],
-      "citation": "Apollod. Epit. 1.11; Paus. 1.39.4"
+      "citation": "Apollod. Epit. 1.11; Paus. 1.22.3, 8.2.1"
     },
     {
       "title": "The Argive dead",
-      "text": "When the Seven against Thebes had fallen and Creon forbade burial to Polynices and the Argive champions, Adrastus came as a suppliant to Athens. Theseus mustered an army, took Thebes, and gave back the dead to their kin for funeral rites — the deed for which the Athenians long boasted that their city alone among the Greeks dared to do justice to the fallen.",
+      "text": "When the Seven against Thebes had fallen and Creon forbade burial to Polynices and the Argive champions, Adrastus came as a suppliant to Athens. Theseus mustered an army, took Thebes, and gave back the dead to their kin for funeral rites.",
       "sources": [
         "apollodorus"
       ],
@@ -34,13 +34,14 @@
     },
     {
       "title": "Oedipus at Colonus",
-      "text": "Blinded Oedipus came with Antigone to the precinct of the Eumenides at Colonus in Attica, and Theseus received the suppliant Labdacid. The full tale of the blind king's last hour belongs to the Theban cycle — Homer remembers funeral games at Thebes, Apollodorus and Pausanias the death at Colonus — but every telling agrees that the Athenian hero sheltered the exile and earned his blessing before the curse passed to the next generation.",
+      "text": "Blinded Oedipus came with Antigone to the precinct of the Eumenides at Colonus in Attica, sat there as a suppliant, and was kindly received by Theseus. The full tale of the blind king's last hour belongs to the Theban cycle, and the tellers part over it: Apollodorus has him die at Colonus not long afterwards; Homer remembers funeral games at Thebes when Oedipus had fallen; and Pausanias, who found that the bones in his monument by the Hill of Ares were brought from Thebes, says Homer keeps him from believing Sophocles' account of the death.",
       "sources": [
         "apollodorus",
         "homer",
         "pausanias"
       ],
-      "citation": "Apollod. 3.5.9; Hom. Il. 23.677–680; Paus. 1.28.7"
+      "citation": "Apollod. 3.5.9; Hom. Il. 23.677–680; Paus. 1.28.6–7",
+      "topic": "oedipus-death-place"
     }
   ],
   "cast": [
@@ -88,7 +89,7 @@
     },
     {
       "name": "Colonus",
-      "role": "Attic deme where Oedipus died",
+      "role": "Attic deme where Oedipus came as a suppliant",
       "id": "colonus-athens"
     }
   ],
@@ -101,7 +102,7 @@
     {
       "source": "pausanias",
       "work": "Description of Greece",
-      "citation": "1.28.7, 1.39.4"
+      "citation": "1.22.3, 1.28.6–7, 8.2.1"
     },
     {
       "source": "homer",

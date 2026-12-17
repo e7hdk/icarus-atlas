@@ -13,13 +13,14 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "King of the Lapiths at Larissa, son of Ixion in the genealogies, who married Hippodameia and drove the shaggy centaurs from Mount Pelium — and later bound himself with Theseus to marry daughters of Zeus, a vow that took both heroes to the house of Hades.",
+      "text": "King of the Lapiths at Larissa, son of Ixion in the genealogies but in Homer of Zeus by Ixion's wife (Hyginus gives him both fathers), who married Hippodameia and drove the shaggy centaurs from Mount Pelium — and later bound himself with Theseus to marry daughters of Zeus, a vow that took both heroes to the house of Hades.",
       "sources": [
         "homer",
         "apollodorus",
         "hyginus"
       ],
-      "citation": "Iliad 2.735–775, 14.317–328; Bibliotheca 1.8.2; Fabulae 14.2"
+      "citation": "Iliad 2.735–775, 14.317–328; Bibliotheca 1.8.2; Epitome 1.23–24; Fabulae 14.2, 155",
+      "topic": "peirithous-paternity"
     }
   ],
   "story": [
@@ -36,28 +37,35 @@
       "sources": [
         "apollodorus"
       ],
-      "citation": "Bibliotheca 1.8.2, 3.10.7; Epitome 1.23",
+      "citation": "Bibliotheca 1.8.2, 3.10.7; Epitome 1.23–24",
       "topic": "peirithous-paternity"
     },
     {
-      "text": "Hyginus makes him son of Ixion and brother of Centaurus, a Thessalian, and lists him among the Argonauts. Pausanias saw his battle with the centaurs on the pediment at Athens — Peirithous in the centre, Eurytion seizing his bride, Caeneus and Theseus fighting at his side.",
+      "text": "Hyginus makes him son of Ixion and brother of Centaurus, a Thessalian, and lists him among the Argonauts; yet his roll of the sons of Jove also counts Pirithous, born of Dia, daughter of Deioneus.",
       "sources": [
-        "hyginus",
+        "hyginus"
+      ],
+      "citation": "Fabulae 14.2, 155",
+      "topic": "peirithous-paternity"
+    },
+    {
+      "text": "Pausanias saw his battle with the centaurs on the back pediment of the temple of Zeus at Olympia — Peirithous in the centre, Eurytion seizing his bride, Caeneus and Theseus fighting at his side.",
+      "sources": [
         "pausanias"
       ],
-      "citation": "Fabulae 14.2; Description of Greece 1.28.2"
+      "citation": "Description of Greece 5.10.8"
     }
   ],
   "residences": [
     {
       "city": "larisa",
-      "sources": ["homer", "apollodorus"],
-      "citation": "Iliad 2.735–775, 14.317–328; Bibliotheca 1.8.2"
+      "sources": ["apollodorus"],
+      "citation": "Bibliotheca 1.8.2"
     },
     {
       "city": "athens",
       "sources": ["apollodorus", "pausanias"],
-      "citation": "Epitome 1.23; Description of Greece 1.28.2, 1.41.5"
+      "citation": "Epitome 1.23; Description of Greece 1.18.4, 1.41.5"
     },
     {
       "city": "aphidnae",

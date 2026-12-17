@@ -7,7 +7,7 @@
   "era": 8.9,
   "forkChildren": true,
   "summary": {
-    "text": "The Returns — when Troy was ash, the victors sailed home to treachery and storm: Agamemnon murdered in his bath, Nestor safe at Pylos, Menelaus storm-driven to Egypt, Diomedes barred from Argos, the Locrian Ajax wrecked for Cassandra's outrage, Neoptolemus overland to Epirus, and Odysseus still lost when the others landed.",
+    "text": "The Returns — when Troy was ash, the victors sailed home to treachery and storm: Agamemnon murdered at home, Nestor safe at Pylos, Menelaus storm-driven to Egypt, Diomedes' wife false to him at Argos, the Locrian Ajax wrecked for Cassandra's outrage, Neoptolemus overland to Epirus, and Odysseus still lost when the others landed.",
     "sources": [
       "homer",
       "apollodorus",
@@ -19,7 +19,7 @@
   "chapters": [
     {
       "title": "Nauplius and the false beacons",
-      "text": "Not all the ruin came from within the houses. Nauplius, avenging his son Palamedes whom the Greeks had stoned on Odysseus' accusation, coasted along Hellas spreading false news of the victors' deaths — and where the fleets approached his shores he kindled misleading beacon-fires on the cliffs, so that many ships were driven onto the rocks in the dark. The nested episode on the Framing of Palamedes tells the forged letter and the stoning at Troy; the nested episode on Nauplius' vengeance tells the corruption of the heroes' wives and the wreck on Caphareus.",
+      "text": "Not all the ruin came from within the houses. Nauplius, avenging his son Palamedes whom the Greeks had stoned on Odysseus' accusation, coasted along Hellas contriving that the victors' wives should play them false — and where the fleets approached his shores he kindled misleading beacon-fires on the cliffs, so that many ships were driven onto the rocks in the dark. The nested episode on the Framing of Palamedes tells the forged letter and the stoning at Troy; the nested episode on Nauplius' vengeance tells the corruption of the heroes' wives and the wreck on Caphareus.",
       "sources": [
         "apollodorus",
         "hyginus"
@@ -28,7 +28,7 @@
     },
     {
       "title": "Agamemnon's murder",
-      "text": "Agamemnon sailed first to Mycenae, bringing the Trojan spoils and the prophetess Cassandra. Clytemnestra welcomed him with a feast and cut him down in the bath — the nested episodes at Mycenae tell the king's murder, Cassandra's death beside him, and the Oresteia that followed.",
+      "text": "Agamemnon came home to Mycenae with the prophetess Cassandra and was murdered there — at a feast by Aegisthus with his accursed wife, his shade says in Homer; in Apollodorus by Aegisthus and Clytemnestra as he put on the shirt she gave him; in Hyginus by both, with an axe as he sacrificed. The nested episodes at Mycenae tell the king's murder, Cassandra's death beside him, and the Oresteia that followed.",
       "sources": [
         "homer",
         "apollodorus",
@@ -39,7 +39,7 @@
     },
     {
       "title": "Nestor's safe harbour",
-      "text": "Nestor son of Neleus came without mishap to sandy Pylos, and all his company with him — the one great homecoming the poets tell without poison. The nested episode on Nestor at Pylos tells the voyage from Troy with Diomedes, the catalogue of the other captains' ruin, and the counsel he would later give Telemachus on the shore.",
+      "text": "Nestor son of Neleus came without mishap to sandy Pylos, and all his company with him — the one great homecoming the poets tell without poison. The nested episode on Nestor at Pylos tells the voyage from Troy with Diomedes, the catalogue of the other captains' returns, and the counsel he would later give Telemachus on the shore.",
       "sources": [
         "homer"
       ],
@@ -56,7 +56,7 @@
     },
     {
       "title": "Diomedes and Aegialia",
-      "text": "Diomedes reached Argos to find his wife Aegialia had taken Cometes son of Sthenelus as lover — Nauplius' false tidings and the general corruption of the returns at work. The nested episode on the Exile of Diomedes tells the barred gates, the flight by night, and the westward kingdoms.",
+      "text": "Diomedes' wife Aegialia had taken Cometes son of Sthenelus as her lover — Nauplius' contrivance at work. The nested episode on the Exile of Diomedes tells his homecoming and the westward kingdom.",
       "sources": [
         "apollodorus"
       ],
@@ -113,7 +113,7 @@
     {
       "id": "clytemnestra",
       "name": "Clytemnestra",
-      "role": "The axe in the bath"
+      "role": "Wife who shared the murder"
     },
     {
       "id": "aegisthus",

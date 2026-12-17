@@ -7,9 +7,9 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "The daughter of Minos and Pasiphae. She later became the wife of Theseus, but was cursed by Aphrodite to fall tragically in love with her stepson Hippolytus.",
+      "text": "The daughter of Minos and Pasiphae. She later became the wife of Theseus and fell tragically in love with her stepson Hippolytus.",
       "sources": ["apollodorus", "hyginus", "ovid"],
-      "citation": "Epitome 1.17; Fabulae 43; Metamorphoses 15.497"
+      "citation": "Bibliotheca 3.1.2; Epitome 1.17–18; Fabulae 43, 47; Metamorphoses 15.497–505"
     }
   ],
   "story": [
@@ -24,9 +24,19 @@
       "citation": "Epitome 1.17-18; Fabulae 43"
     },
     {
-      "text": "Because Theseus' son Hippolytus scorned Aphrodite and worshipped only Artemis, the goddess of love cursed Phaedra to fall madly in love with the young man. When Hippolytus rejected her advances, a desperate and shamed Phaedra hanged herself, leaving behind a letter falsely accusing him of assault, which led to his death at his father's hands.",
-      "sources": ["apollodorus", "ovid"],
-      "citation": "Epitome 1.18-19; Metamorphoses 15.497"
+      "text": "Hippolytus fled her embraces, for he hated all women; and Phaedra, fearing he would accuse her to his father, broke open the doors of her bedchamber, rent her garments and falsely charged him with assault. Theseus believed her and prayed to Poseidon, and a bull the god sent up from the surf drove Hippolytus' horses wild until he was dragged to his death in the reins. Only when her passion was made public did Phaedra hang herself.",
+      "sources": ["apollodorus"],
+      "citation": "Epitome 1.18–19"
+    },
+    {
+      "text": "In Hyginus, when she could not bend Hippolytus to her desire, Phaedra sent her husband a letter saying that he had attacked her, and hanged herself; Theseus ordered his son from the city and prayed to Neptune for his death.",
+      "sources": ["hyginus"],
+      "citation": "Fabulae 47"
+    },
+    {
+      "text": "Ovid gives the tale to Hippolytus himself: Pasiphae's daughter tempted him in vain to defile his father's bed, then turned the charge upon him, and his father, believing her, drove him from the city with a curse.",
+      "sources": ["ovid"],
+      "citation": "Metamorphoses 15.497–505"
     }
   ],
   "residences": [

@@ -12,13 +12,12 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "Pilot of the Tyrrhenian pirates who seized young Dionysus on the voyage from Icaria to Naxos. When his shipmates meant to sell or abuse the god, Acoetes alone recognized divinity and was spared when Liber turned the rest into dolphins.",
+      "text": "Pilot of the Tyrrhenian pirates who took young Dionysus aboard when he asked to be carried to Naxos. When his shipmates meant to carry off or abuse the god, Acoetes alone recognized divinity and was spared when Liber turned the rest into dolphins.",
       "sources": [
         "ovid",
-        "hyginus",
-        "apollodorus"
+        "hyginus"
       ],
-      "citation": "Metamorphoses 3.582–691; Fabulae 134; Bibliotheca 3.5.3"
+      "citation": "Metamorphoses 3.582–691; Fabulae 134"
     }
   ],
   "story": [
@@ -30,11 +29,11 @@
       "citation": "Bibliotheca 3.5.3"
     },
     {
-      "text": "Ovid gives the pilot a voice. Acoetes of Maeonia, son of humble fisherfolk, warned his crew that the beautiful youth they had taken aboard at Naxos was no mortal boy but a god — he had seen vines coil the mast, ivy bind the oars, and panthers crouch in the hold. When the captain ordered him hurled overboard, chains fell from his arms by divine will while the rest were changed to dolphins in the waves.",
+      "text": "Ovid gives the pilot a voice. Acoetes of Maeonia, son of a poor fisherman, put in at Chios on a voyage to Delos; when his crew led a beautiful boy aboard as plunder, he saw at once that nothing in him was mortal and warned them he was a god. Lycabas all but flung him overboard, and the crew swore to carry the boy to Naxos, then turned away from it; the ship stood still, ivy bound the oars, and panthers lay about the god while the sailors leapt into the sea as dolphins. Of twenty, Acoetes alone remained, and the god bade him make for Dia. Later, when Pentheus had him shut away for torture, the doors flew open and the chains slipped from his arms with no one loosing them, or so the story ran.",
       "sources": [
         "ovid"
       ],
-      "citation": "Metamorphoses 3.582–691"
+      "citation": "Metamorphoses 3.582–700"
     },
     {
       "text": "Hyginus names Acoetes last among the twelve Tyrrhenian sailors and says Liber saved him alone because the pilot had tried to restrain the crew when they wished to debauch the god. From that transformation, dolphins were called Tyrrhenians and the sea Tyrrhenian.",
@@ -47,8 +46,8 @@
   "residences": [
     {
       "city": "naxos",
-      "sources": ["apollodorus", "ovid", "hyginus"],
-      "citation": "Bibliotheca 3.5.3; Metamorphoses 3.582–691; Fabulae 134"
+      "sources": ["ovid"],
+      "citation": "Metamorphoses 3.689–691"
     }
   ]
 }

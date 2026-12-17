@@ -159,12 +159,21 @@
       ],
       "claims": [
         {
-          "who": "Homer",
+          "who": "Homer (Odyssey) / Ovid",
+          "sources": [
+            "homer",
+            "ovid"
+          ],
+          "claim": "Aphrodite is the wife of Hephaestus — caught in his net in the affair with Ares.",
+          "citation": "Odyssey 8.266–366; Metamorphoses 4.171–189"
+        },
+        {
+          "who": "Homer (Iliad)",
           "sources": [
             "homer"
           ],
-          "claim": "Aphrodite is the wife of Hephaestus — caught in his net in the affair with Ares.",
-          "citation": "Odyssey 8.266–366"
+          "claim": "In the Iliad the famed god of the two strong arms has wedded Charis of the shining headdress, who welcomes Thetis to his house.",
+          "citation": "Iliad 18.382–387"
         },
         {
           "who": "Hesiod",
@@ -175,8 +184,8 @@
           "citation": "Theogony 945–946"
         }
       ],
-      "significance": "the smith-god is married to the goddess of love in Homer but to the youngest Grace in Hesiod — two different divine marriages that later authors never fully reconciled.",
-      "verification": "✓ verified — Odyssey 8 (the song of Demodocus) and Theogony 945 confirmed against the corpus."
+      "significance": "the smith-god is married to the goddess of love in the Odyssey and in Ovid but to Charis in the Iliad and to Aglaea, the youngest Grace, in Hesiod — two different divine marriages, both already in Homer, that later authors never fully reconciled.",
+      "verification": "✓ verified — Odyssey 8 (the song of Demodocus), Metamorphoses 4.171–189 (Vulcan's net), Iliad 18.382–383 (Charis) and Theogony 945 confirmed against the corpus."
     },
     {
       "topic": "eros-origin",
@@ -261,7 +270,12 @@
       "title": "Parents of the Fates (Moirai)",
       "characters": [
         "nyx",
-        "zeus"
+        "zeus",
+        "clotho",
+        "lachesis",
+        "atropos",
+        "themis",
+        "erebus"
       ],
       "claims": [
         {
@@ -346,7 +360,11 @@
         "gaia",
         "zeus",
         "poseidon",
-        "apollo"
+        "apollo",
+        "brontes-cyclops",
+        "steropes-cyclops",
+        "arges-cyclops",
+        "polyphemus-cyclops"
       ],
       "claims": [
         {
@@ -478,8 +496,8 @@
           "sources": [
             "hesiod"
           ],
-          "claim": "The Bronze Race of men sprang from the ash trees — the Meliae, the ash-tree nymphs born of Uranus's blood.",
-          "citation": "Works and Days 143–147; Theogony 187"
+          "claim": "The deathless gods of Olympus made the first, golden race of mortal men; the third, bronze race Zeus made 'from ash trees' — whether from the Meliae, the ash-tree nymphs born of Uranus's blood, Hesiod does not say.",
+          "citation": "Works and Days 109–110, 143–145; Theogony 187"
         },
         {
           "who": "Pseudo-Apollodorus",
@@ -506,8 +524,8 @@
           "citation": "Fabulae 142"
         }
       ],
-      "significance": "Hesiod's anthropogony roots a race of men in the ash-tree nymphs, while the later mythographers credit Prometheus with moulding the first men from clay — two incompatible origins for mankind, with the Meliae appearing only in the Hesiodic version.",
-      "verification": "✓ verified — Hesiod Works and Days 143–147 (Bronze Race from the ash trees) and Theogony 187 (the Meliae born of Uranus's blood) confirmed in the local corpus; the Prometheus clay-moulding positions are exact per the entry above."
+      "significance": "Hesiod's anthropogony has the gods of Olympus make the races of men, the bronze race 'from ash trees', while the later mythographers credit Prometheus with moulding the first men from clay — two incompatible origins for mankind, with the ash trees (and perhaps the Meliae) appearing only in the Hesiodic version.",
+      "verification": "✓ verified — Hesiod Works and Days 109–110 (the golden race made by the Olympians), 143–145 (the Bronze Race 'from ash trees') and Theogony 187 (the Meliae born of Uranus's blood) confirmed in the local corpus; Hesiod never says the bronze race was born of the Meliae (at Theogony 563 the pinned edition sets Μελίῃσι beside 'mortal men', 'the Melian race of mortal men' in the English, with no word of descent); the Prometheus clay-moulding positions are exact per the entry above."
     },
     {
       "topic": "dionysus-first-birth",
@@ -617,18 +635,33 @@
           ],
           "claim": "Triptolemus was a son of Ocean and Earth.",
           "citation": "Bibliotheca 1.5.2"
+        },
+        {
+          "who": "Pausanias",
+          "sources": [
+            "pausanias"
+          ],
+          "claim": "The Athenians hold Triptolemus son of Celeus; the Argives make him a son of Trochilus, a priest who fled Argos and married a woman of Eleusis; verses ascribed to Musaeus make him a son of Oceanus and Earth, verses ascribed to Orpheus a son of Dysaules, and Choerilus' play Alope a son of Rarus.",
+          "citation": "Description of Greece 1.14.2–3"
+        },
+        {
+          "who": "Hyginus",
+          "sources": [
+            "hyginus"
+          ],
+          "claim": "Triptolemus is the son of King Eleusinus and his wife Cothonea, nursed by Ceres; he named the kingdom Eleusis after his father.",
+          "citation": "Fabulae 147"
         }
       ],
-      "significance": "every author agrees on the mission — the boy who sowed Demeter's wheat over the world — but the genealogies split between an Eleusinian royal son, an eponymous Eleusis, and a primordial parentage through Ocean and Earth.",
-      "verification": "✓ verified — Apollodorus 1.5.2 records all three parentages in one passage; the dispute is attested only through his citation of Panyasis and Pherecydes."
+      "significance": "every author agrees on the mission — the boy who sowed Demeter's wheat over the world — but the genealogies split between an Eleusinian royal son (Metaneira's elder child, the son of Celeus, or of King Eleusinus and Cothonea), an eponymous Eleusis, a primordial parentage through Ocean and Earth, and the fathers of the Argive, Orphic and Choerilean lines: Trochilus, Dysaules and Rarus.",
+      "verification": "✓ verified — Apollodorus 1.5.2 records three parentages in one passage, citing Panyasis and Pherecydes; Pausanias 1.14.2–3 sets the Athenians' son of Celeus beside the Argive, Musaean, Orphic and Choerilean lines; Hyginus 147 makes him son of Eleusinus and Cothonea."
     },
     {
       "topic": "demophon-eleusis-mother",
-      "title": "The mother of the Eleusinian Demophon",
+      "title": "Who watched Demeter's fire-rite over the Eleusinian Demophon?",
       "characters": [
         "demophon-metaneira",
-        "metaneira",
-        "praxithea"
+        "metaneira"
       ],
       "claims": [
         {
@@ -644,12 +677,18 @@
           "sources": [
             "pausanias"
           ],
-          "claim": "The daughters of Celeus brought Demeter home from the Flowery Well, and Metaneira entrusted to her the rearing of her son — the queen whose cry broke the immortal rite in the fuller Eleusinian tradition beside Apollodorus.",
+          "claim": "The daughters of Celeus brought Demeter home from the Flowery Well, and Metaneira entrusted to her the rearing of her son.",
           "citation": "Description of Greece 1.39.1"
+        },
+        {
+          "who": "Homeric Hymn to Demeter",
+          "sources": [],
+          "claim": "Metaneira herself, keeping watch by night from her chamber, saw the strange nurse bury her son Demophoon deep in the fire, and wailed and cried out in fear for him.",
+          "outside": true
         }
       ],
-      "significance": "the infant's name is stable in Apollodorus, but the queen who interrupted Demeter's fire-rite is Metaneira in the Eleusinian poets Pausanias follows and Praxithea in the Library's adjacent paragraph — a homonym hazard with the Athenian queen Praxithea wife of Erechtheus, whom the data keeps as a separate node.",
-      "verification": "✓ verified — Bibliotheca 1.5.1 names Demophon and Praxithea in the fire ordeal; Paus. 1.39.1 assigns Metaneira the entrusted son without repeating the infant's name."
+      "significance": "the infant's name is stable in Apollodorus, and both tellers make him Metaneira's son; but the one who watched and cried out at Demeter's fire-rite is Praxithea in Apollodorus and Metaneira herself in the Homeric Hymn to Demeter, outside the seven, while Pausanias' Pamphos stops at the entrusting — a homonym hazard with the Athenian queen Praxithea wife of Erechtheus, whom the data keeps as a separate node.",
+      "verification": "✓ verified — Bibliotheca 1.5.1 names Demophon and Praxithea in the fire ordeal; Paus. 1.39.1 assigns Metaneira the entrusted son without repeating the infant's name; the Homeric Hymn to Demeter, which the pinned corpus lacks, was read on Perseus: Metaneira watches by night and cries out."
     },
     {
       "topic": "adonis-parentage",
@@ -681,12 +720,12 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Adonis is listed among the youths whom Venus loved — in the Apollodoran royal genealogy, not the Ovidian tree-birth.",
-          "citation": "Fabulae 271"
+          "claim": "Adonis, beloved of Venus, is the son of Cinyras and his own daughter Smyrna, changed by Venus into the myrrh tree from which he was born.",
+          "citation": "Fabulae 58, 251, 271"
         }
       ],
       "significance": "the same beloved hunter carries two incompatible origins — incestuous metamorphosis and myrrh-sap versus a lawful Cypriot royal marriage — and the atlas keeps both parent edges under the dispute topic rather than choosing one genealogy.",
-      "verification": "✓ verified — Met. 10.680–818 and Bibliotheca 3.14.3 confirmed against the pinned corpus; Hyginus Fab. 271 attests the love-story without resolving the birth."
+      "verification": "✓ verified — Met. 10.298–518 and Bibliotheca 3.14.3 confirmed against the pinned corpus; Hyginus Fab. 58 tells the birth from the myrrh tree, and Fab. 251 and 271 name Adonis son of Cinyras and Smyrna."
     },
     {
       "topic": "pegasus-in-bellerophon-myth",
@@ -877,9 +916,11 @@
       "topic": "callisto-transformation",
       "title": "Who turned Callisto into a bear?",
       "characters": [
+        "callisto",
         "zeus",
         "hera",
-        "artemis"
+        "artemis",
+        "arcas"
       ],
       "claims": [
         {
@@ -905,10 +946,18 @@
           ],
           "claim": "Juno in anger changed Callisto into a bear because she had lain with Jove, and Hyginus' star-myth handbook collects still more variants, including Diana killing the bear while hunting.",
           "citation": "Fabulae 177; Astronomica 2.1"
+        },
+        {
+          "who": "Pausanias",
+          "sources": [
+            "pausanias"
+          ],
+          "claim": "In the current Greek legend he repeats, Hera, when she detected the intrigue, turned Callisto into a bear, and Artemis shot the bear to please Hera.",
+          "citation": "Description of Greece 8.3.6"
         }
       ],
       "significance": "every retelling reshuffles the divine blame — Zeus, Hera, or Artemis as transformer or killer — making this a perfect case study in how the same constellation myth absorbed rival versions.",
-      "verification": "✓ verified — Astronomica 2.1 confirmed in the Latin to stack the additional variants (Diana as transformer per Hesiod's version; Juno transforming with Diana killing) exactly as claimed."
+      "verification": "✓ verified — Astronomica 2.1 confirmed in the Latin to stack the additional variants (Diana as transformer per Hesiod's version; Juno transforming with Diana killing) exactly as claimed. Pausanias 8.3.6 (Hera transforms, Artemis shoots to please her) confirmed in the Greek."
     },
     {
       "topic": "night-brood-parentage",
@@ -1047,8 +1096,7 @@
       "characters": [
         "pontus",
         "gaia",
-        "aether",
-        "hemera"
+        "aether"
       ],
       "claims": [
         {
@@ -1060,24 +1108,16 @@
           "citation": "Theogony 131–132"
         },
         {
-          "who": "Pseudo-Apollodorus",
-          "sources": [
-            "apollodorus"
-          ],
-          "claim": "Pontus is reckoned a child of Gaia/Earth, who then with Pontus produces the sea-deities.",
-          "citation": "Bibliotheca 1.2.6"
-        },
-        {
           "who": "Hyginus",
           "sources": [
             "hyginus"
           ],
-          "claim": "The Sea (Mare) was born from Aether and Dies, alongside Terra (Earth) and Caelum (Heaven).",
+          "claim": "Pontus was born of Aether and Terra (Earth), in the brood that also holds Oceanus, Themis and Tartarus; the Sea (Mare), born of Aether and Dies beside Terra and Caelum, is a separate figure, who with Pontus begets the fishes.",
           "citation": "Fabulae, preface (Theogony) 2–3"
         }
       ],
-      "significance": "the Sea mirrors the same cosmogonic split as Heaven — Earth's self-generated child in Hesiod, but a sibling of Earth produced by Aether and Day in Hyginus' Latin genealogy.",
-      "verification": "✓ verified against Hesiod's cosmogony and Hyginus' preface; the load-bearing Hyginus attestation is the \"Earth, Heaven, Sea\" triad of Aether and Dies (a separate doublet entry under Aether and Terra is the preface's known catalogue artifact)."
+      "significance": "the Sea is Earth's fatherless child in Hesiod, but in Hyginus' Latin genealogy Pontus is born of Aether and Earth, beside Oceanus, Themis and Tartarus — and Hyginus keeps apart a second Sea (Mare), born with Earth and Heaven of Aether and Day.",
+      "verification": "✓ verified against Theogony 131–132 and Hyginus' preface, which names Pontus among the children of Aether and Earth and keeps the Sea (Mare) of Aether and Dies a separate figure (Pontus and Mare beget the fishes together); Apollodorus names no parent for Pontus (Bibliotheca 1.2.6 gives only his children by Earth)."
     },
     {
       "topic": "iapetionid-mother",
@@ -1242,7 +1282,8 @@
       "title": "One deluge or two? The Ogygian flood and Deucalion",
       "characters": [
         "deucalion",
-        "pyrrha"
+        "pyrrha",
+        "ogyges-boeotia"
       ],
       "claims": [
         {
@@ -1250,8 +1291,8 @@
           "sources": [
             "pausanias"
           ],
-          "claim": "In Boeotia the waters of lake Copais rose in the reign of Ogyges and inundated the whole valley; Attica too remembers an Ogygian flood after which the land was without kings until Cecrops.",
-          "citation": "Description of Greece 9.5.1, 1.38.7"
+          "claim": "Ogygus was the aboriginal king of the Ectenes, the first people of the Theban land, whence the poets' epithet Ogygian for Thebes; the Ectenes perished by pestilence, and he tells no flood in Ogygus' reign. The flood he reports from the Boeotians, when the Copaic lake one winter swallowed the towns of Athens and Eleusis that once stood beside it, names no Ogygus.",
+          "citation": "Description of Greece 9.5.1, 9.24.1–2"
         },
         {
           "who": "Pseudo-Apollodorus",
@@ -1260,10 +1301,16 @@
           ],
           "claim": "The systematic flood narrative is Deucalion's alone: Zeus destroys the Bronze Age men, Prometheus' son rides out the waters in a chest, and mankind is refounded from stones — with no Ogygian deluge in the handbook.",
           "citation": "Bibliotheca 1.7.2"
+        },
+        {
+          "who": "Outside the seven",
+          "sources": [],
+          "claim": "A flood in the reign of Ogyges, older than Deucalion's.",
+          "outside": true
         }
       ],
-      "significance": "local Greek memory preserved a primeval Ogygian catastrophe in Attica and Boeotia while the mythographer's spine runs straight to the Thessalian Deucalionid flood — so the atlas must show either one universal cataclysm or two stacked traditions, never silently merge them.",
-      "verification": "✓ verified — Pausanias 9.5.1 (Copais flood in Ogyges' reign) and 1.38.7 (Attic Ogygian flood) confirmed against Perseus; Apollodorus Bibliotheca 1.7.2 carries Deucalion only, with no Ogyges flood entry."
+      "significance": "a flood in Ogyges' reign, older than Deucalion's, is told only outside the seven: Pausanias knows Ogygus as king of the first people of the Theban land but tells no flood in his reign, while the mythographer's spine runs straight to the Thessalian Deucalionid flood — so the atlas must show either one universal cataclysm or two stacked traditions, never silently merge them.",
+      "verification": "✓ verified — Pausanias 9.5.1 (Ogygus king of the Ectenes, who perished by pestilence; no flood) and 9.24.1–2 (a winter flood by the Copaic lake, with no Ogygus) checked against the pinned corpus; 1.38.7 names Ogygus only as a father of Eleusis; Apollodorus Bibliotheca 1.7.2 carries Deucalion only, with no Ogyges flood entry. The Ogygian flood itself is told outside the seven."
     },
     {
       "topic": "flood-repopulation",
@@ -1464,7 +1511,9 @@
       "topic": "io-paternity",
       "title": "Whose daughter is Io?",
       "characters": [
-        "inachus"
+        "io",
+        "inachus",
+        "iasus-argive"
       ],
       "claims": [
         {
@@ -1619,7 +1668,7 @@
           "sources": [
             "apollodorus"
           ],
-          "claim": "His main account saves a son called Amphion and the daughter Chloris; the alternative attributed to Telesilla saves Amyclas and Meliboea.",
+          "claim": "His main account saves a son called Amphion and the elder daughter Chloris, whom Neleus married; the alternative attributed to Telesilla saves Amyclas and Meliboea.",
           "citation": "Bibliotheca 3.5.6"
         },
         {
@@ -1627,7 +1676,7 @@
           "sources": [
             "ovid"
           ],
-          "claim": "All seven sons and all seven daughters die, followed by Amphion; Niobe is left childless.",
+          "claim": "All seven sons die, then Amphion by his own sword, then all seven daughters; Niobe is left childless.",
           "citation": "Metamorphoses 6.218–312"
         },
         {
@@ -1637,10 +1686,26 @@
           ],
           "claim": "Chloris is the only daughter to survive; Amphion later dies attacking Apollo's temple.",
           "citation": "Fabulae 9–10"
+        },
+        {
+          "who": "Homer",
+          "sources": [
+            "homer"
+          ],
+          "claim": "Apollo and Artemis, though only two, slew all twelve of Niobe's children, six daughters and six sons; the Chloris whom Neleus wedded is the youngest daughter of Amphion son of Iasus, who ruled in Minyan Orchomenus.",
+          "citation": "Iliad 24.603–609; Odyssey 11.281–284"
+        },
+        {
+          "who": "Pausanias",
+          "sources": [
+            "pausanias"
+          ],
+          "claim": "The Argives say that Chloris, first called Meliboea, escaped with Amyclas; but Pausanias, trusting Homer's verse, holds that none of Niobe's children survived, and the Chloris whom Neleus married came from Orchomenus, daughter of Amphion son of Iasius.",
+          "citation": "Description of Greece 2.21.9–10, 9.36.8"
         }
       ],
       "significance": "the massacre either annihilates the household or leaves descendants who connect Tantalus to Neleus and Nestor. The difference rewires an entire epic genealogy.",
-      "verification": "✓ verified — the survivor names and Ovid's explicit childless ending were checked line by line. Chloris and Meliboea are not automatically merged because the source data does not yet support sourced aliases."
+      "verification": "✓ verified — the survivor names and Ovid's explicit childless ending were checked line by line, as were Homer's twelve slain children (Iliad 24.603–609) and his Orchomenian Chloris (Odyssey 11.281–284), and Pausanias' Argive report against his own Homeric verdict (Description of Greece 2.21.9–10, 9.36.8). Chloris and Meliboea are not automatically merged because the source data does not yet support sourced aliases."
     },
     {
       "topic": "thyestes-sons-banquet",
@@ -1724,7 +1789,7 @@
             "apollodorus"
           ],
           "claim": "His catalogue names Chrysothemis, Electra and Iphigenia.",
-          "citation": "Epitome 3.12"
+          "citation": "Epitome 2.16"
         }
       ],
       "significance": "later tradition cannot safely turn Laodice into Electra or Iphianassa into Iphigenia without an explicitly sourced alias claim. Homer’s Laodice is entered as `laodice-atreid`, distinct from Laodice daughter of Priam."
@@ -1745,7 +1810,7 @@
             "apollodorus"
           ],
           "claim": "Iphigenia belongs to the household of Agamemnon and Clytemnestra.",
-          "citation": "Epitome 3.12, 3.21"
+          "citation": "Epitome 2.16, 3.21–22"
         },
         {
           "who": "Hyginus",
@@ -1855,9 +1920,25 @@
           ],
           "claim": "Some say Hippomedon was son of Talaus instead.",
           "citation": "Bibliotheca 3.6.3"
+        },
+        {
+          "who": "Hyginus",
+          "sources": [
+            "hyginus"
+          ],
+          "claim": "Hippomedon, one of the Seven against Thebes, is son of Mnesimachus by Metidice, daughter of Talaus and sister of Adrastus.",
+          "citation": "Fabulae 70"
+        },
+        {
+          "who": "Pausanias",
+          "sources": [
+            "pausanias"
+          ],
+          "claim": "Hippomedon, one of the captains against Thebes, is the son of Adrastus' sister.",
+          "citation": "Description of Greece 10.10.3"
         }
       ],
-      "significance": "the variant collapses a generation and would make Hippomedon a brother's peer to Adrastus rather than a member of the next generation down through Aristomachus."
+      "significance": "the variant collapses a generation and would make Hippomedon a brother's peer to Adrastus rather than a member of the next generation down through Aristomachus; Hyginus and Pausanias also place him in the next generation, but as the son of Adrastus' sister, and Hyginus names his father Mnesimachus and makes Talaus his grandfather through his mother."
     },
     {
       "topic": "amphilochus-parentage",
@@ -1874,8 +1955,8 @@
           "sources": [
             "homer"
           ],
-          "claim": "Amphilochus is son of Amphiaraus and Eriphyle, brother of Alcmaeon.",
-          "citation": "Odyssey 15.248–251"
+          "claim": "Amphilochus is son of Amphiaraus, brother of Alcmaeon.",
+          "citation": "Odyssey 15.244–248"
         },
         {
           "who": "Pseudo-Apollodorus",
@@ -2154,20 +2235,20 @@
           "sources": [
             "homer"
           ],
-          "claim": "In the Nekuia Oedipus still bears the woes the Avengers of a mother bring to pass; in the Iliad Euryalus son of Mecisteus came to Thebes for the burial of Oedipus when he had fallen and there worsted all the sons of Cadmus in the funeral games.",
-          "citation": "Odyssey 11.275–280; Iliad 23.677–679"
+          "claim": "In the Nekuia Odysseus sees Epicaste, who hanged herself, while Oedipus ruled on over the Cadmeans in Thebes, bearing the woes a mother's Avengers bring to pass; in the Iliad Mecisteus, father of Euryalus, came to Thebes for the burial of Oedipus when he had fallen and there worsted all the sons of Cadmus.",
+          "citation": "Odyssey 11.271–280; Iliad 23.677–680"
         },
         {
           "who": "Pausanias",
           "sources": [
             "pausanias"
           ],
-          "claim": "Within the Colonus precinct is a monument to Oedipus, whose bones he found were brought from Thebes; he rejects the dramatic death-scene of later poets, citing Homer's funeral games at Thebes as evidence the old poet knew a different ending.",
-          "citation": "Description of Greece 1.28.7, 1.30.4"
+          "claim": "Within the precinct of the August Goddesses beside the Hill of Ares is a monument to Oedipus, whose bones he found were brought from Thebes; he rejects Sophocles' account of the death, citing Homer's funeral games at Thebes as evidence the old poet knew a different ending. At Colonus Hippius, the first point in Attica Oedipus is said to have reached, he records only a hero-shrine shared by Peirithous and Theseus, Oedipus and Adrastus.",
+          "citation": "Description of Greece 1.28.6–7, 1.30.4"
         }
       ],
-      "significance": "Whether the blind king's last hour belongs to Attica or Boeotia — and whether his tomb at Colonus held a translation of bones from Thebes — splits the Epic-Cycle tradition from Homer's funeral games and from the later Athenian cult topography Pausanias records.",
-      "verification": "✓ verified — Apollodorus' Colonus death confirmed; Homer's underworld woes and Iliadic funeral games confirmed; Pausanias' monument, bone-transfer report, and explicit rejection of the dramatic account confirmed."
+      "significance": "Whether the blind king's last hour belongs to Attica or Boeotia — and whether his monument at Athens held bones brought from Thebes — splits the Colonus ending Apollodorus tells from Homer's funeral games at Thebes and from the later Athenian cult topography Pausanias records.",
+      "verification": "✓ verified — Apollodorus' Colonus death confirmed; Homer's Nekuia (Epicaste dead, Oedipus still ruling in Thebes) and Iliadic funeral games (Mecisteus at Thebes) confirmed; Pausanias' monument in the precinct of the August Goddesses by the Areopagus (1.28.6–7), bone-transfer report, and explicit rejection of Sophocles' account confirmed; at Colonus he records only a shared hero-shrine (1.30.4)."
     },
     {
       "topic": "antiope-parentage",
@@ -2264,7 +2345,8 @@
       "characters": [
         "haemon",
         "sphinx",
-        "antigone"
+        "antigone",
+        "creon"
       ],
       "claims": [
         {
@@ -2280,12 +2362,12 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Haemon survived to become betrothed to Antigone, but committed suicide over her dead body when Creon condemned her.",
+          "claim": "Given his betrothed Antigone by Creon to put her to death, Haemon spared her out of love and entrusted her to shepherds; years later, when their son was recognized at Thebes and Creon refused Hercules' plea, Haemon killed Antigone, now his wife, and himself.",
           "citation": "Fabulae 72"
         }
       ],
       "significance": "Did Creon's son die as an innocent victim of a monster sent by Hera, or did he die by his own hand because of his father's tyrannical decree? This contradiction fundamentally changes the moral weight of Creon's tragedy.",
-      "verification": "✓ verified — Apollodorus' claim confirmed; Hyginus' (and Sophocles') claim confirmed."
+      "verification": "✓ verified — Apollodorus' claim confirmed; Hyginus' claim confirmed at Fabulae 72."
     },
     {
       "topic": "danae-seduction",
@@ -2321,11 +2403,12 @@
     },
     {
       "topic": "proetus-wife-name",
-      "title": "Proetus' wife: Anteia or Stheneboea?",
+      "title": "Proetus' wife: her name and her father",
       "characters": [
         "stheneboea-proetid",
         "proetus",
-        "bellerophon"
+        "bellerophon",
+        "apheidas"
       ],
       "claims": [
         {
@@ -2333,7 +2416,7 @@
           "sources": [
             "homer"
           ],
-          "claim": "Proetus' wife who lusted for Bellerophon and sent the lying letter is named Anteia (Antia).",
+          "claim": "Proetus' wife, who lusted for Bellerophon and lied about him to her husband, is named Anteia (Antia); her Lycian father, Proetus' father-in-law, goes unnamed.",
           "citation": "Iliad 6.155–170"
         },
         {
@@ -2341,7 +2424,7 @@
           "sources": [
             "apollodorus"
           ],
-          "claim": "The same queen is Stheneboea, daughter of Iobates of Lycia, whom Proetus married when driven to Lycia.",
+          "claim": "The same queen is Stheneboea, daughter of Iobates of Lycia (or, as some say, of Amphianax), whom Proetus married when driven to Lycia.",
           "citation": "Bibliotheca 2.2.1, 2.3.1"
         },
         {
@@ -2349,12 +2432,20 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Stheneboea, daughter of Iobates, falsely accused Bellerophon and later killed herself when he married her sister Philonoe.",
+          "claim": "Stheneboea, daughter of Iobates, falsely accused Bellerophon and later killed herself when her father gave him his other daughter in marriage.",
           "citation": "Fabulae 57"
+        },
+        {
+          "who": "Pseudo-Apollodorus (Arcadian genealogy)",
+          "sources": [
+            "apollodorus"
+          ],
+          "claim": "Aphidas son of Arcas had a son Aleus and a daughter Stheneboea, who was married to Proetus.",
+          "citation": "Bibliotheca 3.9.1"
         }
       ],
-      "significance": "Homer and the mythographers name Proetus' queen differently — Anteia in the Iliad, Stheneboea in Apollodorus and Hyginus — yet both traditions make her Iobates' daughter and the author of the sealed death-token; she must never be merged with the Arcadian Stheneboea whom Apollodorus elsewhere makes a daughter of Apheidas.",
-      "verification": "✓ verified — Iliad 6.155–170 (Anteia); Bibliotheca 2.2.1, 2.3.1 (Stheneboea); Fabulae 57."
+      "significance": "Homer and the mythographers name Proetus' queen differently — Anteia in the Iliad, Stheneboea in Apollodorus and Hyginus. Apollodorus and Hyginus make her the daughter of Iobates of Lycia (Apollodorus adds that some say Amphianax), while Homer leaves her Lycian father, Proetus' father-in-law, unnamed; and Apollodorus' Arcadian genealogy gives the same wife of Proetus another father, Aphidas son of Arcas, with Aleus her brother. One woman with disputed names and parents, not two Stheneboeas.",
+      "verification": "✓ verified — Iliad 6.155–170 (Anteia); Bibliotheca 2.2.1, 2.3.1 (Stheneboea); Fabulae 57; Bibliotheca 3.9.1 (Aphidas)."
     },
     {
       "topic": "perseus-death",
@@ -2400,7 +2491,7 @@
             "apollodorus",
             "hyginus"
           ],
-          "claim": "Europa is the daughter of King Agenor and Telephassa, making her the sister of Cadmus, Phoenix, and Cilix.",
+          "claim": "Europa is the daughter of King Agenor — by Telephassa in Apollodorus, by Argiope in Hyginus — making her the sister of Cadmus, Phoenix, and Cilix, though Apollodorus adds that some call her Phoenix's daughter.",
           "citation": "Bibliotheca 3.1.1; Fabulae 178"
         },
         {
@@ -2408,12 +2499,12 @@
           "sources": [
             "homer"
           ],
-          "claim": "Europa is the daughter of Phoenix, making her the granddaughter of Agenor and niece of Cadmus.",
-          "citation": "Iliad 14.321"
+          "claim": "Zeus recalls 'the daughter of far-famed Phoenix', who bore him Minos and godlike Rhadamanthys: Homer's Europa, left unnamed, is Phoenix's daughter, and he names neither Agenor nor Cadmus.",
+          "citation": "Iliad 14.321–322"
         }
       ],
       "significance": "This is a classic clash between the Homeric tradition and later mythographers. If Europa is Phoenix's daughter, the timeline of the Phoenician royal house shifts entirely.",
-      "verification": "✓ verified — Homer's 'daughter of far-famed Phoenix' claim confirmed."
+      "verification": "✓ verified — Homer's 'daughter of far-famed Phoenix' (Iliad 14.321–322) and Apollodorus' own note of the Phoenix variant (Bibliotheca 3.1.1) confirmed."
     },
     {
       "topic": "deiphobus-slayer",
@@ -2508,8 +2599,8 @@
           "sources": [
             "ovid"
           ],
-          "claim": "Daphne prayed to her father Peneus and Earth to destroy or change the beauty that harmed her; before the prayer ended her own body became bark, leaves, branches, and roots — the laurel tree — while Phoebus crowned himself with her foliage.",
-          "citation": "Metamorphoses 1.688–748"
+          "claim": "Daphne prayed to her father Peneus and Earth to destroy or change the beauty that harmed her; scarcely had the prayer ended when her own body became bark, leaves, branches, and roots — the laurel tree — and Phoebus declared the laurel his, forever in his hair, on his lyre and on his quiver.",
+          "citation": "Metamorphoses 1.543–567"
         },
         {
           "who": "Hyginus",
@@ -2521,7 +2612,7 @@
         }
       ],
       "significance": "the laurel is common to both tellings, but the agent of change differs — in Ovid the nymph's prayer transforms her own limbs, while Hyginus makes Earth the receiver and shaper of the tree.",
-      "verification": "✓ verified — Metamorphoses 1.688–748 and Hyginus Fabulae 203 confirmed against the pinned corpus (ToposText)."
+      "verification": "✓ verified, citation corrected — Metamorphoses 1.543–567 (not 1.688–748, which is Syrinx and Io) and Hyginus Fabulae 203 confirmed against the pinned corpus (ToposText)."
     },
     {
       "topic": "idmon-parentage",
@@ -2529,8 +2620,7 @@
       "characters": [
         "idmon",
         "apollo",
-        "cyrene-nymph",
-        "abas"
+        "cyrene-nymph"
       ],
       "claims": [
         {
@@ -2539,19 +2629,19 @@
             "apollonius"
           ],
           "claim": "He was not in truth the son of Abas, but Leto's son Apollo begat him to be numbered among the illustrious Aeolids; Apollo himself taught him augury.",
-          "citation": "Argonautica 1.139"
+          "citation": "Argonautica 1.139–145"
         },
         {
           "who": "Hyginus",
           "sources": [
             "hyginus"
           ],
-          "claim": "Idmon, son of Apollo and the nymph Cyrene; some say of Abas, an Argive.",
+          "claim": "Idmon, son of Apollo and the nymph Cyrene (some say of Abas), an Argive.",
           "citation": "Fabulae 14"
         }
       ],
-      "significance": "the Argonaut seer's paternal line forks between a divine begetting by Apollo — with Cyrene as mother in Hyginus' fuller roll — and a wholly mortal Argive father in the variant Hyginus records but Apollonius rejects.",
-      "verification": "✓ verified — Argonautica 1.139 and Fabulae 14 confirmed against the pinned corpus."
+      "significance": "the Argonaut seer's paternal line forks between a divine begetting by Apollo — with Cyrene as mother in Hyginus' fuller roll — and Abas, the father some name in the variant Hyginus records and Apollonius names only to deny.",
+      "verification": "✓ verified — Argonautica 1.139–145 and Fabulae 14 confirmed against the pinned corpus."
     },
     {
       "topic": "oenomaus-sterope-relation",
@@ -2576,7 +2666,7 @@
             "pausanias"
           ],
           "claim": "On the pediment at Olympia, Oenomaus stands with Sterope his wife, one of the daughters of Atlas.",
-          "citation": "Description of Greece 6.21.7"
+          "citation": "Description of Greece 5.10.6"
         },
         {
           "who": "Hyginus",
@@ -2588,13 +2678,14 @@
         }
       ],
       "significance": "the same Pleiad name binds Oenomaus either as husband or as son — Asterope and Sterope are the same figure under variant spellings, so the chariot-king's tie to the Atlantid line forks between marriage and parentage.",
-      "verification": "✓ verified — Bibliotheca 3.10.1, Description of Greece 6.21.7, and Fabulae 84 confirmed against the pinned corpus."
+      "verification": "✓ verified — Bibliotheca 3.10.1, Description of Greece 5.10.6, and Fabulae 84 confirmed against the pinned corpus."
     },
     {
       "topic": "ilus-parentage",
-      "title": "Which Ilus begat Laomedon?",
+      "title": "Did Dardanus have a son Ilus?",
       "characters": [
         "ilus",
+        "ilus-childless",
         "dardanus",
         "tros",
         "laomedon"
@@ -2605,20 +2696,20 @@
           "sources": [
             "homer"
           ],
-          "claim": "A barrow in the plain was reared for Ilus, son of Dardanus; in Aeneas' recitation Erichthonius begat Tros, and from Tros three sons were born — Ilus, Assaracus, and Ganymede — and Ilus again begat peerless Laomedon.",
-          "citation": "Iliad 11.371–372; 20.219–236"
+          "claim": "In Aeneas' recitation Dardanus begat a son, King Erichthonius; Erichthonius begat Tros, from Tros three sons were born — Ilus, Assaracus, and Ganymede — and Ilus again begat peerless Laomedon. The barrow in the plain is that of 'Ilus the Dardanid', an elder of old, a name Homer gives Priam too.",
+          "citation": "Iliad 20.219–236; 11.371–372; 3.303"
         },
         {
           "who": "Pseudo-Apollodorus",
           "sources": [
             "apollodorus"
           ],
-          "claim": "Dardanus' elder son Ilus died childless; Erichthonius succeeded and begat Tros, whose son Ilus founded Ilium and begat Laomedon — two different men named Ilus in one stemma.",
+          "claim": "Dardanus had sons Ilus and Erichthonius, of whom Ilus died childless; Erichthonius succeeded and begat Tros, whose son Ilus founded Ilium and begat Laomedon — two different men named Ilus in one stemma.",
           "citation": "Bibliotheca 3.12.2–3"
         }
       ],
-      "significance": "Homer's plain keeps a tomb of Ilus son of Dardanus while the royal roll makes Laomedon the grandson of Tros through another Ilus; Apollodorus resolves the clash by making the Dardanid Ilus a childless elder brother and the founder of Ilium a younger namesake.",
-      "verification": "✓ verified — Iliad 11.371–372 (Ilus son of Dardanus) against Iliad 20.230–236 and Bibliotheca 3.12.2–3 (childless elder Ilus; founder Ilus son of Tros) confirmed against the pinned corpus."
+      "significance": "both tellers make Laomedon the son of Ilus son of Tros; they part over Dardanus' sons. Homer's line runs from Dardanus through Erichthonius, and his 'Ilus the Dardanid' of the barrow need mean no more than a descendant of Dardanus; Apollodorus gives Dardanus a second son Ilus who died childless, so that the name stands twice in one stemma.",
+      "verification": "✓ verified — Iliad 20.219–236 (Dardanus, Erichthonius, Tros, Ilus, Laomedon), Iliad 11.371–372 and 3.303 (Ilus and Priam each called Dardanid) and Bibliotheca 3.12.2–3 (a childless Ilus son of Dardanus; the founder Ilus son of Tros, father of Laomedon) confirmed against the pinned corpus."
     },
     {
       "topic": "troilus-paternity",
@@ -2708,12 +2799,12 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "The flight has no stepmother's grain-plot: Cretheus' wife Demodice (others name her Biadice) desired Phrixus, son of Athamas, and when refused accused him falsely of assault, so that Cretheus persuaded Athamas to put the youth to death.",
-          "citation": "Astronomica 2.20.2"
+          "claim": "Beside Ino's parched seed-grain, which he calls the chief cause of the flight, Hyginus records another telling: Cretheus' wife Demodice (others name her Biadice) desired Phrixus, son of Athamas, and when refused accused him falsely of assault, so that Cretheus persuaded Athamas to put the youth to death.",
+          "citation": "Astronomica 2.20.1–2.20.2; Fabulae 2"
         }
       ],
-      "significance": "the same flight is driven by two different households' malice — Apollodorus' jealous stepmother Ino faking an oracle against Nephele's children, versus Hyginus' spurned Demodice, wife of Cretheus, framing the boy in a Potiphar's-wife pattern. The atlas keeps a single Phrixus node with both motives tagged to this topic.",
-      "verification": "✓ verified — Bibliotheca 1.9.1 and Astronomica 2.20.2 confirmed against the pinned corpus; Hyginus' Demodice/Biadice variant and its Cretheus framing are explicit in the Astronomica passage."
+      "significance": "the same flight is driven by two different households' malice — Apollodorus' jealous stepmother Ino faking an oracle against Nephele's children, versus the spurned Demodice, wife of Cretheus, of the telling Hyginus records beside Ino's, framing the boy in a Potiphar's-wife pattern. The atlas keeps a single Phrixus node with both motives tagged to this topic.",
+      "verification": "✓ verified — Bibliotheca 1.9.1 and Astronomica 2.20.2 confirmed against the pinned corpus; Hyginus' Demodice/Biadice variant and its Cretheus framing are explicit in the Astronomica passage; Hyginus also gives Ino's parched grain as the chief cause of the flight (Astronomica 2.20.1; Fabulae 2)."
     },
     {
       "topic": "ram-golden-ram-parentage",
@@ -2781,12 +2872,12 @@
           "sources": [
             "ovid"
           ],
-          "claim": "Ovid draws the warden of the winds into the founder's orbit in the wandering-hero narrative, so that mortal founder and wind-king slide together.",
-          "citation": "Metamorphoses 14.223–224"
+          "claim": "Ovid calls Ceyx's wife Alcyone \"Aeolis\" and makes her father \"Hippotades,\" who holds the strong winds in prison; while she broods on the sea for seven winter days, Aeolus keeps the winds in and gives his grandchildren a calm sea. He never says outright that the wind-keeper is the patriarch.",
+          "citation": "Metamorphoses 11.431–432, 11.444, 11.573, 11.745–748"
         }
       ],
       "significance": "the trunk of the broadest mortal house in Greek myth is, by a later confusion, fused with a minor wind-god — exactly the kind of same-name collision the source lens exists to keep apart.",
-      "verification": "✓ verified — Odyssey 10.1–2 names the wind-keeper \"son of Hippotas\"; Fabulae 125's \"Aeolus son of Hellen\" conflation confirmed on ToposText. Ovid Met. 14.223 calls the wind-king \"Hippotades,\" so his role here is association, not an explicit renaming — the prose attributes the explicit equation to Hyginus alone."
+      "verification": "✓ verified — Odyssey 10.1–2 names the wind-keeper \"son of Hippotas\"; Fabulae 125's \"Aeolus son of Hellen\" conflation confirmed on ToposText. Ovid Met. 14.223–224 calls the wind-king \"Hippotades\" with no merger, and Met. 11.431 and 11.573 make Alcyone \"Aeolis\" and the wind-keeper Hippotades her father, an implicit equation, not an explicit renaming — the prose attributes the explicit equation to Hyginus alone."
     },
     {
       "topic": "reason-for-sisyphus-punishment",
@@ -2916,8 +3007,8 @@
           "sources": [
             "apollonius"
           ],
-          "claim": "Minyas son of Aeolus built long ago the city of Orchomenus bordering on the Cadmeians; Jason's mother Alcimede was born of Clymene daughter of Minyas.",
-          "citation": "Argonautica 1.228–233, 3.1077"
+          "claim": "Minyas the Aeolid built long ago the city of Orchomenus bordering on the Cadmeians; Jason's mother Alcimede was born of Clymene daughter of Minyas.",
+          "citation": "Argonautica 1.228–233, 3.1093–1095"
         },
         {
           "who": "Hyginus",
@@ -2928,8 +3019,8 @@
           "citation": "Fabulae 14.4"
         }
       ],
-      "significance": "the name-giving king of the Minyae is either a Boeotian descendant of Phlegyas through Chryses or an Aeolid founder — two genealogies that cannot share one parent without merging incompatible royal lines.",
-      "verification": "✓ verified — Pausanias 9.36.4–9.36.6 (Chryses → Minyas) and Argonautica 3.1077 (Minyas son of Aeolus) confirmed against Perseus."
+      "significance": "the name-giving king of the Minyae is either Pausanias' son of Chryses — Poseidon's son by Chrysogeneia, daughter of Sisyphus' son Almus, and so no descendant of Phlegyas — or Apollonius' Aeolid founder; the two genealogies give him rival fathers only if Apollonius' \"Aeolid\" means a son of Aeolus rather than a descendant.",
+      "verification": "✓ verified — Pausanias 9.36.4–9.36.6 (Chryses → Minyas) and Argonautica 3.1094 (Αἰολίδην Μινύην, Minyas the Aeolid) confirmed against Perseus."
     },
     {
       "topic": "cause-of-athamas-madness",
@@ -2954,10 +3045,18 @@
           ],
           "claim": "Juno, jealous of Ino's pride in her divine foster-child and her good fortune, descends to the underworld and sends the Fury Tisiphone to madden Athamas and Ino.",
           "citation": "Metamorphoses 4.416–542"
+        },
+        {
+          "who": "Hyginus",
+          "sources": [
+            "hyginus"
+          ],
+          "claim": "Athamas, driven mad by Jove, slew his son Learchus; elsewhere Hyginus says that because Semele had lain with Jove, Juno was hostile to her whole race, and so Athamas in madness killed his son with arrows while hunting.",
+          "citation": "Fabulae 2, 5"
         }
       ],
-      "significance": "the madness that destroys Athamas' house is bare \"wrath of Hera\" in one account, divine jealousy over the nursing of Dionysus in another — the same catastrophe with different theological causes.",
-      "verification": "✓ verified — Bibliotheca 1.9.2 (simple Hera-wrath) and 3.4.3 (Dionysus-nursing), Ovid Met. 4.416–542 (Juno and Tisiphone) confirmed."
+      "significance": "Apollodorus and Ovid root the madness in the same wrath — Hera's anger over Athamas and Ino's rearing of Dionysus, Semele's son by Zeus, which in Ovid Juno carries out through the Fury Tisiphone; Hyginus divides, once making Jove himself the sender of the madness, once tracing it to Juno's hostility to Semele's whole race — the same catastrophe with different theological causes.",
+      "verification": "✓ verified — Bibliotheca 1.9.2 (simple Hera-wrath) and 3.4.3 (Dionysus-nursing), Ovid Met. 4.416–542 (Juno and Tisiphone) confirmed; Hyginus Fabulae 2 (driven mad by Jove) and 5 (Juno hostile to Semele's race) added."
     },
     {
       "topic": "melicertes-death-cauldron-vs-leap",
@@ -3025,12 +3124,12 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Pelias is the son of Cretheus and Tyro — a mortal father in place of the god.",
-          "citation": "Fabulae 12"
+          "claim": "In the tale of the one-sandalled man Pelias is the son of Cretheus and Tyro — a mortal father in place of the god; yet Hyginus' own list of the sons of Neptune names Neleus and Pelias by Tyro.",
+          "citation": "Fabulae 12, 157"
         }
       ],
-      "significance": "the usurper of Iolcus who launches the Argonaut voyage is a son of Poseidon in the mainstream and a son of the mortal Cretheus in Hyginus — the divine paternity that dignifies the antagonist is not universal.",
-      "verification": "✓ verified — Odyssey 11.253–254 and Bibliotheca 1.9.8 (Poseidon) against Fabulae 12 (Cretheus)."
+      "significance": "the usurper of Iolcus who launches the Argonaut voyage is a son of Poseidon in the mainstream and a son of the mortal Cretheus in one of Hyginus' tales, though Hyginus himself is divided — the divine paternity that dignifies the antagonist is not universal.",
+      "verification": "✓ verified — Odyssey 11.253–254 and Bibliotheca 1.9.8 (Poseidon) against Fabulae 12 (Cretheus); Hyginus' own list of Neptune's sons (Fabulae 157) names Pelias by Tyro."
     },
     {
       "topic": "aethlius-paternity",
@@ -3113,7 +3212,7 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Cecrops was born from the earth, half man and half serpent, and was the first to establish laws and marriage rites.",
+          "claim": "Cecrops, son of Terra (Earth), heads the list of the kings of the Athenians.",
           "citation": "Fabulae 48"
         },
         {
@@ -3189,8 +3288,8 @@
           "sources": [
             "pausanias"
           ],
-          "claim": "Poseidon, not Aegeus, lay with Aethra on the island Sphaeria after a dream from Athena — the divine father.",
-          "citation": "Description of Greece 2.33.1"
+          "claim": "Poseidon is said to have lain with Aethra on the island Sphaeria after a dream from Athena, and when Minos denied that Theseus was Poseidon's son, Theseus is said to have brought up from the sea the ring Minos threw in; in the Troezenian legend Pausanias also records, Aegeus left the tokens for the child.",
+          "citation": "Description of Greece 2.33.1, 1.17.3, 1.27.8"
         },
         {
           "who": "Hyginus",
@@ -3202,7 +3301,7 @@
         }
       ],
       "significance": "the founder-hero of Athens is the son of a mortal king, of the sea-god, or of both at once — a paternity the city itself never settled, half-claiming Theseus for the Aegean.",
-      "verification": "✓ verified — Iliad 1.265 (son of Aegeus); Bibliotheca 3.15.7 and Hyginus 37 (the same-night reconciliation); Pausanias 2.33.1 (Poseidon at Sphaeria)."
+      "verification": "✓ verified — Iliad 1.265 (son of Aegeus); Bibliotheca 3.15.7 and Hyginus 37 (the same-night reconciliation); Pausanias 2.33.1 (Poseidon at Sphaeria), 1.17.3 (Minos' ring) and 1.27.8 (Aegeus' tokens)."
     },
     {
       "topic": "theseus-amazon-wife-name",
@@ -3227,7 +3326,7 @@
           "sources": [
             "apollodorus"
           ],
-          "claim": "In the war's aftermath, Theseus killed Hippolyte — the rival name for the same campaign.",
+          "claim": "Some call the captive Melanippe, and Simonides calls her Hippolyte — rival names for the same Amazon.",
           "citation": "Epitome 1.16"
         },
         {
@@ -3235,20 +3334,20 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "The Amazon campaign is told with the rival names in the tradition of the Attic war.",
-          "citation": "Fabulae 250"
+          "claim": "The Amazon is Antiope: Hercules gave her to Theseus as a captive, she bore him Hippolytus, and Theseus killed her because of an oracle of Apollo.",
+          "citation": "Fabulae 30, 241, 250"
         },
         {
           "who": "Pausanias",
           "sources": [
             "pausanias"
           ],
-          "claim": "The Amazon whom Theseus carried off is named differently in competing accounts; he records the Amazonium and Hippolyte's tomb at Megara.",
+          "claim": "The Amazon is Antiope in every account he gives — carried off by Peirithous and Theseus in Pindar, or in Hegias of Troezen surrendering Themiscyra for love of Theseus; Hippolyte is her sister, who led the Amazons against Athens and died of grief at Megara, where her tomb stands.",
           "citation": "Description of Greece 1.2.1, 1.41.7"
         }
       ],
       "significance": "the warrior bride who bore Hippolytus is Antiope in Apollodorus' list, Melanippe in others, and Hippolyte in Simonides — three names for one captive, and she must never be merged with Antiope the Theban mother of Amphion.",
-      "verification": "✓ verified — Epitome 1.16 (Antiope and Hippolyte in the same passage); Fabulae 250; Pausanias 1.2.1, 1.41.7."
+      "verification": "✓ verified — Epitome 1.16 (Antiope, Melanippe and Simonides' Hippolyte in the same passage); Fabulae 30, 241, 250 (Antiope); Pausanias 1.2.1, 1.41.7 (Antiope, and Hippolyte her sister)."
     },
     {
       "topic": "odysseus-paternity",
@@ -3265,8 +3364,8 @@
           "sources": [
             "homer"
           ],
-          "claim": "Odysseus is the son of Laertes; in the underworld Anticleia names Laertes' kindness and her grief for her son.",
-          "citation": "Iliad 3.201–204; Odyssey 11.85–96, 11.187–196"
+          "claim": "Odysseus is the son of Laertes; in the underworld Anticleia tells of Laertes grieving in the country for his son's return, and says she herself died of longing for Odysseus, his counsels and his gentleness.",
+          "citation": "Iliad 3.200; Odyssey 11.85–96, 11.187–203"
         },
         {
           "who": "Pseudo-Apollodorus",
@@ -3281,7 +3380,7 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Sisyphus seduced Anticleia while she delayed at his court; some writers accordingly call Odysseus Sisyphean for his shrewdness.",
+          "claim": "Sisyphus seduced Anticleia while he delayed at her father Autolycus' house; some writers accordingly call Odysseus Sisyphean for his shrewdness.",
           "citation": "Fabulae 201"
         }
       ],
@@ -3379,8 +3478,8 @@
           "sources": [
             "homer"
           ],
-          "claim": "Penelope keeps faith; Amphinomus alone among the suitors wins her favour with his good manners, and Odysseus slays him at the bow-feast — not his wife.",
-          "citation": "Odyssey 16.395–430; 18.125–165; 22.89–103; 23.171–204"
+          "claim": "Penelope keeps faith; Amphinomus pleases her most of the suitors with his words, for he has good sense; Odysseus warns him to go home, but Athena binds him to fall by Telemachus' spear, and Telemachus strikes him down in the slaughter of the suitors — Penelope lives to know her husband again.",
+          "citation": "Odyssey 16.394–398; 18.125–157; 22.89–98; 23.171–204"
         },
         {
           "who": "Pseudo-Apollodorus",
@@ -3392,7 +3491,7 @@
         }
       ],
       "significance": "the prudent Dulichian suitor whom Homer marks for death while Penelope survives becomes, in another ending, the alleged lover whose betrayal costs the queen her life at her husband's hand — a slander even harsher than the Antinous exile tradition.",
-      "verification": "✓ verified — Odyssey 16–18, 22–23 (faithful Penelope, Amphinomus slain) against Epitome 7.39 confirmed against the pinned corpus (Perseus)."
+      "verification": "✓ verified — Odyssey 16–18, 22–23 (faithful Penelope, Amphinomus slain by Telemachus) against Epitome 7.39 confirmed against the pinned corpus (Perseus)."
     },
     {
       "topic": "odysseus-death",
@@ -3412,8 +3511,8 @@
           "sources": [
             "homer"
           ],
-          "claim": "Odysseus is reunited with Penelope, reconciled with Laertes, and survives the feud of the suitors' kin when Athena stays the slaughter.",
-          "citation": "Odyssey 23.171–204; 24.330–360"
+          "claim": "Odysseus is reunited with Penelope, reconciled with Laertes, and survives the feud of the suitors' kin when Athena stays the slaughter; Teiresias foretells him a gentle death ἐξ ἁλός (\"far from the sea\", or \"out of the sea\") when sleek old age has worn him down, his people prosperous around him.",
+          "citation": "Odyssey 11.134–137; 23.171–204; 23.281–284; 24.330–360; 24.528–548"
         },
         {
           "who": "Pseudo-Apollodorus",
@@ -3432,8 +3531,8 @@
           "citation": "Epitome 7.40"
         }
       ],
-      "significance": "the man of many wiles either dies in his bed on Ithaca after Athena's peace, is killed by the son he begot on Circe, or ends his days as an exile in Aetolia — three incompatible closures to the same homecoming.",
-      "verification": "✓ verified — Odyssey 23–24 (survival); Epitome 7.36–7.37 (Telegonus); Epitome 7.40 (Neoptolemus' judgment and Aetolian death) confirmed against the pinned corpus (Perseus)."
+      "significance": "the man of many wiles either lives on after Athena's peace to the gentle death in old age that Teiresias foretold, is killed by the son he begot on Circe, or ends his days as an exile in Aetolia — three incompatible closures to the same homecoming.",
+      "verification": "✓ verified — Odyssey 23–24 (survival) and 11.134–137, 23.281–284 (Teiresias' prophecy); Epitome 7.36–7.37 (Telegonus); Epitome 7.40 (Neoptolemus' judgment and Aetolian death) confirmed against the pinned corpus (Perseus)."
     },
     {
       "topic": "odysseus-thesprotian-kingship",
@@ -3444,7 +3543,8 @@
         "callidice-thesprotian",
         "polypoetes-thesprotian",
         "poliporthes",
-        "tiresias"
+        "tiresias",
+        "telemachus"
       ],
       "claims": [
         {
@@ -3452,8 +3552,8 @@
           "sources": [
             "homer"
           ],
-          "claim": "After reunion with Penelope and Athena's peace with the suitors' kin, Odysseus remains on Ithaca; Telemachus is his only named son by Penelope.",
-          "citation": "Odyssey 23.171–204; 24.330–360"
+          "claim": "Telemachus is Odysseus' only son (\"Odysseus begot me as his only son\"); and after the suitors' slaughter Odysseus tells Penelope of the journey Teiresias laid on him: to go forth to many cities of men bearing an oar, till he comes to men who know nothing of the sea, to sacrifice to Poseidon and return home; and Teiresias foretold him a gentle death in sleek old age among a prosperous people.",
+          "citation": "Odyssey 11.121–137; 16.117–120; 23.264–284"
         },
         {
           "who": "Pseudo-Apollodorus",
@@ -3464,8 +3564,8 @@
           "citation": "Epitome 7.34–7.35"
         }
       ],
-      "significance": "Homer closes with the king at home beside one son; Apollodorus sends him abroad again as a Thesprotian ruler and adds a second son on Ithaca — a post-homecoming chapter Homer never tells.",
-      "verification": "✓ verified — Odyssey 23–24 against Epitome 7.34–7.35 confirmed against the pinned corpus (Perseus)."
+      "significance": "Homer closes with the king at home beside one son, with only the inland journey Teiresias laid on him still to come; Apollodorus makes that journey a Thesprotian reign, with a son by Callidice, and adds another son on Ithaca — a post-homecoming chapter Homer never tells.",
+      "verification": "✓ verified — Odyssey 11.121–137, 16.117–120 and 23.264–284 against Epitome 7.34–7.35 confirmed against the pinned corpus (Perseus)."
     },
     {
       "topic": "who-erechtheus-slew",
@@ -3556,12 +3656,18 @@
           "sources": [
             "pausanias"
           ],
-          "claim": "In the genealogy Ion is plainly the son of Xuthus — yet Pausanias also records the Acropolis-cave tradition that Apollo met Creusa there, the version Euripides dramatizes in which the god, not Xuthus, is Ion's true father.",
+          "claim": "Ion is the son of Xuthus by the daughter of Erechtheus; below the Gateway of the Acropolis Pausanias shows the cave where Apollo is believed to have met Creusa, daughter of Erechtheus, but he names no child of that meeting.",
           "citation": "Description of Greece 7.1.2, 1.28.4"
+        },
+        {
+          "who": "Euripides (Ion)",
+          "sources": [],
+          "claim": "The god, not Xuthus, is Ion's true father: Apollo met Creusa in the cave below the Acropolis, and Ion is his son.",
+          "outside": true
         }
       ],
-      "significance": "the eponym of the Ionians is the lawful son of the Hellene Xuthus in the systematic genealogy, but an Attic cult-tradition makes him secretly Apollo's — turning Athens itself, not Thessaly, into the cradle of the Ionian race.",
-      "verification": "✓ verified — Bibliotheca 1.7.3 (Xuthus the father) and Pausanias 1.28.4 (Apollo met Creusa in the cave below the Acropolis); the explicit Apollo-paternity is Euripides' Ion, out of the seven-source set, so it is carried only as the Pausanias-reported cult tradition."
+      "significance": "the eponym of the Ionians is the lawful son of the Hellene Xuthus in every teller who names his father, but in Euripides' Ion, outside the seven, he is secretly Apollo's — the meeting Pausanias places in the cave below the Acropolis — turning Athens itself, not Thessaly, into the cradle of the Ionian race.",
+      "verification": "✓ verified — Bibliotheca 1.7.3 and Description of Greece 7.1.2 (Xuthus the father) and Pausanias 1.28.4 (Apollo met Creusa in the cave below the Acropolis, no child named); the explicit Apollo-paternity is Euripides' Ion, out of the seven-source set, so it is carried as an outside claim."
     },
     {
       "topic": "achaean-eponym",
@@ -3641,25 +3747,25 @@
       ],
       "claims": [
         {
-          "who": "Pseudo-Apollodorus / the Aeolid tradition",
-          "sources": [
-            "apollodorus"
-          ],
-          "claim": "Perieres is a son of Aeolus, listed among the Aeolids who married Gorgophone.",
-          "citation": "Bibliotheca 1.9.5"
-        },
-        {
-          "who": "Pseudo-Apollodorus / Pausanias (the Laconian line)",
+          "who": "Pseudo-Apollodorus, Pausanias / the Aeolid tradition",
           "sources": [
             "apollodorus",
             "pausanias"
           ],
-          "claim": "\"Many say that Perieres was not the son of Aeolus but of Cynortas, son of Amyclas\" — the Spartan stemma.",
-          "citation": "Bibliotheca 3.10.3; Description of Greece 3.1.3"
+          "claim": "Perieres is a son of Aeolus, listed among the Aeolids; he took Messene and married Gorgophone, and Pausanias too calls him the son of Aeolus.",
+          "citation": "Bibliotheca 1.7.3, 1.9.5; Description of Greece 2.21.7, 4.2.2, 6.22.2"
+        },
+        {
+          "who": "Pseudo-Apollodorus (the Laconian line)",
+          "sources": [
+            "apollodorus"
+          ],
+          "claim": "\"Many say that Perieres was not the son of Aeolus but of Cynortas, son of Amyclas\" — the Spartan stemma, which Apollodorus follows when he comes to the family of Atlas.",
+          "citation": "Bibliotheca 1.9.5, 3.10.3"
         }
       ],
       "significance": "the seam where the Aeolid stemma meets the Laconian one — Perieres belongs to Thessaly's house of Aeolus or to the Spartan line of Amyclas, and the marriage to Gorgophone (a Perseid) sits on whichever side the teller chooses.",
-      "verification": "✓ verified — Apollodorus himself reports both at 1.9.5 and 3.10.3 (\"many say… of Cynortas\")."
+      "verification": "✓ verified — Apollodorus himself reports both: a son of Aeolus at 1.7.3 and 1.9.5, where \"many say… of Cynortas\", and a son of Cynortes at 3.10.3; Pausanias calls him son of Aeolus (2.21.7, 4.2.2, 6.22.2), and his 3.1.3 gives Cynortas a son Oebalus, not Perieres."
     },
     {
       "topic": "tyndareus-parentage",
@@ -3739,26 +3845,28 @@
       ],
       "claims": [
         {
-          "who": "Homer / Pseudo-Apollodorus (mainline)",
+          "who": "Homer / Pseudo-Apollodorus / Hyginus (mainline)",
           "sources": [
             "homer",
-            "apollodorus"
+            "apollodorus",
+            "hyginus"
           ],
-          "claim": "Leda, wife of Tyndareus, bore Helen to Zeus (who came as a swan).",
-          "citation": "Odyssey 11.298–300; Bibliotheca 3.10.7"
+          "claim": "Leda, wife of Tyndareus, bore Helen to Zeus. Homer calls Helen the daughter of Zeus and names Castor and Polydeuces, Leda's sons, her brothers born of one mother; in Apollodorus and Hyginus Zeus comes to Leda as a swan.",
+          "citation": "Iliad 3.236–238, 3.418; Odyssey 11.298–300, 4.219; Bibliotheca 3.10.7; Fabulae 77"
         },
         {
-          "who": "Hyginus / Pausanias (the egg of Nemesis)",
+          "who": "Pseudo-Apollodorus (some say) / Hyginus / Pausanias (the egg of Nemesis)",
           "sources": [
+            "apollodorus",
             "hyginus",
             "pausanias"
           ],
-          "claim": "Zeus pursued Nemesis, who laid an egg merely brought to Leda; Helen's true mother is Nemesis, Leda only her nurse.",
-          "citation": "Astronomica 2.8; Description of Greece 1.33.7"
+          "claim": "Zeus pursued Nemesis, who laid an egg merely brought to Leda; Helen's true mother is Nemesis, Leda only her nurse. Apollodorus gives this as what some say; Hyginus tells the egg first, then the swan and Leda, and leaves the matter undecided.",
+          "citation": "Bibliotheca 3.10.7; Astronomica 2.8; Description of Greece 1.33.7"
         }
       ],
       "significance": "the most beautiful woman in the world is the daughter of a Spartan queen or of the goddess of retribution herself — and at Rhamnous Nemesis was worshipped as Helen's mother.",
-      "verification": "✓ verified — Bibliotheca 3.10.7 (Leda) and Apollodorus' own \"some say Nemesis\" against Description of Greece 1.33.7 and Astronomica 2.8 (the egg)."
+      "verification": "✓ verified — Homer's Helen, daughter of Zeus and sister by one mother of Leda's sons (Iliad 3.236–238, 3.418; Odyssey 11.298–300, 4.219), Bibliotheca 3.10.7 and Fabulae 77 (Leda and the swan), and the egg of Nemesis in Apollodorus' own \"some say\" (Bibliotheca 3.10.7), Description of Greece 1.33.7 and Astronomica 2.8, where Hyginus leaves the matter undecided."
     },
     {
       "topic": "helen-phantom-egypt",
@@ -3843,8 +3951,8 @@
           "sources": [
             "apollonius"
           ],
-          "claim": "Leda bore the two at a single birth in the house of Tyndareus.",
-          "citation": "Argonautica 1.146–150"
+          "claim": "Leda bore the two at a single birth in the house of Tyndareus; yet the poet calls Polydeuces both Tyndarid and son of Zeus, and the pair the sons of Zeus.",
+          "citation": "Argonautica 1.146–150, 2.41–43, 2.163, 4.650–651"
         },
         {
           "who": "Pseudo-Apollodorus / Hyginus",
@@ -3857,7 +3965,7 @@
         }
       ],
       "significance": "whether the Dioscuri are wholly Tyndareus' mortal sons or a split mortal/immortal pair is the very point of their myth — for it is Polydeuces' divine half that he shares with dead Castor so the two alternate between Olympus and the grave.",
-      "verification": "✓ verified — Odyssey 11.298–304 (both Tyndareus', alternating life) and Argonautica 1.146–150 (one birth in Tyndareus' house) against Bibliotheca 3.10.7 and Fabulae 77 (the split paternity)."
+      "verification": "✓ verified — Odyssey 11.298–304 (both Tyndareus', alternating life) and Argonautica 1.146–150 (one birth in Tyndareus' house, though 2.43, 2.163 and 4.650–651 call Polydeuces and the pair sons of Zeus) against Bibliotheca 3.10.7 and Fabulae 77 (the split paternity)."
     },
     {
       "topic": "phocus-murder",
@@ -3881,12 +3989,12 @@
           "sources": [
             "pausanias"
           ],
-          "claim": "The Aeginetan and Phocian traditions weigh the guilt differently — Telamon protested before Aeacus that he had no hand in it, and the blame is variously fixed; both brothers go into exile.",
-          "citation": "Description of Greece 2.29.9–10"
+          "claim": "Telamon and Peleus drew Phocus into a pentathlon, and when it was Peleus' turn to hurl the stone he struck Phocus on purpose, to please their mother; the sons of Endeis fled by ship, and Telamon, who denied plotting the death, was condemned as implicated and sailed to Salamis. Elsewhere too Pausanias has Peleus plot to kill Phocus on his return to Aegina.",
+          "citation": "Description of Greece 2.29.9–10, 10.30.4"
         }
       ],
       "significance": "the founding crime of the Aeacid diaspora — which sent Telamon to Salamis and Peleus to Phthia, and so seeded the two greatest Greek houses of the Trojan War — cannot agree on which brother's hand threw the fatal discus.",
-      "verification": "✓ verified — Bibliotheca 3.12.6 (Telamon by the cast of the quoit, both exiled) against Pausanias 2.29.9–10 (Telamon's plea of innocence and the divided Aeginetan tradition)."
+      "verification": "✓ verified — Bibliotheca 3.12.6 (Telamon by the cast of the quoit, both exiled) against Pausanias 2.29.9–10 and 10.30.4 (Peleus' deliberate cast; Telamon's plea of innocence and his condemnation as implicated)."
     },
     {
       "topic": "marpessa-suitor",
@@ -3994,12 +4102,12 @@
           "sources": [
             "ovid"
           ],
-          "claim": "Names him \"Mavortius\" — the hero sprung of Mars (Ares).",
-          "citation": "Metamorphoses 8.437"
+          "claim": "Calls him Oeneus' son — \"Oenides\" — and has Althaea ask whether happy Oeneus shall enjoy his victorious son; his \"Mavortius\" (the martial one) may allude to Mars (Ares) but states no paternity.",
+          "citation": "Metamorphoses 8.414, 8.437, 8.486"
         }
       ],
       "significance": "the boar-slayer of Calydon is, in the older epic, simply the son of mortal Oeneus; the later mythographers slip the war-god into his begetting, so that the hero whose temper destroys his own house carries Ares' blood. Apollodorus preserves both readings side by side.",
-      "verification": "✓ verified — Iliad 9.543 (Οἰνῆος… Μελέαγρος) and Bibliotheca 1.8.2 (\"they say… by Ares\") confirmed against Perseus; Hyginus 171 and Ovid Met. 8.437 (\"Mavortius\") corroborate the divine paternity."
+      "verification": "✓ verified — Iliad 9.543 (Οἰνῆος… Μελέαγρος) and Bibliotheca 1.8.2 (\"they say… by Ares\") confirmed against Perseus; Hyginus 171 corroborates the divine paternity, while Ovid names Oeneus the father (Met. 8.414, 8.486) and his \"Mavortius\" (8.437) is an epithet, not a paternity."
     },
     {
       "topic": "deianira-parentage",
@@ -4154,11 +4262,11 @@
           "citation": "Bibliotheca 3.9.2"
         },
         {
-          "who": "Pseudo-Apollodorus (Boeotian)",
+          "who": "Pseudo-Apollodorus (Schoeneus)",
           "sources": [
             "apollodorus"
           ],
-          "claim": "Elsewhere the same author calls the boar-hunt Atalanta \"daughter of Schoeneus,\" the Boeotian.",
+          "claim": "Elsewhere the same author calls the boar-hunt Atalanta \"daughter of Schoeneus,\" from Arcadia.",
           "citation": "Bibliotheca 1.8.2"
         },
         {
@@ -4166,12 +4274,20 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Gives both: \"Atalanta, daughter of Iasus and Clymene\" (Arcadian) against the Boeotian Atalanta \"daughter of Schoeneus\" of the foot-race.",
-          "citation": "Fabulae 70, 185"
+          "claim": "Gives both: \"Atalanta, daughter of Iasius,\" who exposed her son by Meleager on Mount Parthenius, against \"Atalanta, daughter of Schoeneus,\" at the boar-hunt and in the foot-race.",
+          "citation": "Fabulae 70, 99, 173, 185, 244"
+        },
+        {
+          "who": "Ovid",
+          "sources": [
+            "ovid"
+          ],
+          "claim": "The swift virgin whom Hippomenes wins in the footrace is Schoeneia, daughter of Schoeneus.",
+          "citation": "Metamorphoses 10.609, 10.660"
         }
       ],
-      "significance": "the huntress comes in two homelands — the wild Arcadian exposed to the bear, and the Boeotian runner of the golden-apple race — and the ancient mythographers, Apollodorus among them, never settle which Atalanta is which, sometimes splitting her in two and sometimes merging her.",
-      "verification": "✓ verified — Bibliotheca 3.9.2 (Iasus/Clymene) and 1.8.2 (Schoeneus) carry both filiations; Hyginus 70 and 185 confirm the Arcadian and Boeotian parentages respectively, checked against Perseus/ToposText."
+      "significance": "the huntress comes with two fathers — Iasus, who exposed her at birth, and Schoeneus — and the ancient mythographers, Apollodorus among them, never settle which Atalanta is which, sometimes splitting her in two and sometimes merging her.",
+      "verification": "✓ verified — Bibliotheca 3.9.2 (Iasus/Clymene) and 1.8.2 (Schoeneus) carry both filiations; Hyginus 70 and 99 (Iasius) and 173, 185 and 244 (Schoeneus) carry both as well; Ovid calls the runner Schoeneia (Metamorphoses 10.609, 10.660); checked against the pinned corpus."
     },
     {
       "topic": "atalanta-husband",
@@ -4348,36 +4464,7 @@
         "nemean-lion",
         "orthrus",
         "echidna",
-        "chimera"
-      ],
-      "claims": [
-        {
-          "who": "Hesiod",
-          "sources": [
-            "hesiod"
-          ],
-          "claim": "The Nemean Lion was borne by Echidna to her own son Orthrus, and reared by Hera in the hills of Nemea.",
-          "citation": "Theogony 326–331"
-        },
-        {
-          "who": "Pseudo-Apollodorus",
-          "sources": [
-            "apollodorus"
-          ],
-          "claim": "The lion is the offspring of Typhon — or, the same handbook adds, it fell from the moon.",
-          "citation": "Bibliotheca 2.5.1"
-        }
-      ],
-      "significance": "the invulnerable lion of Heracles' first labour is either the incest-born whelp of Orthrus and Echidna, a son of Typhon, or a thing dropped from the Moon — three irreconcilable origins for one beast.",
-      "verification": "✓ verified — Theogony 326–331 (Orthrus and Echidna, reared by Hera) and Apollodorus 2.5.1 (Typhon / the lunar variant) confirmed against Perseus."
-    },
-    {
-      "topic": "sphinx-parentage",
-      "title": "Whose child is the Sphinx?",
-      "characters": [
-        "sphinx",
-        "orthrus",
-        "echidna",
+        "chimera",
         "typhon"
       ],
       "claims": [
@@ -4386,7 +4473,46 @@
           "sources": [
             "hesiod"
           ],
-          "claim": "The Sphinx (Phix) was borne by Echidna to Orthrus, sister-beast of the Nemean Lion.",
+          "claim": "The Nemean Lion was borne to Orthrus by \"her\" — Echidna or the Chimaera, for the antecedent is ambiguous — and reared by Hera in the hills of Nemea.",
+          "citation": "Theogony 326–331"
+        },
+        {
+          "who": "Pseudo-Apollodorus",
+          "sources": [
+            "apollodorus"
+          ],
+          "claim": "The lion is an invulnerable beast begotten by Typhon.",
+          "citation": "Bibliotheca 2.5.1"
+        },
+        {
+          "who": "Hyginus",
+          "sources": [
+            "hyginus"
+          ],
+          "claim": "The Nemean Lion, an invulnerable monster, was nourished by Luna (the Moon) in a two-mouthed cave.",
+          "citation": "Fabulae 30"
+        }
+      ],
+      "significance": "the invulnerable lion of Heracles' first labour is either the whelp of Orthrus by Echidna or by the Chimaera, reared by Hera, or a son of Typhon — and Hyginus gives it to the Moon to nurse in a two-mouthed cave: irreconcilable origins for one beast.",
+      "verification": "✓ verified — Theogony 326–331 (borne to Orthrus by Echidna or the Chimaera, the antecedent being ambiguous; reared by Hera) and Apollodorus 2.5.1 (begotten by Typhon; no lunar variant) confirmed against Perseus; Hyginus Fabulae 30 (nourished by Luna) against the pinned corpus."
+    },
+    {
+      "topic": "sphinx-parentage",
+      "title": "Whose child is the Sphinx?",
+      "characters": [
+        "sphinx",
+        "orthrus",
+        "echidna",
+        "typhon",
+        "chimera"
+      ],
+      "claims": [
+        {
+          "who": "Hesiod",
+          "sources": [
+            "hesiod"
+          ],
+          "claim": "The Sphinx (Phix), sister-beast of the Nemean Lion, was borne to Orthrus by \"her\" — Echidna or the Chimera named just before, for Hesiod's antecedent is ambiguous.",
           "citation": "Theogony 326–327"
         },
         {
@@ -4399,7 +4525,7 @@
         }
       ],
       "significance": "the riddling terror of Thebes descends either from the hound Orthrus or straight from Typhon himself — the same fork that splits her litter-mate the Nemean Lion, now reaching the figure already standing in the Theban sky.",
-      "verification": "✓ verified — Theogony 326–327 (Orthrus and Echidna) and Apollodorus 3.5.8 (Typhon and Echidna) confirmed against Perseus."
+      "verification": "✓ verified — Theogony 326–327 (Orthrus, and a \"she\" who may be Echidna or the Chimera) and Apollodorus 3.5.8 (Typhon and Echidna) confirmed against Perseus."
     },
     {
       "topic": "scylla-parentage",
@@ -4518,7 +4644,7 @@
           "sources": [
             "apollodorus"
           ],
-          "claim": "Heracles armed the Thebans, routed the Minyans at the Cephisus, and slew Erginus; then he marched on Orchomenus and ended the tribute.",
+          "claim": "Having received arms from Athena and taken the command, Heracles killed Erginus, put the Minyans to flight, and compelled them to pay the Thebans double the tribute.",
           "citation": "Bibliotheca 2.4.11"
         },
         {
@@ -4530,7 +4656,7 @@
           "citation": "Description of Greece 9.17.2, 9.37.3–9.37.5"
         }
       ],
-      "significance": "the Minyan king whom Heracles overthrew either dies in the rout that wins Megara for the hero or survives to rebuild Orchomenus and father the builders of Delphi's treasury — the same war, two incompatible fates for the same king.",
+      "significance": "the Minyan king whom Heracles overthrew either dies in the rout that wins Megara for the hero or survives to restore his former wealth and father Trophonius and Agamedes, builders of Apollo's temple at Delphi and of Hyrieus' treasury — the same war, two incompatible fates for the same king.",
       "verification": "✓ verified — Bibliotheca 2.4.11 (Erginus slain) and Pausanias 9.37.3–9.37.4 (peace, late marriage, Trophonius and Agamedes) confirmed against Perseus."
     },
     {
@@ -4539,7 +4665,8 @@
       "characters": [
         "augeas",
         "helios",
-        "poseidon"
+        "poseidon",
+        "eleius-elis"
       ],
       "claims": [
         {
@@ -4555,12 +4682,12 @@
           "sources": [
             "pausanias"
           ],
-          "claim": "Augeas, king of Elis, was reputed a son of Helios; his father is also given as the mortal Eleius, the name shifted from Helios.",
+          "claim": "Eleius had a son Augeas; those who exaggerate his glory give a turn to the name Eleius and make Helius his father.",
           "citation": "Description of Greece 5.1.9"
         }
       ],
       "significance": "the owner of the inexhaustible herds whose stables Heracles must flush is fittingly made a son of the Sun — the divine cattle-lord — though a rival tradition grounds him in Poseidon or in a mortal king of Elis, the glory of the solar descent against a plainer pedigree.",
-      "verification": "✓ verified — Apollodorus 2.5.5 carries Helios with the Poseidon/Phorbas variants; Pausanias 5.1.9 reports the Helios paternity and the Eleius rationalisation, confirmed against Perseus."
+      "verification": "✓ verified — Apollodorus 2.5.5 carries Helios with the Poseidon/Phorbas variants; Pausanias 5.1.9 makes Eleius the father and the Helios paternity a flattering turn of his name, confirmed against the pinned corpus."
     },
     {
       "topic": "eurystheus-slayer",
@@ -4584,12 +4711,12 @@
           "sources": [
             "pausanias"
           ],
-          "claim": "The aged Iolaus, restored to youth for a day, captured Eurystheus and slew him (or took him alive to Alcmene, who put him to death).",
+          "claim": "After the battle with the Heraclids Eurystheus fled from Attica and was killed by Iolaus on the road from Megara to Corinth, where his tomb is shown.",
           "citation": "Description of Greece 1.44.10"
         }
       ],
-      "significance": "the persecutor of Heracles' line falls at last either to the hero's eldest son Hyllus or to his old companion Iolaus, the two who carried Heracles' cause into the next generation — and Alcmene's vengeance on the captive caps the feud that began before Heracles was born.",
-      "verification": "✓ verified — Apollodorus 2.8.1 (Hyllus beheads Eurystheus) and Pausanias 1.44.10 / 1.32.6 (the rejuvenated Iolaus takes him) confirmed against Perseus."
+      "significance": "the persecutor of Heracles' line falls at last either to the hero's eldest son Hyllus or to his old companion Iolaus, the two who carried Heracles' cause into the next generation — and in Apollodorus Alcmene's vengeance on his severed head caps the feud that began before Heracles was born.",
+      "verification": "✓ verified — Apollodorus 2.8.1 (Hyllus beheads Eurystheus) and Pausanias 1.44.10 (Iolaus kills him as he flees, by his tomb on the road from Megara to Corinth) confirmed against Perseus."
     },
     {
       "topic": "hundred-handers-birth-order",
@@ -4758,6 +4885,7 @@
         "hesperia-hesperid",
         "arethusa-hesperid",
         "nyx",
+        "erebus",
         "atlas"
       ],
       "claims": [
@@ -4767,27 +4895,27 @@
             "hesiod"
           ],
           "claim": "Nyx (Night) bore the Hesperides alone, among her dark brood, to guard the golden apples beyond glorious Ocean — no father named.",
-          "citation": "Theogony 215–216"
+          "citation": "Theogony 213–216"
         },
         {
           "who": "Hyginus",
           "sources": [
             "hyginus"
           ],
-          "claim": "The Hesperides are listed among the children of Nox (Night).",
+          "claim": "The Hesperides are listed among the children of Nox (Night) and Erebus.",
           "citation": "Fabulae, preface (Theogony)"
         },
         {
-          "who": "Pseudo-Apollodorus",
+          "who": "Pherecydes (via Hyginus)",
           "sources": [
-            "apollodorus"
+            "hyginus"
           ],
-          "claim": "The golden apples are kept by the Hesperides, daughters of Atlas, in the garden among the Hyperboreans.",
-          "citation": "Bibliotheca 2.5.11"
+          "claim": "When Earth's golden apples were planted in Juno's garden by Mount Atlas, the daughters of Atlas kept plucking them, and Juno set the serpent there as guard — whether these daughters are the Hesperides, whose apples the serpent guards, is not said.",
+          "citation": "Astronomica 2.3.1"
         }
       ],
-      "significance": "the keepers of the golden apples are either fatherless powers of evening sprung from primeval Night (Hesiod, Hyginus) or daughters of the Titan Atlas, anchoring them to the same western edge of the world where he upholds the sky (Apollodorus) — a shift from cosmic abstraction to Titan lineage that mirrors the Moirai's double parentage.",
-      "verification": "✓ verified — Hesiod Theogony 215–216 (Nyx bears the Hesperides) and Apollodorus Bibliotheca 2.5.11 (daughters of Atlas) confirmed against the pinned corpus (Perseus); Hyginus Fabulae preface lists them under Nox."
+      "significance": "the keepers of the golden apples are powers of evening sprung from primeval Night — fatherless in Hesiod, fathered by Erebus in Hyginus — or, if the daughters of Atlas in Pherecydes are the Hesperides, daughters of the Titan, anchored to the same western edge of the world where he upholds the sky: a shift from cosmic abstraction to Titan lineage that mirrors the Moirai's double parentage.",
+      "verification": "✓ verified — Hesiod Theogony 213–216 (Nyx, lying with none, bears the Hesperides), Hyginus Fabulae preface (from Night and Erebus) and Astronomica 2.3.1 (Pherecydes: Atlas' daughters pluck the apples, not named as Hesperides) confirmed against the pinned corpus (Perseus); Bibliotheca 2.5.11 names four Hesperides but gives them no parent."
     },
     {
       "topic": "styx-parentage",
@@ -4871,8 +4999,8 @@
           "sources": [
             "homer"
           ],
-          "claim": "In the Catalogue of Ships, Schedius is captain of the Phocians alongside Epistrophus, son of great-souled Iphitus son of Naubolus.",
-          "citation": "Iliad 2.515–545"
+          "claim": "In the Catalogue of Ships, Schedius and Epistrophus, sons of great-souled Iphitus son of Naubolus, are captains of the Phocians.",
+          "citation": "Iliad 2.517–518"
         },
         {
           "who": "Homer",
@@ -4880,7 +5008,7 @@
             "homer"
           ],
           "claim": "When Hector smites Schedius beneath the collar-bone, he is the son of Iphitus, far the best of the Phocians, king over many men at Panopeus.",
-          "citation": "Iliad 17.275–315"
+          "citation": "Iliad 17.304–311"
         },
         {
           "who": "Homer",
@@ -4888,7 +5016,7 @@
             "homer"
           ],
           "claim": "In the scattered fight at the ships, Hector slew Schedius son of Perimedes, a leader of the Phocians.",
-          "citation": "Iliad 15.515–555"
+          "citation": "Iliad 15.515–516"
         }
       ],
       "significance": "Homer names the same Phocian captain twice with different fathers — Iphitus in the muster-roll and Book 17, Perimedes in Book 15 — so the genealogical line behind one Catalog of Ships entry cannot be stated without a dispute badge.",
@@ -4954,11 +5082,11 @@
           "sources": [
             "apollodorus"
           ],
-          "claim": "After Achilles killed Penthesilea, Thersites mocked the hero's grief for the Amazon; Achilles slew him for it.",
+          "claim": "After Achilles killed Penthesilea and fell in love with her in death, Thersites jeered at him; Achilles slew him for it.",
           "citation": "Epitome 5.1"
         }
       ],
-      "significance": "the reviling common soldier whom Homer leaves alive at Troy's end is, in the Epic Cycle aftermath preserved by Apollodorus, killed by Achilles for jeering at his mourning — an Aethiopis episode outside the Iliad itself.",
+      "significance": "the reviling common soldier, whom the Iliad last shows beaten at the assembly and never kills, is in the Epic Cycle aftermath preserved by Apollodorus slain by Achilles for jeering at him after Penthesilea's death — an Aethiopis episode outside the Iliad itself.",
       "verification": "✓ verified — Iliad 2.211–277 (Thersites beaten, no death) against Epitome 5.1 (Achilles slays Thersites after Penthesilea) confirmed against the pinned corpus (Perseus)."
     },
     {
@@ -5064,12 +5192,12 @@
           "sources": [
             "ovid"
           ],
-          "claim": "Eurydice followed up the steep dark path; fearing to lose her at the threshold of earth, Orpheus looked back — and instantly she slipped away.",
-          "citation": "Metamorphoses 10.77–95"
+          "claim": "Orpheus received Eurydice on the condition that he not turn his eyes back until he had left the vales of Avernus; not far from the margin of the upper earth, fearing she might falter and longing to see her, he looked back — and instantly she slipped away.",
+          "citation": "Metamorphoses 10.50–63"
         }
       ],
       "significance": "both sources agree that a single backward glance destroys the bargain — but Apollodorus sets the safe limit at Orpheus' own house, while Ovid places the fatal test at the threshold of the upper world, so the distance Eurydice must travel in silence and the exact moment of failure differ between the mythographer's spare account and Ovid's psychologically charged scene.",
-      "verification": "✓ verified — Apollodorus Bibliotheca 1.3.2 and Ovid Metamorphoses 10.77–95 confirmed against the pinned corpus (Perseus) and the project's pre-verified canonical facts."
+      "verification": "✓ verified — Apollodorus Bibliotheca 1.3.2 and Ovid Metamorphoses 10.50–63 (citation corrected from 10.77–95) confirmed against the pinned corpus (Perseus) and the project's pre-verified canonical facts."
     },
     {
       "topic": "muse-parentage",
@@ -5077,7 +5205,10 @@
       "characters": [
         "clio",
         "polyhymnia",
-        "urania"
+        "urania",
+        "zeus",
+        "mnemosyne",
+        "uranus"
       ],
       "claims": [
         {
@@ -5101,12 +5232,12 @@
           "sources": [
             "pausanias"
           ],
-          "claim": "A Boeotian tradition holds that Pierus, a Macedonian, came to Thespiae and established nine Muses, changing their names to the present ones; others made the figures called children of the Muses really the sons of the daughters of Pierus.",
-          "citation": "Description of Greece 9.29.3–9.29.4"
+          "claim": "The elegist Mimnermus, he records, makes the elder Muses daughters of Uranus, and other, younger Muses the children of Zeus.",
+          "citation": "Description of Greece 9.29.4"
         }
       ],
-      "significance": "the canonical descent of the Muses from Zeus and Mnemosyne — a single divine sisterhood of memory and song shared by Hesiod and the mythographers — is set against a local Boeotian tradition recorded by Pausanias in which the names, and even the parentage, of the nine are the work of the mortal Pierus, so that genealogies elsewhere traced to \"a Muse\" (the parentage of Linus, of Orpheus) become disputed and locally varying rather than fixed divine descent.",
-      "verification": "✓ verified — Hesiod Theogony 53–62, 75–79, 915–917 (Zeus and Mnemosyne), Pseudo-Apollodorus Bibliotheca 1.3.1 (the nine borne by Memory to Zeus), and Pausanias Description of Greece 9.29.3–9.29.4 (the Pierus tradition) confirmed against the pinned corpus (Perseus) and the project's pre-verified canonical facts."
+      "significance": "the canonical descent of the Muses from Zeus and Mnemosyne — a single divine sisterhood of memory and song shared by Hesiod and the mythographers — is set against the elegist Mimnermus, as Pausanias records him, for whom the elder Muses are daughters of Uranus and only a younger set the children of Zeus; Pausanias also hears that the mortal Pierus established the nine and gave them their present names, and that some made the so-called children of the Muses sons of Pierus' daughters instead.",
+      "verification": "✓ verified — Hesiod Theogony 53–62, 75–79, 915–917 (Zeus and Mnemosyne), Pseudo-Apollodorus Bibliotheca 1.3.1 (the nine borne by Memory to Zeus), and Pausanias Description of Greece 9.29.4 (Mimnermus: the elder Muses daughters of Uranus, the younger of Zeus) confirmed against the pinned corpus (Perseus) and the project's pre-verified canonical facts."
     },
     {
       "topic": "charites-parentage",
@@ -5271,8 +5402,8 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Thrasymedes is a son of Nestor by Eurydice in the catalogue of Trojan contingents.",
-          "citation": "Fabulae (Trojan catalogue)"
+          "claim": "In the catalogue of the host against Troy, Thrasymedes follows Nestor as \"his brother, by Eurydice\", just before Antilochus, son of Nestor; only if he is read as Nestor's son does Eurydice become Nestor's wife, for the text as it stands calls him a brother.",
+          "citation": "Fabulae 97"
         },
         {
           "who": "Pseudo-Apollodorus",
@@ -5284,7 +5415,7 @@
         }
       ],
       "significance": "the queen of sandy Pylos — mother in Apollodorus' full stemma of the princes Homer shows at the feast — bears one name in epic (Eurydice daughter of Clymenus) and another in the mythographer's genealogy (Anaxibia daughter of Cratieus). The same royal household, the same children in later reckoning, but a classic wife-name clash; not to be confused with the homonymous Anaxibia who married Pelias (Bibliotheca 1.9.10).",
-      "verification": "✓ verified — Odyssey 3.450–495 (Eurydice wife of Nestor, daughter of Clymenus), Hyginus Fabulae Trojan catalogue (Thrasymedes by Eurydice), and Pseudo-Apollodorus Bibliotheca 1.9.9 (Anaxibia, daughter of Cratieus) confirmed against the pinned corpus (Perseus)."
+      "verification": "✓ verified — Odyssey 3.450–495 (Eurydice wife of Nestor, daughter of Clymenus), Hyginus Fabulae 97 (Thrasymedes, \"his brother\", by Eurydice), and Pseudo-Apollodorus Bibliotheca 1.9.9 (Anaxibia, daughter of Cratieus) confirmed against the pinned corpus (Perseus)."
     },
     {
       "topic": "pelias-wife-identity",
@@ -5323,7 +5454,8 @@
         "poseidon",
         "periboea-phaeacian",
         "odysseus",
-        "calypso"
+        "calypso",
+        "circe"
       ],
       "claims": [
         {
@@ -5340,19 +5472,19 @@
             "hesiod"
           ],
           "claim": "Calypso was joined to Odysseus in sweet love and bore him Nausithous and Nausinous.",
-          "citation": "Theogony 995–1015"
+          "citation": "Theogony 1017–1018"
         },
         {
           "who": "Hyginus",
           "sources": [
             "hyginus"
           ],
-          "claim": "Calypso lay with Odysseus and bore two sons, Nausithous and Telegonus.",
+          "claim": "Circe lay with Ulysses, conceived, and bore two sons, Nausithous and Telegonus.",
           "citation": "Fabulae 125"
         }
       ],
-      "significance": "Homer's Phaeacian founder is a divine son of Poseidon, while Hesiod and Hyginus attach the name Nausithous to sons of Odysseus by Calypso — either a homonym or a competing genealogy for the same legendary name.",
-      "verification": "✓ verified — Odyssey 7.40–75 (Poseidon and Periboea), Theogony 995–1015 (Calypso and Odysseus), and Hyginus Fabulae 125 confirmed against the pinned corpus (Perseus)."
+      "significance": "Homer's Phaeacian founder is a divine son of Poseidon, while Hesiod and Hyginus attach the name Nausithous to a son of Odysseus — by Calypso in Hesiod, by Circe in Hyginus — either a homonym or a competing genealogy for the same legendary name.",
+      "verification": "✓ verified — Odyssey 7.40–75 (Poseidon and Periboea), Theogony 1017–1018 (Calypso and Odysseus), and Hyginus Fabulae 125 (Circe and Ulysses) confirmed against the pinned corpus (Perseus)."
     },
     {
       "topic": "theoclymenus-parentage",
@@ -5557,8 +5689,8 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Peirithous is son of Ixion, brother of Centaurus.",
-          "citation": "Fabulae 14.2"
+          "claim": "Peirithous is son of Ixion, brother of Centaurus, in the roll of the Argonauts; yet Hyginus' list of the sons of Jove includes Pirithous by Dia, daughter of Deioneus.",
+          "citation": "Fabulae 14.2, 155"
         },
         {
           "who": "Homer",
@@ -5569,8 +5701,8 @@
           "citation": "Iliad 14.317–328, 2.740–741"
         }
       ],
-      "significance": "the Lapith king is Ixionid in the genealogies but divinely begotten in Homer — the same double-paternity pattern as Theseus.",
-      "verification": "✓ verified — Bibliotheca 1.8.2, Fabulae 14.2, Iliad 14.317–328 and 2.740–741 confirmed against the pinned corpus."
+      "significance": "the Lapith king is Ixion's son in Apollodorus' genealogy and divinely begotten in Homer, while Hyginus gives both fathers in different lists — the same double-paternity pattern as Theseus.",
+      "verification": "✓ verified — Bibliotheca 1.8.2, Fabulae 14.2 and 155, Iliad 14.317–328 and 2.740–741 confirmed against the pinned corpus."
     },
     {
       "topic": "amphitrite-parentage",
@@ -5626,11 +5758,18 @@
         {
           "who": "Pseudo-Apollodorus (Stesichorean line)",
           "sources": [
-            "apollodorus",
+            "apollodorus"
+          ],
+          "claim": "Gorgophone, daughter of Perseus, bore Tyndareus, Icarius, Aphareus, and Leucippus to Perieres.",
+          "citation": "Bibliotheca 1.9.5, 3.10.3"
+        },
+        {
+          "who": "Pausanias",
+          "sources": [
             "pausanias"
           ],
-          "claim": "Gorgophone, daughter of Perseus, bore Tyndareus, Icarius, Aphareus, and Leucippus to Perieres (or, in Pausanias, to Oebalus).",
-          "citation": "Bibliotheca 1.9.5, 3.10.3; Description of Greece 3.1.4"
+          "claim": "Gorgophone, daughter of Perseus, bore Aphareus and Leucippus to Perieres; widowed, she married Oebalus and bore him Tyndareus, so that Aphareus is Tyndareus' brother on his mother's side. He names no mother for Icarius or Hippocoon.",
+          "citation": "Description of Greece 3.1.4, 4.2.4, 2.21.7"
         },
         {
           "who": "Pseudo-Apollodorus (rival line)",
@@ -5642,7 +5781,7 @@
         }
       ],
       "significance": "the Spartan royal house forks not only on whether Tyndareus is son of Perieres or of Oebalus (`tyndareus-parentage`), but on whether his mother is a Perseid princess or a Laconian Naiad — the same fork that decides Hippocoon and Icarius' maternity.",
-      "verification": "✓ verified — Bibliotheca 3.10.3–3.10.4 confirmed against the pinned corpus."
+      "verification": "✓ verified — Bibliotheca 1.9.5, 3.10.3–3.10.4 and Description of Greece 3.1.4, 4.2.4, 2.21.7 confirmed against the pinned corpus."
     },
     {
       "topic": "lycaon-mother",
@@ -5702,14 +5841,6 @@
           "citation": "Bibliotheca 3.4.4"
         },
         {
-          "who": "Pseudo-Apollodorus (others)",
-          "sources": [
-            "apollodorus"
-          ],
-          "claim": "Actaeon boasted himself the better hunter.",
-          "citation": "Bibliotheca 3.4.4"
-        },
-        {
           "who": "Hyginus",
           "sources": [
             "hyginus"
@@ -5726,7 +5857,7 @@
           "citation": "Metamorphoses 3.138–252"
         }
       ],
-      "significance": "Apollodorus preserves three incompatible charges against the hunter grandson of Cadmus without choosing among them — the Semele-wooing strand ties Actaeon's ruin to the Theban house's divine affairs, while Hyginus and Ovid fix the offense on the sacred bath of Artemis alone.",
+      "significance": "Apollodorus preserves two incompatible charges against the hunter grandson of Cadmus without choosing between them — the Semele-wooing strand ties Actaeon's ruin to the Theban house's divine affairs, while Hyginus and Ovid fix the offense on the sacred bath of Artemis alone.",
       "verification": "✓ verified — Bibliotheca 3.4.4 confirmed against the pinned corpus; Hyginus and Ovid bath-narratives align with `actaeon-artemis`."
     },
     {
@@ -5843,7 +5974,7 @@
           "citation": "Iliad 6.1–35"
         }
       ],
-      "significance": "Apollodorus names Calybe as Bucolion's mother in the king's prose genealogy, while Homer's battle narrative leaves Bucolion's birth-mother unnamed and introduces Abarbarea only as his lover and mother of the twins — two fountain-nymph strands in the Laomedon stemma that the atlas keeps as rival lines rather than merged identities.",
+      "significance": "Apollodorus names the nymph Calybe as Bucolion's mother, whom Homer leaves unnamed, saying only that she bore him out of wedlock; Homer's fountain-nymph Abarbarea is Bucolion's lover and the mother of his twin sons, not his mother, so the atlas keeps the two nymphs apart rather than merging them.",
       "verification": "✓ verified — Bibliotheca 3.12.3 and Iliad 6.1–35 confirmed against the pinned corpus."
     },
     {
@@ -6694,11 +6825,11 @@
           "sources": [
             "hyginus"
           ],
-          "claim": "Thyestes, a fugitive at King Thesprotus' court, came by night to Sicyon and, his head veiled, forced his daughter Pelopia as she washed her robe after a sacrifice to Minerva; Atreus, taking her for Thesprotus' daughter, married her while she carried the child, and reared the exposed Aegisthus, suckled by a goat, as his own.",
+          "claim": "In Fabula 87 an oracle tells Thyestes that a child he begets by his daughter Pelopia will be \"the avenger of his brother\"; the text then has a gap. In Fabula 88 Thyestes, a fugitive at King Thesprotus' court, came by chance at night to Sicyon and, his head veiled, forced his daughter Pelopia, who did not know him, as she washed her robe after a sacrifice to Minerva; Atreus, taking her for Thesprotus' daughter, married her while she carried the child, and reared the exposed Aegisthus, suckled by a goat, as his own.",
           "citation": "Fabulae 87–88, 252"
         }
       ],
-      "significance": "the avenger of the feast is begotten either by deliberate incest at an oracle's command or by a rape in the dark at Sicyon — and in Hyginus the son grows up in his victim's house as Atreus' own.",
+      "significance": "both tellers know the oracle that a son by his own daughter will avenge Thyestes: in Apollodorus he obeys it and begets Aegisthus knowingly, while Hyginus' fuller tale makes the begetting a chance rape in the dark at Sicyon, his head veiled and Pelopia not knowing him — and in Hyginus the son grows up in his victim's house as Atreus' own.",
       "verification": "✓ verified — Epitome 2.14 in the Greek; Fabulae 87–88 and 252 in the corpus English, with Fabula 88 also checked in the Latin (The Latin Library)."
     },
     {

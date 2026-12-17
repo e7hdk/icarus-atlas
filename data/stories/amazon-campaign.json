@@ -6,7 +6,7 @@
   "parent": "theseus-cycle",
   "era": 6.772,
   "summary": {
-    "text": "Theseus carried off an Amazon — Antiope, Melanippe, or Hippolyte in the rival lists — and her sisters marched on Athens in vengeance; he defeated them at the city, and by the captive he begot Hippolytus, the hunter who would scorn Aphrodite.",
+    "text": "Theseus carried off an Amazon — Antiope, though some, Apollodorus notes, called her Melanippe, and Simonides Hippolyte — and her sisters marched on Athens in vengeance; he defeated them at the city, and by the captive he begot Hippolytus.",
     "sources": [
       "apollodorus",
       "hyginus",
@@ -17,17 +17,17 @@
   "chapters": [
     {
       "title": "The Amazon carried off",
-      "text": "After he was king, Theseus joined Heracles in a campaign against the Amazons — or raided them alone — and carried away a princess. Apollodorus names her Antiope; others say Melanippe, and Simonides calls her Hippolyte. She must not be confused with Antiope the Theban mother of Amphion: this is the warrior bride of the Thermodon, and the sources never agree on her name.",
+      "text": "After he was king, Theseus joined Heracles in a campaign against the Amazons and carried away a captive. Apollodorus names her Antiope, though some, he says, call her Melanippe, and Simonides calls her Hippolyte; Hyginus and Pausanias know her only as Antiope. She must not be confused with Antiope the Theban mother of Amphion: this is the warrior bride of the Thermodon.",
       "sources": [
         "apollodorus",
         "hyginus",
         "pausanias"
       ],
-      "citation": "Apollod. Epit. 1.16; Hyg. Fab. 250; Paus. 1.2.1"
+      "citation": "Apollod. Epit. 1.11, 1.16; Hyg. Fab. 30, 250; Paus. 1.2.1"
     },
     {
       "title": "The Amazons at Athens",
-      "text": "The Amazons marched on Attica in anger for their stolen queen and encamped on the height that was afterwards called the Amazonium. Theseus met them in battle, routed their host, and killed Hippolyte — or she fled to Megara and died of despair, as the Megarians showed her tomb shaped like an Amazon's shield near the shrine of Pandion.",
+      "text": "The Amazons marched on Attica in anger for the captive and encamped about the Areopagus, where Theseus and the Athenians defeated them. The Megarians, Pausanias records, said that Hippolyte, Antiope's sister and the Amazons' leader, fled to Megara and died of grief, and they showed her tomb shaped like an Amazon's shield near the shrine of Pandion.",
       "sources": [
         "apollodorus",
         "pausanias"
@@ -36,12 +36,12 @@
     },
     {
       "title": "Hippolytus",
-      "text": "By the Amazon Theseus begot Hippolytus, a youth who devoted himself to Artemis and would have nothing to do with women — the son whose stepmother's false charge and his father's curse would one day call up a bull from the sea. Pausanias knew the Amazonium in Athens and the tomb at Megara as landmarks of the campaign that bound the hunter's fate to his father's house.",
+      "text": "By the Amazon Theseus begot Hippolytus, a youth who would have nothing to do with women — the son whose stepmother's false charge and his father's curse would one day call up a bull from the sea. Pausanias knew Antiope's monument in Athens and the tomb at Megara as landmarks of the campaign that bound Hippolytus' fate to his father's house.",
       "sources": [
         "apollodorus",
         "pausanias"
       ],
-      "citation": "Apollod. Epit. 1.16; Paus. 1.2.1, 1.41.7"
+      "citation": "Apollod. Epit. 1.16, 1.18–1.19; Paus. 1.2.1, 1.41.7"
     }
   ],
   "cast": [
@@ -53,7 +53,7 @@
     {
       "id": "hippolyta",
       "name": "Hippolyta",
-      "role": "Amazon queen slain or driven to despair"
+      "role": "In the Megarian account, Antiope's sister and the Amazons' leader, who died of grief at Megara"
     },
     {
       "id": "hippolytus",

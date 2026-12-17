@@ -7,23 +7,23 @@
   "era": 2,
   "eraEnd": 2.6,
   "summary": {
-    "text": "Greece knew more than one deluge: Pausanias remembers an Ogygian flood that drowned Boeotia and Attica in primeval kingship, while Hesiod's Bronze Age and Apollodorus' Thessalian cataclysm centre on Deucalion and Pyrrha — the just pair who rode out the waters and refathered mankind from thrown stones.",
-    "sources": ["hesiod", "apollodorus", "ovid", "hyginus", "pausanias"],
-    "citation": "Hes. WD 143-201; Apollod. 1.7.2; Ov. Met. 1.163-415; Hyg. Fab. 153; Paus. 1.38.7, 9.5.1"
+    "text": "Apollodorus sets the deluge in the days when Zeus would destroy the men of the Bronze Age, and with Ovid and Hyginus centres it on Deucalion and Pyrrha — the just pair who survived the waters and refathered mankind from thrown stones; Pausanias keeps the local memories of the flood in Deucalion's time, at Athens, Megara and Parnassus.",
+    "sources": ["apollodorus", "ovid", "hyginus", "pausanias"],
+    "citation": "Apollod. 1.7.2; Ov. Met. 1.163-415; Hyg. Fab. 153; Paus. 1.18.7, 1.40.1, 10.6.2"
   },
   "chapters": [
     {
-      "title": "The Ogygian deluge",
-      "text": "Before Deucalion, local tradition placed a primeval flood in the reign of Ogyges — in Boeotia the waters of lake Copais rose and drowned the valley, and Attica too remembered an Ogygian inundation in which the land went kingless until Cecrops. Pausanias preserves both memories; Apollodorus' systematic handbook passes straight to the Thessalian deluge of Deucalion and names no flood of Ogyges — so the Greek world kept one catastrophe or two, depending on the teller.",
+      "title": "A flood before Deucalion?",
+      "text": "A flood older than Deucalion's, in the reign of the primeval king Ogyges, is told by none of the seven tellers. Pausanias knows Ogygus as the aboriginal king of the Ectenes, the first people of the Theban land, whose name gave the poets their epithet Ogygian for Thebes — and the Ectenes, he says, perished by pestilence. Apollodorus' systematic handbook passes straight to the deluge of Deucalion and names no flood of Ogyges.",
       "sources": ["pausanias", "apollodorus"],
-      "citation": "Paus. 1.38.7, 9.5.1; Apollod. 1.7.2",
+      "citation": "Paus. 9.5.1; Apollod. 1.7.2",
       "topic": "ogyges-deluge-tradition"
     },
     {
       "title": "The ages before the waters",
-      "text": "Hesiod's Works and Days counts five races of men — gold, silver, bronze, heroes and iron — each declining until the violent Bronze Age provoked Zeus to destroy mankind. That chronology is told at length in the episode The Five Ages of Man; here it suffices that the flood-saga and the age-saga meet when the Bronze race is swept away and only the pious survive.",
-      "sources": ["hesiod"],
-      "citation": "Hes. WD 109-201"
+      "text": "Hesiod's Works and Days counts five races of men — gold, silver, bronze, heroes and iron — and tells of no flood: his violent Bronze race were destroyed by their own hands and went down to the house of Hades. That chronology is told at length in the episode The Five Ages of Man; it is Apollodorus who joins the two sagas, setting the flood in the days when Zeus would destroy the men of the Bronze Age.",
+      "sources": ["hesiod", "apollodorus"],
+      "citation": "Hes. WD 109-201; Apollod. 1.7.2"
     },
     {
       "title": "The council of the gods",
@@ -84,7 +84,7 @@
     { "id": "lycaon", "name": "Lycaon", "role": "The impious king who triggered the flood in Ovid" },
     { "id": "pandora", "name": "Pandora", "role": "Mother of Pyrrha in Apollodorus" },
     { "id": "epimetheus", "name": "Epimetheus", "role": "Father of Pyrrha" },
-    { "id": "ogyges-boeotia", "name": "Ogyges", "role": "Primeval king in whose reign Boeotia and Attica remembered a flood" }
+    { "id": "ogyges-boeotia", "name": "Ogyges", "role": "Primeval Theban king, to whom none of the seven tellers gives a flood" }
   ],
   "places": [
     {
@@ -94,10 +94,9 @@
     }
   ],
   "attestations": [
-    { "source": "hesiod", "work": "Works and Days", "citation": "109-201" },
     { "source": "apollodorus", "work": "The Library", "citation": "1.7.2, 3.8.1" },
     { "source": "ovid", "work": "Metamorphoses", "citation": "1.163-415" },
     { "source": "hyginus", "work": "Fabulae", "citation": "152A, 153, 155" },
-    { "source": "pausanias", "work": "Description of Greece", "citation": "1.38.7, 1.40.1, 9.5.1, 10.6.2" }
+    { "source": "pausanias", "work": "Description of Greece", "citation": "1.18.7, 1.40.1, 10.6.2" }
   ]
 }

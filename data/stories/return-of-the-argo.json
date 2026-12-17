@@ -36,7 +36,7 @@
     },
     {
       "title": "The Wandering Rocks",
-      "text": "Of all ships that ever sailed the sea, Homer says, the Argo alone passed the Wandering Rocks — the clashing crags that would have dashed her to pieces had not Hera sent her safely through, for Jason was dear to the goddess. Apollonius tells how Thetis and the Nereids guided the keel between them.",
+      "text": "Of all ships that ever sailed the sea, Homer says, the Argo alone passed the Wandering Rocks — the Planktai, crags that would have dashed her to pieces had not Hera sent her safely through, for Jason was dear to the goddess. Apollonius tells how Thetis and the Nereids guided the keel between them.",
       "sources": [
         "homer",
         "apollonius"
@@ -54,12 +54,12 @@
     },
     {
       "title": "Pelias in the cauldron",
-      "text": "In Iolcus Jason could not seize the throne while Aeson lived and Pelias still ruled. Medea showed the king's daughters her art: she cut up an old ram, cast the pieces into a cauldron with her charms, and drew forth a lamb. Trusting the promise of renewed youth, the daughters minced and boiled their father Pelias — and Jason had his vengeance at the price of a witch's fraud.",
+      "text": "In Apollodorus, Pelias, despairing of the Argonauts' return, had driven Aeson to take his own life, and Jason, longing to avenge his wrongs, bided his time; in Ovid, Aeson still lives, and Medea makes him young again before she turns on Pelias. Medea showed the king's daughters her art: she cut up an old ram, cast the pieces into a cauldron with her charms, and drew forth a lamb. Trusting the promise of renewed youth, the daughters minced and boiled their father Pelias — and Jason had his vengeance at the price of a witch's fraud.",
       "sources": [
         "apollodorus",
         "ovid"
       ],
-      "citation": "Apollod. 1.9.27; Ov. Met. 7.297–349"
+      "citation": "Apollod. 1.9.27; Ov. Met. 7.159–349"
     },
     {
       "title": "Peleus and the Iolcan betrayal",
@@ -129,7 +129,7 @@
     {
       "id": "aeson",
       "name": "Aeson",
-      "role": "Jason's father, kept from the throne"
+      "role": "Jason's father, driven to his death by Pelias, or in Ovid made young again"
     },
     {
       "id": "hera",
@@ -180,8 +180,7 @@
     },
     {
       "name": "Wandering Rocks",
-      "role": "Crags only the Argo passed",
-      "featureId": "symplegades"
+      "role": "Crags only the Argo passed"
     }
   ],
   "attestations": [
@@ -203,7 +202,7 @@
     {
       "source": "ovid",
       "work": "Metamorphoses",
-      "citation": "7.487–568"
+      "citation": "7.159–349"
     }
   ]
 }

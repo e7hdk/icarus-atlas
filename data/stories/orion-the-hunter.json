@@ -14,7 +14,7 @@
       "hesiod",
       "hyginus"
     ],
-    "citation": "Apollod. 1.4.3–5; Hom. Od. 5.121–124, 11.572–575; Hes. Astr. 326–332; Hyg. Astr. 2.34"
+    "citation": "Apollod. 1.4.3–5; Hom. Od. 5.121–124, 11.572–575; Hes. Astr.; Hyg. Astr. 2.34"
   },
   "chapters": [
     {
@@ -27,27 +27,28 @@
     },
     {
       "title": "The sunrise cure",
-      "text": "Blind Orion went to the forge of Hephaestus, set a lad called Cedalion on his shoulders, and bade him guide him eastward to the place where the sun rises. Being come thither he was healed by the sun's rays and returned to take vengeance on Oenopion — but the king had been hidden away in an underground chamber of bronze, and the hunter could not find him.",
+      "text": "Blind Orion went to the forge of Hephaestus, snatched up a lad, set him on his shoulders, and bade him guide him eastward to the place where the sun rises; Hyginus names the guide Cedalion, given him by Vulcan on Lemnos. Being come thither he was healed by the sun's rays and returned to take vengeance on Oenopion — but Poseidon had made ready for the king a house under the earth that Hephaestus had built (in Hyginus the citizens kept him guarded underground), and the hunter could not find him.",
       "sources": [
-        "apollodorus"
+        "apollodorus",
+        "hyginus"
       ],
-      "citation": "Bibliotheca 1.4.3–4"
+      "citation": "Bibliotheca 1.4.3–4; Astronomica 2.34.3"
     },
     {
       "title": "How he died",
-      "text": "The sources divide on his end. Homer says that when rosy-fingered Dawn took Orion to herself, the gods that live at ease begrudged her, till in Ortygia chaste Artemis of the golden throne assailed him with her gentle shafts and slew him. Hesiod's Astronomy tells another death: Orion was stung by the scorpion and died, and Zeus set him in the sky as a constellation. Hyginus preserves both the scorpion and the jealousy of the gods. Apollodorus adds that Dawn loved him and that Artemis shot him in Ortygia — or, in some tellings, that he died in Crete from the creature's sting.",
+      "text": "The sources divide on his end. Homer says that when rosy-fingered Dawn took Orion to herself, the gods that live at ease begrudged her, till in Ortygia chaste Artemis of the golden throne assailed him with her gentle shafts and slew him. Hesiod's Astronomy tells another death: Orion was stung by the scorpion and died, and Zeus set him in the sky as a constellation. Hyginus preserves both the scorpion and the jealousy of the gods, and sets the sting in Crete, where Orion had gone to hunt with Diana. Apollodorus says Dawn loved him and carried him to Delos, and that Artemis killed him there, either for challenging her at quoits or for assaulting Opis, a maiden come from the Hyperboreans.",
       "sources": [
         "homer",
         "hesiod",
         "apollodorus",
         "hyginus"
       ],
-      "citation": "Odyssey 5.121–124; Astronomy 326–332; Bibliotheca 1.4.3–5; Astronomica 2.34",
+      "citation": "Odyssey 5.121–124; Astronomy; Bibliotheca 1.4.3–5; Astronomica 2.26.2, 2.34",
       "topic": "orion-death"
     },
     {
       "title": "The hunter among the dead",
-      "text": "Death did not end his hunting. On Calypso's isle Odysseus saw Orion driving wild beasts over the meadow of asphodel that he had himself slain on the lonely hills, bearing a bronze club unbreakable forever. In the shield of Achilles the Bear watches Orion and the Pleiades circle through the baths of Ocean — the hunter fixed in heaven, still the brightest sign beside the Dog that brings fever to mortals.",
+      "text": "Death did not end his hunting. In the land of the dead Odysseus saw Orion driving wild beasts over the meadow of asphodel that he had himself slain on the lonely hills, bearing a bronze club unbreakable forever. In the shield of Achilles the Bear watches Orion and the Pleiades circle through the baths of Ocean — the hunter fixed in heaven, still the brightest sign beside the Dog that brings fever to mortals.",
       "sources": [
         "homer"
       ],
@@ -126,13 +127,12 @@
     },
     {
       "source": "hesiod",
-      "work": "Astronomy",
-      "citation": "326–332"
+      "work": "Astronomy"
     },
     {
       "source": "hyginus",
       "work": "Astronomica",
-      "citation": "2.34"
+      "citation": "2.26.2, 2.34"
     }
   ]
 }

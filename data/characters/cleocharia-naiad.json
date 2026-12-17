@@ -30,7 +30,7 @@
       "topic": "eponym-generation-count"
     },
     {
-      "text": "Through Eurotas and Sparta, Cleocharia's line weds the river to the Pleiad's son: Lacedaemon renamed the country after himself and founded the city after his wife, and the Spartan house that would produce Tyndareus and Helen descends from that union — with the Naiad's grandson draining the plain and naming the Eurotas after himself in Pausanias' telling.",
+      "text": "Through Eurotas and Sparta, Cleocharia's line weds the river to the Pleiad's son: Lacedaemon renamed the country after himself and founded the city after his wife, and the Spartan house that would produce Tyndareus and Helen descends from that union — with Eurotas draining the plain and naming the river after himself in Pausanias' telling.",
       "sources": ["apollodorus", "pausanias"],
       "citation": "Bibliotheca 3.10.3; Description of Greece 3.1.1–3.1.2"
     }
@@ -38,8 +38,8 @@
   "residences": [
     {
       "city": "sparta",
-      "sources": ["apollodorus", "pausanias"],
-      "citation": "Bibliotheca 3.10.3; Description of Greece 3.1.1"
+      "sources": ["apollodorus"],
+      "citation": "Bibliotheca 3.10.3"
     }
   ]
 }

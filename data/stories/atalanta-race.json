@@ -6,13 +6,14 @@
   "parent": "metamorphoses",
   "era": 6.4,
   "summary": {
-    "text": "Atalanta of Arcadia, warned by an oracle that marriage would harm her, set suitors a deadly footrace — until the stranger Hippomenes, helped by Venus' three golden apples from Cyprus, slowed the swift virgin and won her; Apollodorus tells her exposure and bear-nursing, and Hyginus names the apples' divine gift.",
+    "text": "Atalanta, in Ovid and Hyginus the daughter of Schoeneus, set her suitors a deadly footrace — in Ovid because an oracle warned that marriage would harm her — until the stranger Hippomenes, helped by Venus' three golden apples, slowed the swift virgin and won her; Apollodorus makes her instead the Arcadian daughter of Iasus, exposed and nursed by a she-bear, and gives the race and the apples to Melanion.",
     "sources": [
       "ovid",
       "apollodorus",
       "hyginus"
     ],
-    "citation": "Ov. Met. 10.560–680; Apollod. 3.9.2; Hyg. Fab. 185"
+    "citation": "Ov. Met. 10.560–680; Apollod. 3.9.2; Hyg. Fab. 185",
+    "topic": "atalanta-parentage"
   },
   "chapters": [
     {
@@ -48,7 +49,7 @@
     {
       "id": "atalanta",
       "name": "Atalanta",
-      "role": "Swift Arcadian virgin who set the deadly race"
+      "role": "Swift virgin who set the deadly race"
     },
     {
       "id": "hippomenes",
@@ -64,7 +65,7 @@
   "places": [
     {
       "name": "Arcadia",
-      "role": "Land of Atalanta's upbringing and the race",
+      "role": "Land of Atalanta's upbringing in Apollodorus",
       "id": "mantinea"
     },
     {

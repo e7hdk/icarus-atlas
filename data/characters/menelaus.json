@@ -41,11 +41,6 @@
   ],
   "residences": [
     {
-      "city": "pisa-elis",
-      "sources": ["apollodorus", "pausanias"],
-      "citation": "Epitome 2.10; Description of Greece 5.8.2"
-    },
-    {
       "city": "sparta",
       "sources": ["homer", "apollodorus", "pausanias"],
       "citation": "Odyssey 4.1–14; Epitome 2.16, 3.3–12, 6.29; Description of Greece 2.18.6"
@@ -59,11 +54,6 @@
       "city": "aulis-boeotia",
       "sources": ["apollodorus", "homer", "hyginus"],
       "citation": "Epitome 3.11–3.12, 3.21; Iliad 2.303–304, 2.581–590; Fabulae 98"
-    },
-    {
-      "city": "pergamon",
-      "sources": ["apollodorus", "homer"],
-      "citation": "Epitome 3.17; Iliad 4.404–410"
     },
     {
       "city": "sicyon",

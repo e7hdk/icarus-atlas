@@ -10,33 +10,38 @@
   ],
   "summary": [
     {
-      "text": "King of Lemnos, father of Hypsipyle, whom she alone spared when the Lemnian women murdered their husbands; fishermen dragged him alive to Oinoe, which thereafter was called Sicinus.",
-      "sources": ["apollodorus", "apollonius", "homer"],
-      "citation": "Bibliotheca 1.9.17; Argonautica 1.609–640; Iliad 14.249–251"
+      "text": "King of Lemnos, the island Homer calls the city of godlike Thoas.",
+      "sources": ["homer", "apollonius"],
+      "citation": "Iliad 14.230; Argonautica 1.620–621"
+    },
+    {
+      "text": "Father of Hypsipyle, who alone spared him when the Lemnian women murdered the men of the island.",
+      "sources": ["apollodorus", "apollonius", "hyginus"],
+      "citation": "Bibliotheca 1.9.17; Argonautica 1.617–621; Fabulae 15"
     }
   ],
   "story": [
     {
-      "text": "Apollodorus makes Thoas king of Lemnos when the Lemnian women, angered by Aphrodite's curse and their husbands' Thracian concubines, slew every man on the island; Hypsipyle alone saved her father.",
+      "text": "In Apollodorus the Lemnian women, dishonoured when Aphrodite's curse drove their husbands to captive women from Thrace, murdered their fathers and husbands; Hypsipyle alone saved her father Thoas by hiding him.",
       "sources": ["apollodorus"],
       "citation": "Bibliotheca 1.9.17"
     },
     {
-      "text": "Apollonius tells how Hypsipyle sent Thoas in a hollow chest to drift over the sea, if haply he should escape; and fishermen dragged him to shore at the island of Oinoe, formerly Oinoe, but thereafter called Sicinus from the man saved.",
+      "text": "Apollonius tells how Hypsipyle sent Thoas in a hollow chest to drift over the sea, if haply he should escape; and fishermen dragged him to shore at the island then called Oinoe, but thereafter Sicinus, after Sicinus, whom the naiad nymph Oinoe bore to Thoas.",
       "sources": ["apollonius"],
-      "citation": "Argonautica 1.609–640"
+      "citation": "Argonautica 1.620–626"
     },
     {
       "text": "Homer knows Lemnos as the city of godlike Thoas when Hera sped to the island seeking Sleep — a kingly name on the sacred isle where Philoctetes later lay in anguish.",
       "sources": ["homer"],
-      "citation": "Iliad 14.249–251"
+      "citation": "Iliad 2.721–722, 14.230–231"
     }
   ],
   "residences": [
     {
       "city": "lemnos",
       "sources": ["apollodorus", "apollonius", "homer"],
-      "citation": "Bibliotheca 1.9.17; Argonautica 1.609–640; Iliad 14.249–251"
+      "citation": "Bibliotheca 1.9.17; Argonautica 1.609–640; Iliad 14.230"
     }
   ]
 }

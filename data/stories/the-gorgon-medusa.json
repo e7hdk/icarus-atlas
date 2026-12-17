@@ -13,21 +13,21 @@
       "hyginus",
       "hesiod"
     ],
-    "citation": "Apollod. 2.4.2–3; Ov. Met. 4.774–5.249; Hyg. Fab. 64; Hes. Theog. 280–286"
+    "citation": "Apollod. 2.4.2–3; Ov. Met. 4.774–5.249; Hyg. Astr. 2.12.1; Hes. Theog. 280–286"
   },
   "chapters": [
     {
       "title": "The Graeae and the nymphs",
-      "text": "Perseus seized the Graeae's single eye and tooth and would not return them until they named the land of the Gorgons and the road thither. Hermes guided him further to the nymphs who kept the cap of Hades, the kibisis in which to store the head, and the winged sandals of gold. Thus equipped he flew over Ocean to the cave where Medusa, Stheno, and Euryale slept — only Medusa mortal among the three daughters of Phorcys and Ceto.",
+      "text": "Under the guidance of Hermes and Athena, Perseus came to the Graeae, seized their single eye and tooth, and would not return them until they showed him the way to the nymphs. The nymphs kept the cap of Hades, the kibisis in which to store the head, and the winged sandals, and from Hermes he received an adamantine sickle. Thus equipped he flew to Ocean and caught the Gorgons asleep — Medusa, Stheno, and Euryale, only Medusa mortal among the three daughters of Phorcys and Ceto. Hyginus tells it otherwise: Mercury gave him the winged sandals, a cap, and a helmet that kept him unseen, and Vulcan the adamantine sickle; the Graeae were the Gorgons' guards, and Perseus snatched their one eye as it passed between them and threw it into Lake Tritonis.",
       "sources": [
         "apollodorus",
         "hyginus"
       ],
-      "citation": "Apollod. 2.4.2; Hyg. Fab. 64"
+      "citation": "Apollod. 2.4.2; Hyg. Astr. 2.12.1"
     },
     {
       "title": "The beheading",
-      "text": "He looked only at Medusa's reflection in Athena's polished shield and struck off her head with the sickle while the Gorgons slept. From her severed neck sprang the winged horse Pegasus and the golden-sworded Chrysaor — children of her union with Poseidon, born at the moment of death. He thrust the head into the kibisis and fled on the winged sandals before the immortal sisters woke.",
+      "text": "He looked only at Medusa's reflection in Athena's polished shield and struck off her head with the sickle while the Gorgons slept. From her severed neck sprang the winged horse Pegasus and the golden-sworded Chrysaor — children of her union with Poseidon, born at the moment of death. He thrust the head into the kibisis and fled; the immortal sisters woke and pursued him, but the cap of Hades hid him from their sight.",
       "sources": [
         "apollodorus",
         "ovid",
@@ -49,12 +49,13 @@
     },
     {
       "title": "The head kept safe",
-      "text": "Athena set the Gorgon's image on her aegis; the head itself remained a weapon Perseus would use twice more before he laid it under the earth in Argos. Hermes returned the loaned gear; the hero flew on toward Ethiopia and the princess chained to the rock, the petrifying trophy still alive in the wallet.",
+      "text": "Perseus carried the head on in the kibisis toward Ethiopia and the princess bound to the rock, and turned it on Phineus and his fellow plotters there and on Polydectes in Seriphos. Then he gave back the sandals, the kibisis and the cap to Hermes, who restored them to the nymphs, and gave the head to Athena, who set it in the middle of her shield. Ovid's Minerva wears on her breast the snakes she made of Medusa's hair; at Argos, Pausanias reports, a mound of earth in the market-place is said to hold the head.",
       "sources": [
         "apollodorus",
-        "ovid"
+        "ovid",
+        "pausanias"
       ],
-      "citation": "Apollod. 2.4.3; Ov. Met. 5.1–30"
+      "citation": "Apollod. 2.4.3; Ov. Met. 4.798–803; Paus. 2.21.5"
     }
   ],
   "cast": [
@@ -138,13 +139,18 @@
     },
     {
       "source": "hyginus",
-      "work": "Fabulae",
-      "citation": "64"
+      "work": "Astronomica",
+      "citation": "2.12.1"
     },
     {
       "source": "hesiod",
       "work": "Theogony",
       "citation": "280–286, 517–520"
+    },
+    {
+      "source": "pausanias",
+      "work": "Description of Greece",
+      "citation": "2.21.5"
     }
   ]
 }

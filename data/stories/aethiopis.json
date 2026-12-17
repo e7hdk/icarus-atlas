@@ -6,7 +6,7 @@
   "parent": "trojan-war",
   "era": 8.26,
   "summary": {
-    "text": "After Hector's death the war did not end — the Amazon Penthesilea came to Priam's aid and fell to Achilles; then Memnon king of the Ethiopians avenged her, slew Antilochus, and was himself killed; Paris and Apollo brought down Achilles at the Scaean gate; and at the funeral games the arms of the hero were judged to Odysseus, driving Ajax to madness and death.",
+    "text": "After Hector's death the war did not end — the Amazon Penthesilea came to Priam's aid and fell to Achilles; then Memnon came with a great force of Ethiopians, slew Antilochus, and was himself killed; Paris and Apollo brought down Achilles at the Scaean gate; and at the funeral games the arms of the hero were judged to Odysseus, driving Ajax to madness and death.",
     "sources": ["apollodorus", "hyginus", "homer"],
     "citation": "Apollod. Epit. 5.1–5.7; Hyg. Fab. 112; Hom. Od. 11.543–564"
   },
@@ -20,15 +20,15 @@
     },
     {
       "title": "Memnon and Antilochus",
-      "text": "When Penthesilea fell, Memnon son of Eos and Tithonus came next with a great force of Ethiopians — the nested episode on Memnon the Ethiopian tells how he killed Antilochus, how Achilles avenged the Pylian runner, and how Odysseus would later remember the king of the Ethiopians among the comeliest champions at Troy.",
+      "text": "When Penthesilea fell, Memnon son of Eos and Tithonus came next with a great force of Ethiopians — the nested episode on Memnon the Ethiopian tells how he killed Antilochus and was himself slain by Achilles. In the house of Hades Odysseus would name goodly Memnon as the measure of beauty: Eurypylus, he said, was the comeliest man he saw after him.",
       "sources": ["apollodorus", "hyginus", "homer"],
-      "citation": "Apollod. Epit. 5.3; Hyg. Fab. 112; Hom. Od. 11.522–537"
+      "citation": "Apollod. Epit. 5.3; Hyg. Fab. 112; Hom. Od. 11.522"
     },
     {
       "title": "The death of Achilles",
-      "text": "Paris shot Achilles at the Scaean gate, Apollo guiding the arrow to the hero's vulnerable heel. Ajax and Odysseus fought off the Trojans and carried the body from the field while the son of Peleus' armour was stripped from the corpse.",
+      "text": "Paris and Apollo brought Achilles down at the Scaean gate, as the dying Hector had foretold — with an arrow in the ankle, says Apollodorus, while Hyginus has Apollo himself, in the likeness of Paris, strike the heel that was said to be vulnerable. The best of the Trojans and Achaeans fell fighting over the corpse; Ajax sent the arms to be carried to the ships and bore the body through the enemy under a shower of darts, while Odysseus held off the attackers.",
       "sources": ["apollodorus", "hyginus", "homer"],
-      "citation": "Apollod. Epit. 5.3; Hyg. Fab. 107, 112; Hom. Od. 24.74–84"
+      "citation": "Apollod. Epit. 5.3–5.4; Hyg. Fab. 107; Hom. Il. 22.359–360; Hom. Od. 24.36–43, 5.309–310"
     },
     {
       "title": "Funeral games and the arms of Achilles",
@@ -40,12 +40,12 @@
   "cast": [
     { "id": "achilles", "name": "Achilles", "role": "Slayer of Penthesilea and Memnon, then slain at the gate" },
     { "id": "penthesilea", "name": "Penthesilea", "role": "Amazon queen, last ally before Memnon" },
-    { "id": "memnon", "name": "Memnon", "role": "Ethiopian king who killed Antilochus" },
+    { "id": "memnon", "name": "Memnon", "role": "Leader of the Ethiopians who killed Antilochus" },
     { "id": "antilochus-nestor", "name": "Antilochus", "role": "Nestor's son, killed by Memnon" },
     { "id": "paris", "name": "Paris", "role": "The archer at the Scaean gate" },
     { "id": "apollo", "name": "Apollo", "role": "Guide of the fatal arrow" },
     { "id": "ajax-telamonian", "name": "Ajax", "role": "Cheated of the arms, then suicide" },
-    { "id": "odysseus", "name": "Odysseus", "role": "Winner of the arms, carrier of the body" },
+    { "id": "odysseus", "name": "Odysseus", "role": "Winner of the arms, who fought over the body" },
     { "id": "nestor", "name": "Nestor", "role": "Father of the slain Antilochus" },
     { "id": "priam", "name": "Priam", "role": "King who received the late allies" },
     { "id": "thersites", "name": "Thersites", "role": "Reviler slain for mocking Achilles" },

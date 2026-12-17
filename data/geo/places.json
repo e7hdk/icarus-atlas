@@ -86,7 +86,6 @@
       "dionysus",
       "dirce",
       "echion",
-      "eriphyle",
       "eteocles",
       "euryalus-aeolid",
       "eurydice-thebes",
@@ -141,7 +140,6 @@
       "stichius-boeotian",
       "thebe",
       "theobula-boeotian",
-      "theras",
       "thersander",
       "tiresias",
       "tisiphone-alcmaeon",
@@ -185,7 +183,6 @@
       "actaeon",
       "actor-azeus",
       "agamedes-orchomenus",
-      "alcimede",
       "amphion-orchomenus",
       "ascalaphus-minyan",
       "astyoche-minyan",
@@ -409,6 +406,7 @@
       "amymone-danaid",
       "anaxagoras-argos",
       "anaxibia-danaid",
+      "andromeda",
       "asteria-danaid",
       "anthelia-danaid",
       "autonoe-danaid",
@@ -491,7 +489,6 @@
       "nauplius-amymone",
       "nelo-danaid",
       "niobe-phoroneus",
-      "oiax",
       "oicles",
       "oeme-danaid",
       "ocypete-danaid",
@@ -630,7 +627,6 @@
       "praxithea-naiad",
       "procne",
       "procris",
-      "pylades",
       "shepherds-attica",
       "sphelus-athenian",
       "stichius-athenian",
@@ -712,7 +708,6 @@
       "trojan-war"
     ],
     "characterIds": [
-      "agamemnon",
       "agapenor",
       "aigalus-sparta",
       "ajax-telamonian",
@@ -722,7 +717,6 @@
       "aristodemus",
       "aristomachus-heraclid",
       "arsinoe-leucippid",
-      "autesion-theban",
       "batia-naiad",
       "castor",
       "cepheus-tegea",
@@ -731,7 +725,6 @@
       "clytemnestra",
       "cresphontes",
       "cynortas",
-      "echemus",
       "eurotas",
       "eurysthenes",
       "gorgophone",
@@ -760,7 +753,6 @@
       "odysseus",
       "oebalus",
       "orestes",
-      "oxylus",
       "paris",
       "peirene-naiad",
       "peisistratus-nestor",
@@ -824,6 +816,7 @@
       "anaxibia-nestor",
       "antilochus-nestor",
       "aretus-nestor",
+      "battus-pieria",
       "bias-aeolid",
       "bias-pylian",
       "chloris-neleus",
@@ -965,7 +958,6 @@
       "adrastus-meropsid",
       "adrastus-trojan",
       "adrastus-trojan-ransom",
-      "aegialia-adrastid",
       "aeneas",
       "aenius-paeonian",
       "aesepus-trojan",
@@ -1022,7 +1014,6 @@
       "calybe-nymph",
       "capys",
       "cassandra",
-      "ceas-ciconian",
       "cebriones",
       "charops-trojan",
       "chersidamas-trojan",
@@ -1038,7 +1029,6 @@
       "clytius-trojan",
       "coeranus-lycian",
       "coeranus-lyctian",
-      "cometes-argolis",
       "creusa-troy",
       "croesmus-trojan",
       "daetor-trojan",
@@ -1107,7 +1097,6 @@
       "hipponous-trojan",
       "hippothous-pelasgian",
       "hippothous-trojan",
-      "hypsenor-trojan",
       "hyrtacus-trojan",
       "ialmenus-minyan",
       "iasus-athenian",
@@ -1125,7 +1114,6 @@
       "laomedon",
       "leitus",
       "leonteus-lapith",
-      "lethus-pelasgian",
       "lycaon-pandarusid",
       "lycaon-trojan",
       "lycophontes-trojan",
@@ -1180,7 +1168,6 @@
       "peirous-thracian",
       "peisander-trojan",
       "peisenor-trojan",
-      "pelegon-paeonian",
       "peneleos",
       "penthesilea",
       "periboea-paeonian",
@@ -1238,7 +1225,6 @@
       "thymoetes-trojan",
       "tithonus",
       "tlepolemus",
-      "troezenus-ciconian",
       "troilus",
       "tros",
       "tros-alastorid",
@@ -1386,7 +1372,8 @@
       "heracles-cycle",
       "heracles-in-elis-and-pylos",
       "omphale-and-troy",
-      "twelve-labours"
+      "twelve-labours",
+      "return-and-mycenae"
     ],
     "characterIds": [
       "alcmene",
@@ -1478,17 +1465,16 @@
     "cityId": "megara",
     "summary": [
       {
-        "text": "Megara on the Saronic coast — the city of Nisus and Scylla, where Alcathous rebuilt the walls and where Perseus went down to reign after the death of Acrisius.",
+        "text": "Megara on the Saronic coast — the city of Nisus and Scylla, where Alcathous rebuilt the walls the Cretans had thrown down.",
         "sources": [
-          "homer",
           "apollodorus",
           "pausanias"
-        ]
+        ],
+        "citation": "Bibliotheca 3.15.8; Description of Greece 1.19.4, 1.41.6"
       }
     ],
     "storyIds": [
       "amazon-campaign",
-      "return-and-mycenae",
       "return-of-heraclids",
       "scylla-minos"
     ],
@@ -1496,7 +1482,6 @@
       "hippolyta",
       "hyllus",
       "nisus",
-      "perseus",
       "scylla-nisus"
     ]
   },
@@ -1618,7 +1603,6 @@
       "ariadne",
       "asterius-crete",
       "clisithyra-crete",
-      "curetes-cretan",
       "daedalus",
       "deucalion-crete",
       "europa",
@@ -1957,13 +1941,9 @@
       "ariadne",
       "caeneus-gortyn",
       "daedalus",
-      "deucalion-crete",
       "heracles",
       "idomeneus",
-      "meriones",
-      "minos",
-      "pasiphae",
-      "rhadamanthus"
+      "meriones"
     ]
   },
   {
@@ -2197,14 +2177,6 @@
     "cityId": "lavinium",
     "summary": [
       {
-        "text": "Lavinium on the Laurentine coast — where Apollodorus and Hyginus send Aeneas after Troy among the Italian peoples, the Latin landing of the Dardanian line that the Returns count among the wanderers who reached the West.",
-        "sources": [
-          "apollodorus",
-          "hyginus"
-        ],
-        "citation": "Epitome 6.20; Fabulae 120"
-      },
-      {
         "text": "Ovid names Lavinium's sacred homes on the Tiber approach and sets Aeneas' washing in the Numicius at the Laurentine shore before the hero passes into the god Indiges.",
         "sources": [
           "ovid"
@@ -2215,8 +2187,6 @@
     "characterIds": [
       "aborigines-italy",
       "aeneas",
-      "anchises",
-      "ascanius-dardanian",
       "canens",
       "latinus-king",
       "lavinia",
@@ -2225,7 +2195,6 @@
     "storyIds": [
       "aeneas-after-troy",
       "aeneas-to-italy",
-      "diomedes-exile",
       "picus-canens",
       "pomona-vertumnus"
     ]
@@ -2277,11 +2246,11 @@
     "cityId": "cumae",
     "summary": [
       {
-        "text": "Cumae on the Campanian marsh — first Greek colony on the Italian mainland, where Trojan Aeneas landed, sacrificed, and begged the long-lived Sibyl for passage to Avernus and his father's shade.",
+        "text": "Cumae on the Campanian marsh — the Euboean city where Trojan Aeneas landed, begged the long-lived Sibyl for passage through Avernus to his father's shade, and sacrificed on his return from the dead.",
         "sources": [
           "ovid"
         ],
-        "citation": "Metamorphoses 14.154–335"
+        "citation": "Metamorphoses 14.101–156"
       },
       {
         "text": "Pausanias knew Cumae among the Opici as the home of Sibyls — Demo of Cumae and the stone urn in Apollo's sanctuary said to hold the Sibyl's bones.",
@@ -2293,7 +2262,6 @@
     ],
     "characterIds": [
       "aeneas",
-      "ascanius-dardanian",
       "sibyl-cumae"
     ],
     "storyIds": [
@@ -3419,7 +3387,8 @@
         "sources": [
           "apollonius",
           "pausanias"
-        ]
+        ],
+        "citation": "Argonautica 4.1731–1764; Description of Greece 3.1.7–8, 7.2.2"
       }
     ],
     "storyIds": [
@@ -3514,11 +3483,11 @@
     "cityId": "salamis-cyprus",
     "summary": [
       {
-        "text": "Salamis on Cyprus — the second city Teucer founded after Telamon drove him from his father's Attic isle, where the kings traced their descent through the daughter of Cinyras.",
+        "text": "Salamis on Cyprus — the city Teucer founded after Telamon drove him from his father's Attic isle, and whose kings traced their descent to Teucer and the daughter of Cinyras.",
         "sources": [
-          "pausanias",
-          "homer"
-        ]
+          "pausanias"
+        ],
+        "citation": "Description of Greece 1.3.2, 2.29.4, 8.15.7"
       }
     ],
     "storyIds": [
@@ -3531,17 +3500,12 @@
       "teucer-to-cyprus"
     ],
     "characterIds": [
-      "adonis",
       "agapenor",
       "anaxarete-salamis",
-      "cinyras-cyprus",
       "helen",
       "iphis-anaxarete",
       "menelaus",
-      "myrrha-cyprus",
       "pheidippus-cos",
-      "pygmalion-bride",
-      "pygmalion-sculptor",
       "teucer"
     ]
   },
@@ -3728,8 +3692,7 @@
       "coresus-ephesus",
       "ephesus-cayster",
       "heracles",
-      "otrera-amazon",
-      "penthesilea"
+      "otrera-amazon"
     ]
   },
   {
@@ -3956,7 +3919,6 @@
       "chromis-mysian",
       "ennomus-mysian",
       "eurypylus-telephus",
-      "menelaus",
       "odysseus",
       "pergamus-neoptolemid",
       "telephus",
@@ -4710,7 +4672,8 @@
         "text": "Same and the Cephallenian isles — the people who held forested Neriton and sailed under Odysseus in twelve ships to Troy, whom Laertes once ruled as lord of the Cephallenians.",
         "sources": [
           "homer"
-        ]
+        ],
+        "citation": "Iliad 2.631–637; Odyssey 24.377–378"
       }
     ],
     "storyIds": [
@@ -4887,8 +4850,6 @@
       "orion-the-hunter"
     ],
     "characterIds": [
-      "heracles",
-      "hylas",
       "merope-chios",
       "oenopion-chios",
       "orion"
@@ -5144,7 +5105,6 @@
       "deianira",
       "diomedes",
       "gorge",
-      "hyllus",
       "iphiclus-thestiad",
       "laocoon-calydon",
       "meleager",
@@ -5300,21 +5260,20 @@
     "cityId": "argos-amphilochicum",
     "summary": [
       {
-        "text": "Amphilochian Argos — chief settlement of Acarnania west of the Achelous, where Alcmaeon and his sons Acarnan and Amphoterus led colonists from Epirus and gave the land its name.",
+        "text": "Amphilochian Argos — the city Amphilochus colonized in obedience to oracles of Apollo, in the Euripidean variant Apollodorus reports, where he is Alcmaeon's son by Manto; Pausanias' Amphilochus, son of Amphiaraus, migrated after the capture of Troy to the people now called the Amphilochians.",
         "sources": [
           "apollodorus",
           "pausanias"
-        ]
+        ],
+        "citation": "Bibliotheca 3.7.7; Description of Greece 2.18.4–5",
+        "topic": "amphilochus-parentage"
       }
     ],
     "storyIds": [
       "alcmaeon-wanderings"
     ],
     "characterIds": [
-      "acarnan",
-      "alcmaeon",
-      "amphilochus",
-      "amphoterus-alcmaeon"
+      "amphilochus"
     ]
   },
   {
@@ -5509,14 +5468,14 @@
     "cityId": "campania",
     "summary": [
       {
-        "text": "Campania of the Italian plain — where Apollodorus sends Philoctetes after Troy among the Campanians, in the same westward strand of myth that receives Aeneas and the exiled Diomedes.",
+        "text": "Campania of the Italian plain — where Apollodorus sends Philoctetes after Troy among the Campanians, one of the Greeks who landed and settled in Italy when their wanderings were done.",
         "sources": [
           "apollodorus"
-        ]
+        ],
+        "citation": "Epitome 6.15, 6.15b"
       }
     ],
     "characterIds": [
-      "diomedes",
       "philoctetes"
     ],
     "storyIds": [
@@ -6060,7 +6019,6 @@
     "characterIds": [
       "actor-epeian",
       "aethlius",
-      "agamemnon",
       "agasthenes-epeian",
       "amarynceus-epeian",
       "amphimachus-epeian",
@@ -6077,7 +6035,6 @@
       "hippalcimus",
       "hippodamia",
       "iphianassa-elean",
-      "menelaus",
       "molione-epeian",
       "mulius-augeiad",
       "myrtilus",
@@ -6158,7 +6115,6 @@
       "aepytus-elatid",
       "agapenor",
       "agenor-psophis",
-      "alcmaeon",
       "aleus",
       "amphidamas-arcadia",
       "amphoterus-alcmaeon",
@@ -6301,17 +6257,13 @@
       "cephalus-aeolid",
       "crisus",
       "deion",
-      "electra",
       "epeius",
       "epistrophus-phocis",
       "iphitus-phocis",
       "naubolus-phocis",
-      "orestes",
       "panopeus",
       "phocus-aeacid",
-      "pylades",
-      "schedius-phocis",
-      "strophius-phocis"
+      "schedius-phocis"
     ]
   },
   {
@@ -6377,7 +6329,6 @@
       }
     ],
     "characterIds": [
-      "achilles",
       "eurytion",
       "iphiclus-phthian",
       "laodamia-protesilaus",
@@ -6448,18 +6399,22 @@
     "cityId": "colophon",
     "summary": [
       {
-        "text": "Colophon on the Ionian coast — city of Calchas the seer and Mopsus, where the Lapith chiefs and Podalirius mustered for Troy and where Arachne's contest with Athena was set.",
+        "text": "Colophon on the Ionian coast — whither Calchas journeyed overland from Ilium with Amphilochus, Leonteus, Podalirius and Polypoetes, and where the seer Mopsus lodged him and outdid him in divination, so that Calchas died.",
         "sources": [
-          "homer",
-          "ovid",
           "apollodorus"
         ],
-        "citation": "Iliad 2.611–614; Metamorphoses 6.1–145; Bibliotheca 3.10.8"
+        "citation": "Epitome 6.2–4"
+      },
+      {
+        "text": "Ovid makes Arachne's father Idmon a Colophonian dyer of wool, though she herself lived in little Hypaepa in Lydia.",
+        "sources": [
+          "ovid"
+        ],
+        "citation": "Metamorphoses 6.8–13"
       }
     ],
     "characterIds": [
       "amphilochus",
-      "arachne-lydia",
       "calchas-thestor",
       "leonteus-lapith",
       "manto",
@@ -6772,7 +6727,6 @@
       }
     ],
     "characterIds": [
-      "butes-athens",
       "eurylochus",
       "odysseus",
       "oeagrus",
@@ -7792,7 +7746,6 @@
       "trojan-war"
     ],
     "characterIds": [
-      "aretaon-phrygian",
       "ascanius-phrygian",
       "phorcys-phrygian"
     ]
@@ -8120,7 +8073,8 @@
       }
     ],
     "characterIds": [
-      "gouneus-cyphus"
+      "gouneus-cyphus",
+      "guneus-aenian"
     ],
     "storyIds": [
       "trojan-war"
@@ -8710,7 +8664,7 @@
           "homer",
           "pausanias"
         ],
-        "citation": "Iliad 2.515–545; Description of Greece 10.35.5"
+        "citation": "Iliad 2.517–526; Description of Greece 10.35.5"
       }
     ],
     "characterIds": [
@@ -8806,20 +8760,12 @@
     "cityId": "hypata-thessaly",
     "summary": [
       {
-        "text": "Hypata in the Spercheius valley — chief town of the Aenianes at the foot of Mount Oeta, whence Apollodorus' Guneus son of Ocytus led twenty-two ships of the Aenianians to Troy; Homer sets the Enienes' dwellings about wintry Dodona and the ploughland by lovely Titaressus in the same muster roll.",
+        "text": "Hypata in the Spercheius valley — a town no teller names; the Enienes of Homer's Catalogue, who followed Gouneus from Cyphus, set their dwellings about wintry Dodona.",
         "sources": [
-          "homer",
-          "apollodorus",
-          "pausanias"
+          "homer"
         ],
-        "citation": "Iliad 2.735–775; Epitome 3.14; Description of Greece 8.18.2"
+        "citation": "Iliad 2.748–751"
       }
-    ],
-    "characterIds": [
-      "guneus-aenian"
-    ],
-    "storyIds": [
-      "trojan-war"
     ]
   },
   {
@@ -9039,7 +8985,7 @@
         "sources": [
           "homer"
         ],
-        "citation": "Iliad 2.515–545"
+        "citation": "Iliad 2.517–526"
       }
     ],
     "characterIds": [
@@ -9069,15 +9015,20 @@
     "cityId": "lilybaeum",
     "summary": [
       {
-        "text": "Lilybaeum on western Sicily — the harbour town where Orpheus' song held the Argonauts' oars still as they passed the island on the voyage east.",
+        "text": "Lilybaeum on western Sicily — where Aphrodite settled Butes after snatching him from the waves, the one Argonaut who leapt overboard toward the Sirens' song despite Orpheus' lyre.",
         "sources": [
-          "apollonius"
+          "apollonius",
+          "apollodorus",
+          "hyginus"
         ],
-        "citation": "Argonautica 4.892–898"
+        "citation": "Argonautica 4.905–919; Bibliotheca 1.9.25; Fabulae 14.4"
       }
     ],
     "storyIds": [
       "orpheus-on-the-argo"
+    ],
+    "characterIds": [
+      "butes-athens"
     ]
   },
   {
@@ -9554,16 +9505,19 @@
     "cityId": "pieria",
     "summary": [
       {
-        "text": "Pieria beneath Olympus' north face — where Hermes drove Apollo's cattle from the pasture of Neleus and Battus the forester betrayed his oath and was turned to touchstone.",
+        "text": "Pieria beneath Olympus' north face — where the newborn Hermes, slipping from his swaddling-bands, stole the kine Apollo was herding and drove them to Pylus.",
         "sources": [
-          "ovid",
           "apollodorus"
         ],
-        "citation": "Metamorphoses 2.676–707; Bibliotheca 3.10.2"
+        "citation": "Bibliotheca 3.10.2"
+      },
+      {
+        "text": "Ovid sets the theft instead in the Pylian fields, where old Battus, keeper of rich Neleus' pastures, betrayed it and was turned to stone.",
+        "sources": [
+          "ovid"
+        ],
+        "citation": "Metamorphoses 2.679–707"
       }
-    ],
-    "characterIds": [
-      "battus-pieria"
     ],
     "storyIds": [
       "birth-of-hermes"
@@ -10355,18 +10309,14 @@
     "cityId": "stiris-attica",
     "summary": [
       {
-        "text": "Steiria in Attica — deme on the east coast whence Peteus son of Orneus ruled and Menestheus marshalled the Athenian host for Troy.",
+        "text": "Steiria in Attica — deme on the east coast from which, the Stirians of Phocis say, came most of those who followed Peteus son of Orneus when Aegeus drove him from Athens, so that their new city took the name Stiris.",
         "sources": [
-          "homer",
-          "apollodorus",
           "pausanias"
         ],
-        "citation": "Iliad 2.546–558; Bibliotheca 3.15.1; Description of Greece 1.35.2"
+        "citation": "Description of Greece 10.35.8"
       }
     ],
     "characterIds": [
-      "menestheus",
-      "orneus",
       "peteus-athens"
     ],
     "storyIds": [
@@ -10389,12 +10339,11 @@
     "cityId": "stiris-phocis",
     "summary": [
       {
-        "text": "Stiris in Phocis — Phocian polis whose name Peteus brought to Attica when he fled the wrath of his father and settled at Steiria.",
+        "text": "Stiris in Phocis — its people told Pausanias they were not Phocians but Athenians, come from Attica with Peteus son of Orneus when Aegeus drove him from Athens; because most of his followers were from the deme of Stiria, the city took the name Stiris.",
         "sources": [
-          "apollodorus",
           "pausanias"
         ],
-        "citation": "Bibliotheca 3.15.1; Description of Greece 1.35.2"
+        "citation": "Description of Greece 10.35.8"
       }
     ],
     "characterIds": [

@@ -60,19 +60,20 @@
       "city": "thebes",
       "sources": [
         "apollodorus",
+        "pausanias",
         "hyginus"
       ],
       "citation": "Bibliotheca 3.7.1; Description of Greece 9.25.2; Fabulae 72"
     },
     {
       "city": "athens",
-      "sources": ["apollodorus", "pausanias"],
-      "citation": "Bibliotheca 3.5.9; Description of Greece 1.28.7"
+      "sources": ["apollodorus"],
+      "citation": "Bibliotheca 3.5.9"
     },
     {
       "city": "colonus-athens",
-      "sources": ["apollodorus", "pausanias"],
-      "citation": "Bibliotheca 3.5.9; Description of Greece 1.28.7"
+      "sources": ["apollodorus"],
+      "citation": "Bibliotheca 3.5.9"
     }
   ]
 }

@@ -159,6 +159,8 @@ const FORCE_PLAIN = new Set([
   norm('Panchaea'),
   norm('India'),
   norm('Arabia'),
+  norm('Italy'),
+  norm('Wandering Rocks'),
   norm('Scythia'),
   norm('Thrace'),
   norm('Thracian'),

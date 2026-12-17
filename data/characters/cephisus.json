@@ -13,9 +13,9 @@
   ],
   "summary": [
     {
-      "text": "River-god of Attica and Phocia — born to Oceanus and Tethys in Hesiod's catalogue, father of Narcissus in Ovid and Hyginus, and ancestor through Diogenia of Praxithea and the Athenian royal house; with Inachus and Asterion he judged the dispute between Hera and Poseidon for Argos.",
-      "sources": ["hesiod", "ovid", "apollodorus", "pausanias", "hyginus"],
-      "citation": "Theogony 337–345; Metamorphoses 3.1–510; Bibliotheca 3.15.1; Description of Greece 2.15.5; Fabulae preface"
+      "text": "River-god of Attica and Phocia — born to Oceanus and Tethys in Hyginus' catalogue, father of Narcissus in Ovid and Hyginus, and ancestor through Diogenia of Praxithea and the Athenian royal house; with Inachus and Asterion he judged the dispute between Hera and Poseidon for Argos.",
+      "sources": ["ovid", "apollodorus", "pausanias", "hyginus"],
+      "citation": "Metamorphoses 3.1–510; Bibliotheca 3.15.1; Description of Greece 2.15.5; Fabulae preface"
     },
     {
       "text": "Pausanias crosses the Attic Cephisus on the road into Athens — tomb, altars, and votives on its banks — distinct from the Phocian stream in Homer and the Argive river of the same name.",
@@ -25,17 +25,12 @@
   ],
   "story": [
     {
-      "text": "Hesiod names no story for Cephisus, but counts him among the eddying rivers Tethys bore to Ocean — the Attic stream enrolled in the first family of waters.",
-      "sources": ["hesiod"],
-      "citation": "Theogony 337–345"
-    },
-    {
       "text": "Ovid opens the tale of Narcissus on his banks. The river Cephisus entwined the nymph Liriope in his winding stream and got her with child; she bore a boy so beautiful the nymphs could love him even then, and named him Narcissus. When Tiresias was asked whether the child would live to old age, he answered: 'If he does not know himself.'",
       "sources": ["ovid"],
       "citation": "Metamorphoses 3.1–510"
     },
     {
-      "text": "Hyginus likewise makes Narcissus son of the river Cephisus — one among Apollo's doomed beloveds — and counts Cephisus among the Rivers born of Oceanus and Tethys.",
+      "text": "Hyginus likewise makes Narcissus son of the river Cephisus — listed among the most handsome youths as the one who loved himself — and counts Cephisus among the Rivers born of Oceanus and Tethys.",
       "sources": ["hyginus"],
       "citation": "Fabulae 271; Fabulae, preface (Theogony)"
     },
@@ -50,21 +45,21 @@
       "citation": "Description of Greece 2.15.5"
     },
     {
-      "text": "Homer knows the Phocian Cephisus in the catalogue of ships: the Phocians who held Lilaea by the springs of Cephisus followed forty black ships to Troy — the Boeotian stream distinct from, yet sharing the name of, its Attic brother.",
+      "text": "Homer knows the Phocian Cephisus in the catalogue of ships: the Phocians who held Lilaea by the springs of Cephisus followed forty black ships to Troy — a stream distinct from, yet sharing the name of, its Attic brother.",
       "sources": ["homer"],
-      "citation": "Iliad 2.515–545"
+      "citation": "Iliad 2.517–524"
     }
   ],
   "residences": [
     {
       "city": "athens",
-      "sources": ["apollodorus", "ovid", "pausanias"],
-      "citation": "Bibliotheca 3.15.1; Metamorphoses 3.1–510; Description of Greece 1.37.3–1.37.4"
+      "sources": ["apollodorus", "pausanias"],
+      "citation": "Bibliotheca 3.15.1; Description of Greece 1.37.3–1.37.4"
     },
     {
       "city": "lilaea-phocis",
       "sources": ["homer"],
-      "citation": "Iliad 2.515–545"
+      "citation": "Iliad 2.522–524"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "parent": "odyssey",
   "era": 9.08,
   "summary": {
-    "text": "Disguised by Athena, Odysseus tested the loyalty of Eumaeus the swineherd, reunited with Telemachus in the hut, and entered his own hall as a beggar — beaten by suitors, recognized by Eurycleia at the scar, and warned in vain by Amphinomus.",
+    "text": "Disguised by Athena, Odysseus tested the loyalty of Eumaeus the swineherd, reunited with Telemachus in the hut, and entered his own hall as a beggar — beaten by suitors and recognized by Eurycleia at the scar — and warned Amphinomus, who had greeted him kindly, in vain.",
     "sources": [
       "homer"
     ],
@@ -31,7 +31,7 @@
     },
     {
       "title": "The beggar in the hall",
-      "text": "Odysseus entered his palace and begged from suitor to suitor. Antinous hurled a stool and struck him; Eurymachus mocked; yet Amphinomus alone spoke kindly and gave him wine — Penelope had noticed this suitor's good manners, though Homer never makes her his lover. The beggar prophesied ruin for the wooers; they laughed and went on feasting.",
+      "text": "Odysseus entered his palace and begged from suitor to suitor. Antinous hurled a stool and struck him; Eurymachus mocked; yet Amphinomus spoke kindly and gave him wine — Penelope had noticed this suitor's good manners, though Homer never makes her his lover. The beggar prophesied ruin for the wooers; they laughed and went on feasting.",
       "sources": [
         "homer"
       ],
@@ -39,11 +39,11 @@
     },
     {
       "title": "Irus and the foot-washing",
-      "text": "The Ithacan beggar Irus challenged the stranger to a boxing match for the right to beg at the hall; Odysseus shattered his jaw with one blow. When Eurycleia came to wash the guest's feet, she knew him by the scar from the boar-hunt on Parnassus — a wound he had received hunting with Autolycus — and nearly cried out, but Athena stayed her tongue.",
+      "text": "The Ithacan beggar Irus challenged the stranger to a boxing match for the right to beg at the hall; Odysseus shattered his jaw with one blow. When Eurycleia came to wash the guest's feet, she knew him by the scar from the boar-hunt on Parnassus — a wound he had received hunting with Autolycus — and looked to Penelope, eager to tell her; but Athena had turned the queen's thoughts aside, and Odysseus seized the nurse by the throat and bade her be silent.",
       "sources": [
         "homer"
       ],
-      "citation": "Hom. Od. 18.1–18.428; 19.388–475"
+      "citation": "Hom. Od. 18.1–18.428; 19.388–502"
     },
     {
       "title": "Penelope's dream",
@@ -93,7 +93,7 @@
     {
       "id": "amphinomus-dulichium",
       "name": "Amphinomus",
-      "role": "The one courteous suitor"
+      "role": "Suitor who greeted the beggar kindly"
     },
     {
       "id": "irus-beggar",
