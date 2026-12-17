@@ -1,5 +1,8 @@
 import Image from 'next/image';
 
+/** The atlas's mark and name. The mark is the Quill Star's small cut, drawn by
+ *  `pnpm brand:draw` (scripts/draw-brand.tsx): Icarus's fallen feather as the
+ *  teller's pen, its nib a star. */
 export function IcarusBrand({ compact = false }: { compact?: boolean }) {
   return (
     <span
@@ -8,7 +11,7 @@ export function IcarusBrand({ compact = false }: { compact?: boolean }) {
       }`}
     >
       <Image
-        src="/icon.svg"
+        src="/brand/mark-small.svg"
         alt=""
         aria-hidden
         width={32}
