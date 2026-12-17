@@ -14,6 +14,15 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.9.5',
+    codename: 'The Quill and the Record',
+    date: '2026-12-17',
+    lines: [
+      'The atlas has a mark of its own: Icarus’s fallen feather become the teller’s pen, its nib a gold star, its plume in the colours of the nebula. It stands at the head of every page, on the browser’s tab, and on the card a shared link carries.',
+      'The record was read again against the tellers themselves, line by line in the Greek and the Latin, and more than a thousand errors were set right: ties drawn the wrong way, deeds given to the wrong hand, tellers named for what they never told. Perseus’ quoit strikes Acrisius, and no longer the reverse; Agamemnon dies as each teller has it, at a feast, in a shirt with no way out, under an axe, and in none of them in a bath; Diomedes is shut out of Argos by none of the seven. Sixty quarrels were mended, First, Chaos lights only the figures Hesiod sings, and the galaxy shifted a little where false ties had held its stars together.',
+    ],
+  },
+  {
     version: '0.9.4',
     codename: 'The Lyre Kept',
     date: '2026-12-15',
