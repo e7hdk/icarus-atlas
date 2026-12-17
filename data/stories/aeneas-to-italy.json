@@ -6,7 +6,7 @@
   "parent": "nostoi",
   "era": 8.9,
   "summary": {
-    "text": "Aeneas carried Anchises from the burning city and, in the Latin tradition Apollodorus summarises, came to Italy after long wandering — seed of the Romans — while Odysseus' ten-year odyssey still lay ahead among Cyclopes, witches, and the dead.",
+    "text": "Aeneas carried Anchises from the burning city and, as Ovid tells it, came to Italy after long wandering — seed of the Romans — while Odysseus' ten-year odyssey still lay ahead among Cyclopes, witches, and the dead.",
     "sources": [
       "apollodorus",
       "homer",
@@ -14,7 +14,7 @@
       "ovid",
       "pausanias"
     ],
-    "citation": "Hom. Il. 20.302–339; Apollod. Epit. 5.21, 6.20; Hyg. Fab. 94, 120; Ov. Met. 13.623–639, 14.101–119; Paus. 3.22.11"
+    "citation": "Hom. Il. 20.302–339; Apollod. Epit. 5.21; Hyg. Fab. 254; Ov. Met. 13.623–639, 14.101–119, 15.431–449; Paus. 3.22.11"
   },
   "chapters": [
     {
@@ -27,13 +27,13 @@
     },
     {
       "title": "From the flames",
-      "text": "When the wooden horse opened and the city burned, Aeneas took up his lame father Anchises on his shoulders and led his son Ascanius from the ruins — piety the Greeks respected enough to let him go. The nested episode on the Sack of Troy tells the horse and the slaughter; Hyginus counts him among the most pious of men, rescuing father and child while Neoptolemus killed Priam at the altar. Apollodorus says the Achaeans spared him on account of his reverence.",
+      "text": "When the wooden horse opened and the city burned, Aeneas took up his father Anchises on his shoulders and led his son Ascanius from the ruins — piety the Greeks respected enough to let him go. The nested episode on the Sack of Troy tells the horse and the slaughter; Hyginus counts him among the most pious, bearing his father out of the fire on his shoulders and rescuing his son. Apollodorus says that Neoptolemus slew Priam at the altar of Zeus of the Courtyard, and that the Achaeans spared Aeneas on account of his reverence.",
       "sources": [
         "apollodorus",
         "hyginus",
         "ovid"
       ],
-      "citation": "Apollod. Epit. 5.21; Hyg. Fab. 94, 108; Ov. Met. 13.623–639"
+      "citation": "Apollod. Epit. 5.21; Hyg. Fab. 108, 254; Ov. Met. 13.623–639"
     },
     {
       "title": "The fleet of Antandros",
@@ -45,13 +45,13 @@
       "citation": "Ov. Met. 13.623–639, 14.101–119; Paus. 3.22.11"
     },
     {
-      "title": "Apollodorus' Italy",
-      "text": "Apollodorus summarises the Latin tradition in the Nostoi: Aeneas, having escaped with Anchises and Ascanius after Troy was taken, came to Italy to the Aborigines and merged his line with the native kings — the seed from which Rome would claim descent. Hyginus' catalogue of the Returns sets him among those who wandered rather than perished on the sea or died in the bath at home. The nested episode on Diomedes' exile remembers a later meeting in the west, when the Argive exile and the Trojan survivor crossed paths in the Italian strand of myth.",
+      "title": "Sicily and Latium",
+      "text": "Hyginus, counting those who founded games, sets Aeneas in Sicily at the home of his host Acestes, where he honoured the death of his father with funeral games, a race of ships the first of them. Ovid brings the fleet to the mouth of the Tiber: Aeneas won the house of Latinus and his daughter, though not without war, for Turnus fought for the bride promised to him and all Tyrrhenia rushed against Latium. The nested episode on Diomedes' exile tells how Turnus' envoy sought aid from the Argive exile in the kingdom of Iapygian Daunus, and how he refused it.",
       "sources": [
-        "apollodorus",
-        "hyginus"
+        "hyginus",
+        "ovid"
       ],
-      "citation": "Apollod. Epit. 6.20; Hyg. Fab. 120"
+      "citation": "Hyg. Fab. 273; Ov. Met. 14.445–464"
     },
     {
       "title": "The long wanderer beside him",
@@ -60,7 +60,7 @@
         "homer",
         "apollodorus"
       ],
-      "citation": "Hom. Od.; Apollod. Epit. 6.20, 7.1–7.40"
+      "citation": "Hom. Od.; Apollod. Epit. 7.1–7.40"
     }
   ],
   "cast": [
@@ -72,7 +72,7 @@
     {
       "id": "anchises",
       "name": "Anchises",
-      "role": "Lame father carried from the flames"
+      "role": "Father carried from the flames"
     },
     {
       "id": "aphrodite",
@@ -112,7 +112,7 @@
     {
       "id": "aborigines-italy",
       "name": "Aborigines",
-      "role": "Italian people among whom Apollodorus sets his kingdom"
+      "role": "Native Italians of the later Latin legend, named by none of the seven tellers"
     }
   ],
   "places": [
@@ -151,12 +151,12 @@
     {
       "source": "apollodorus",
       "work": "Epitome",
-      "citation": "5.21, 6.20"
+      "citation": "5.21"
     },
     {
       "source": "hyginus",
       "work": "Fabulae",
-      "citation": "94, 120"
+      "citation": "254, 273"
     },
     {
       "source": "ovid",

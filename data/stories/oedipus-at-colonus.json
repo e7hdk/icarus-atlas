@@ -6,13 +6,13 @@
   "parent": "theban-cycle",
   "era": 7.28,
   "summary": {
-    "text": "Blinded and cast out of Thebes, Oedipus wandered Attica with Antigone until he reached Colonus — the precinct of the Eumenides — where Theseus received the suppliant and the Labdacid king died; Homer remembers funeral games at Thebes, Pausanias a monument at Colonus whose bones were brought from Boeotia.",
+    "text": "Blinded and cast out of Thebes, Oedipus wandered Attica with Antigone until he reached Colonus — the precinct of the Eumenides — where Theseus received the suppliant and the Labdacid king died; Homer remembers funeral games at Thebes, Pausanias a monument by the Areopagus whose bones were brought from Thebes.",
     "sources": [
       "apollodorus",
       "homer",
       "pausanias"
     ],
-    "citation": "Apollod. 3.5.9; Hom. Il. 23.677–679, Od. 11.275–280; Paus. 1.28.7, 1.30.4"
+    "citation": "Apollod. 3.5.9; Hom. Il. 23.677–680, Od. 11.275–280; Paus. 1.28.6–7, 1.30.4"
   },
   "chapters": [
     {
@@ -43,13 +43,13 @@
     },
     {
       "title": "Where the king died",
-      "text": "Apollodorus says Oedipus died at Colonus not long after Theseus took him in. Homer tells another tale: in the underworld Odysseus saw Epicaste in Hades while Oedipus still bore the woes the Avengers of a mother bring to pass; and in the Iliad Euryalus son of Mecisteus is remembered as one who came to Thebes for the burial of Oedipus when he had fallen, and there worsted all the sons of Cadmus in the funeral games. Pausanias saw Oedipus' monument within the Colonus precinct and learned that his bones were brought from Thebes — and refused to believe the death-scene of later drama, citing Homer's games at Thebes as proof the old poet knew a different ending.",
+      "text": "Apollodorus says Oedipus died at Colonus not long after Theseus took him in. Homer tells another tale: in the underworld Odysseus saw Epicaste in Hades while Oedipus still bore the woes the Avengers of a mother bring to pass; and in the Iliad Mecisteus, father of Euryalus, is remembered as one who came to Thebes for the burial of Oedipus when he had fallen, and there worsted all the sons of Cadmus in the funeral games. Pausanias saw Oedipus' monument within the precinct of the August Goddesses by the Areopagus and learned that his bones were brought from Thebes — and refused to believe the death-scene of later drama, citing Homer's games at Thebes as proof the old poet knew a different ending.",
       "sources": [
         "apollodorus",
         "homer",
         "pausanias"
       ],
-      "citation": "Apollod. 3.5.9; Hom. Il. 23.677–679, Od. 11.275–280; Paus. 1.28.7",
+      "citation": "Apollod. 3.5.9; Hom. Il. 23.677–680, Od. 11.275–280; Paus. 1.28.6–7",
       "topic": "oedipus-death-place"
     }
   ],
@@ -106,7 +106,7 @@
     {
       "source": "homer",
       "work": "Iliad",
-      "citation": "23.677–679"
+      "citation": "23.677–680"
     },
     {
       "source": "homer",
@@ -116,7 +116,7 @@
     {
       "source": "pausanias",
       "work": "Description of Greece",
-      "citation": "1.28.7, 1.30.4"
+      "citation": "1.28.6–7, 1.30.4"
     }
   ]
 }

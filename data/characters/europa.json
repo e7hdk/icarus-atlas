@@ -7,26 +7,45 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "The beautiful Phoenician princess abducted by Zeus, who took the form of a tame white bull to carry her across the sea to Crete. She became the mother of Minos, Rhadamanthus, and Sarpedon.",
-      "sources": ["apollodorus", "homer", "ovid", "hyginus"],
-      "citation": "Bibliotheca 3.1.1; Iliad 14.321; Metamorphoses 2.833; Fabulae 178"
+      "text": "The beautiful Phoenician princess abducted by Zeus, who took the form of a tame white bull to carry her across the sea to Crete.",
+      "sources": ["apollodorus", "ovid", "hyginus"],
+      "citation": "Bibliotheca 3.1.1; Metamorphoses 2.836–875, 3.1–2; Fabulae 178"
+    },
+    {
+      "text": "She became the mother of Minos, Rhadamanthus, and Sarpedon.",
+      "sources": ["apollodorus", "hyginus"],
+      "citation": "Bibliotheca 3.1.1; Fabulae 178",
+      "topic": "sarpedon-mother"
+    },
+    {
+      "text": "In Homer the daughter of far-famed Phoenix bore Zeus Minos and godlike Rhadamanthys, while Sarpedon is the son of Laodameia.",
+      "sources": ["homer"],
+      "citation": "Iliad 14.321–322, 6.198–199",
+      "topic": "sarpedon-mother"
     }
   ],
   "story": [
     {
-      "text": "The parentage of Europa is famously disputed: while most later authors name her as the daughter of King Agenor and Telephassa, Homer famously claims she was the daughter of Agenor's son, Phoenix. Regardless of her father, her beauty caught the eye of Zeus.",
+      "text": "The parentage of Europa is disputed: Apollodorus makes her the daughter of Agenor and Telephassa, sister of Cadmus, Phoenix, and Cilix, though he knows some who call her the daughter of Phoenix; Homer calls her only the daughter of far-famed Phoenix. Whoever her father, Zeus loved her.",
       "sources": ["apollodorus", "homer"],
-      "citation": "Bibliotheca 3.1.1; Iliad 14.321"
+      "citation": "Bibliotheca 3.1.1; Iliad 14.321–322",
+      "topic": "europa-paternity"
     },
     {
       "text": "While she was gathering flowers with her maidens by the sea, Zeus approached her in the form of a magnificent, gentle white bull. Charmed by its tameness, Europa climbed onto its back. Suddenly, the bull plunged into the waves and swam rapidly away from the shore, carrying the terrified princess all the way to the island of Crete.",
       "sources": ["apollodorus", "ovid"],
-      "citation": "Bibliotheca 3.1.1; Metamorphoses 2.833"
+      "citation": "Bibliotheca 3.1.1; Metamorphoses 2.836–875, 3.1–2"
     },
     {
-      "text": "In Crete, Zeus revealed his true form and united with her. She bore him three mighty sons: Minos, Sarpedon, and Rhadamanthus. She later married Asterius, the prince of the Cretans, who raised her divine children as his own.",
+      "text": "In Crete Zeus lay with her, and she bore him three mighty sons: Minos, Sarpedon, and Rhadamanthus.",
       "sources": ["apollodorus", "hyginus"],
-      "citation": "Bibliotheca 3.1.2; Fabulae 178"
+      "citation": "Bibliotheca 3.1.1; Fabulae 178",
+      "topic": "sarpedon-mother"
+    },
+    {
+      "text": "She later married Asterius, the prince of the Cretans, who brought up her children.",
+      "sources": ["apollodorus"],
+      "citation": "Bibliotheca 3.1.2"
     }
   ],
   "residences": [

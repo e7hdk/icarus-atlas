@@ -11,9 +11,9 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "King of the Olizonians and father of Philoctetes — in Apollodorus the man who chanced upon Heracles' pyre on Mount Oeta, kindled it, and received the hero's bow that passed to his son.",
+      "text": "Father of Philoctetes — in Apollodorus the man who chanced upon Heracles' pyre on Mount Oeta, kindled it, and received the hero's bow, which Philoctetes later had with him on Lemnos.",
       "sources": ["apollodorus", "hyginus"],
-      "citation": "Bibliotheca 2.7.7, 3.10.8; Fabulae 102"
+      "citation": "Bibliotheca 2.7.7, 3.10.8; Epitome 3.27; Fabulae 102"
     }
   ],
   "story": [
@@ -23,31 +23,31 @@
       "citation": "Bibliotheca 2.7.7"
     },
     {
-      "text": "Hyginus names him father of Philoctetes by Demonassa of Meliboea — though in the same author's telling the son sometimes kindles the pyre himself and earns Juno's enmity on Lemnos. The father remains the Thessalian king whose line supplied seven ships of bowmen to the Trojan muster.",
+      "text": "Hyginus names him father of Philoctetes by Demonassa — though in the same author's telling it is the son who builds Heracles' pyre, and so earns Juno's enmity on Lemnos. His son brought seven ships to the Trojan muster: from Meliboea in Hyginus, of the Olizonians in Apollodorus.",
       "sources": ["hyginus", "apollodorus"],
-      "citation": "Fabulae 102; Bibliotheca 3.10.8; Epitome 3.14"
+      "citation": "Fabulae 36, 97, 102; Epitome 3.14"
     },
     {
-      "text": "Apollodorus also lists a son of Thaumacus of the same name among the Argonauts — a second man so called in the same author's catalogue, kept distinct from the Meliboean king. The Philoctetes of our Trojan stories is always son of Poeas of the Olizonian coast.",
+      "text": "Apollodorus also lists a Poeas, son of Thaumacus, among the Argonauts, without saying whether he is the same man as the Poeas whose son Philoctetes led the Olizonians to Troy.",
       "sources": ["apollodorus"],
-      "citation": "Bibliotheca 1.9.16, 3.10.8"
+      "citation": "Bibliotheca 1.9.16; Epitome 3.14"
     }
   ],
   "residences": [
     {
       "city": "olizon-magnesia",
-      "sources": ["homer", "apollodorus", "hyginus"],
-      "citation": "Iliad 2.695–730; Bibliotheca 3.10.8; Fabulae 102"
+      "sources": ["homer", "apollodorus"],
+      "citation": "Iliad 2.716–718; Odyssey 3.190; Epitome 3.14"
     },
     {
       "city": "meliboea-magnesia",
-      "sources": ["hyginus", "apollodorus"],
-      "citation": "Fabulae 102; Bibliotheca 3.10.8"
+      "sources": ["homer", "hyginus"],
+      "citation": "Iliad 2.716–718; Odyssey 3.190; Fabulae 14.4, 97"
     },
     {
       "city": "methone-magnesia",
       "sources": ["homer"],
-      "citation": "Iliad 2.695–730"
+      "citation": "Iliad 2.716–718; Odyssey 3.190"
     }
   ]
 }

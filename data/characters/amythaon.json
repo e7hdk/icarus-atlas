@@ -12,12 +12,19 @@
   ],
   "summary": [
     {
-      "text": "Son of Cretheus and Tyro and a chariot-fighting brother of Aeson and Pheres, Amythaon settled at Pylus and, by Idomene, fathered the seers Melampus and Bias — the spring from which the prophetic Melampodid line flows.",
+      "text": "Son of Cretheus and Tyro, and brother of Aeson and Pheres among the sons she bore her husband.",
       "sources": [
         "homer",
         "apollodorus"
       ],
       "citation": "Odyssey 11.258–259; Bibliotheca 1.9.11"
+    },
+    {
+      "text": "Amythaon settled at Pylus and, by Idomene, fathered Bias and the seer Melampus — the spring from which the prophetic Melampodid line flows.",
+      "sources": [
+        "apollodorus"
+      ],
+      "citation": "Bibliotheca 1.9.11"
     }
   ],
   "story": [
@@ -60,12 +67,12 @@
   "residences": [
     {
       "city": "iolcus",
-      "sources": ["homer", "apollodorus"],
-      "citation": "Odyssey 11.235–259; Bibliotheca 1.9.11"
+      "sources": ["apollodorus"],
+      "citation": "Bibliotheca 1.9.11"
     },
     {
       "city": "pylos",
-      "sources": ["homer", "apollodorus"],
+      "sources": ["apollodorus"],
       "citation": "Bibliotheca 1.9.11"
     }
   ]

@@ -3,27 +3,20 @@
   "name": "Hypsenor",
   "greekName": "Hypsēnōr (Ὑψήνωρ)",
   "type": "hero",
-  "domains": ["son of Hippasus", "shepherd of the people", "Trojan warrior"],
+  "domains": ["son of Hippasus", "shepherd of the people", "comrade of Antilochus"],
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "Son of Hippasus and shepherd of the people, whom great Deïphobus smote in the liver beneath the midriff when the battle surged about the ships — brother of Charops and Socus in the house of Hippasus.",
+      "text": "Son of Hippasus and shepherd of the people, a comrade of Antilochus on the Achaean side, whom Deïphobus, casting at Idomeneus, struck in the liver beneath the midriff; Mecisteus and Alastor bore him groaning to the hollow ships. The Trojans Charops and his brother Socus, whom Odysseus met in the press, bear the same patronymic.",
       "sources": ["homer"],
-      "citation": "Iliad 13.405–420"
+      "citation": "Iliad 13.402–423, 11.419–431"
     }
   ],
   "story": [
     {
-      "text": "When the battle cried unquenchable arose about the ships, Deïphobus smote Hypsenor son of Hippasus, shepherd of the people, in the liver beneath the midriff with his mighty spear; and down he fell and darkness enfolded his eyes. His comrades bore him away from the battle, making great lamentation, and placed him in the chariot; but the horses that drew him were all in tears as they went, for they missed their goodly charioteer.",
+      "text": "Deïphobus, grieving for Asius, came close to Idomeneus and cast his bright spear; Idomeneus crouched beneath his shield and the spear flew over, yet it did not leave the thrower's hand in vain, but struck Hypsenor son of Hippasus, shepherd of the people, in the liver beneath the midriff, and straightway loosed his knees. Deïphobus boasted that Asius now had an escort to the house of Hades, and grief came upon the Argives, on Antilochus most of all; yet he did not forget his comrade, but ran and stood over him and covered him with his shield. Then two trusty comrades, Mecisteus son of Echius and goodly Alastor, stooped beneath him and bore him, groaning heavily, to the hollow ships.",
       "sources": ["homer"],
-      "citation": "Iliad 13.405–420"
-    }
-  ],
-  "residences": [
-    {
-      "city": "troy",
-      "sources": ["homer"],
-      "citation": "Iliad 13.405–420"
+      "citation": "Iliad 13.402–423"
     }
   ]
 }

@@ -29053,16 +29053,15 @@
     ],
     "summary": [
       {
-        "text": "Cithaeron — the mountain of Oedipus' exposure and Pentheus' doom, where the Bacchae tore the king apart and the Theban tragedies cast their shadow over Attica and Boeotia.",
+        "text": "Cithaeron — the mountain of Oedipus' exposure and Pentheus' doom, where the Bacchae tore the king apart.",
         "sources": [
-          "homer",
           "apollodorus",
           "pausanias"
-        ]
+        ],
+        "citation": "Bibliotheca 3.5.2, 3.5.7; Description of Greece 9.2.4, 10.5.3"
       }
     ],
     "sources": [
-      "homer",
       "apollodorus",
       "pausanias"
     ],
@@ -29071,7 +29070,6 @@
       "antiope-and-the-twins",
       "aristaeus-cycle",
       "metamorphoses",
-      "narcissus-echo",
       "oedipus-at-thebes",
       "pentheus-and-dionysus"
     ]
@@ -54283,13 +54281,13 @@
     "importance": "major",
     "summary": [
       {
-        "text": "Nysa — the mountain of Dionysus' Thracian nurses, where Lycurgus met the god's madness and where Zeus hid the babe in his thigh until the birth at term.",
+        "text": "Nysa — Homer's holy Nyseion, down which Lycurgus son of Dryas chased the nurses of raving Dionysus. In Apollodorus, Hermes brought the infant god to the nymphs who dwelt at Nysa, a Nysa he sets in Asia; in Hyginus it is on Mount Nysa that the god's nurses won a boon from their foster-son.",
         "sources": [
           "homer",
           "apollodorus",
           "hyginus"
         ],
-        "citation": "Iliad 6.130-140; Bibliotheca 3.4.3, 3.5.1; Fabulae 132"
+        "citation": "Iliad 6.130–137; Bibliotheca 3.4.3; Fabulae 182"
       }
     ],
     "sources": [
@@ -55284,19 +55282,15 @@
     "importance": "major",
     "summary": [
       {
-        "text": "Hebrus — the Thracian river that bore Orpheus' severed head and lyre still murmuring Eurydice, and carried the bard's song to the Aegean shore.",
+        "text": "Hebrus — the Thracian river that bore Orpheus' severed head and lyre, still murmuring in lament, out to the sea that carried them to the shore of Lesbos.",
         "sources": [
-          "ovid",
-          "apollodorus",
-          "pausanias"
+          "ovid"
         ],
-        "citation": "Metamorphoses 11.1-66; Bibliotheca 1.3.2; Description of Greece 9.30.4"
+        "citation": "Metamorphoses 11.50–55"
       }
     ],
     "sources": [
-      "ovid",
-      "apollodorus",
-      "pausanias"
+      "ovid"
     ],
     "storyIds": [
       "orpheus-cycle",
@@ -55413,7 +55407,6 @@
     ],
     "storyIds": [
       "phineus-and-the-harpies",
-      "return-of-the-argo",
       "voyage-to-colchis"
     ]
   },

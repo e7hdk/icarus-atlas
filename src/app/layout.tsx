@@ -21,6 +21,10 @@ const cormorant = Cormorant_Garamond({
   style: ["normal", "italic"],
 });
 
+/** The card of every page that draws none of its own: the mark over the name
+ *  (`pnpm brand:draw`). A plain file, as the Loom's is. */
+const SHARE_IMAGE = { url: "/brand/share.png", width: 1200, height: 630, alt: "Icarus Atlas — an interactive galaxy of Greek mythology" };
+
 export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ??
@@ -35,7 +39,10 @@ export const metadata: Metadata = {
     title: "Icarus Atlas",
     description:
       "An interactive galaxy of Greek mythology — every figure a star, every story with more than one teller.",
+    images: [SHARE_IMAGE],
   },
+  // No image here: a page's twitter image follows its own card, and one named
+  // at the root would stand in for the card of every page that draws its own.
   twitter: {
     card: "summary_large_image",
   },

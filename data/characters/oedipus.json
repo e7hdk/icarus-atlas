@@ -12,22 +12,31 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "The doomed king of Thebes. Fated to kill his father Laius and marry his mother Jocasta, he tried to flee his destiny but ran directly into it, later blinding himself when the horrifying truth was revealed.",
+      "text": "The doomed king of Thebes, fated to kill his father Laius and to marry his own mother — Jocasta, or Epicaste as Homer names her.",
       "sources": [
         "homer",
         "apollodorus",
         "pausanias",
         "hyginus"
       ],
-      "citation": "Odyssey 11.275; Bibliotheca 3.5.7–9; Fabulae 67"
+      "citation": "Odyssey 11.271–276; Bibliotheca 3.5.7–8; Description of Greece 9.5.10; Fabulae 67"
     },
     {
-      "text": "Exiled from Thebes, he wandered into Attica with his daughter Antigone and died at Colonus near Athens, where the Athenians later honored his tomb.",
+      "text": "Leaving Corinth, he ran into that fate on the road, and when the horrifying truth came to light he blinded himself and went from Thebes into exile.",
       "sources": [
         "apollodorus",
-        "pausanias"
+        "hyginus"
       ],
-      "citation": "Bibliotheca 3.5.9; Description of Greece 1.28.7, 1.30.4"
+      "citation": "Bibliotheca 3.5.7–9; Fabulae 67",
+      "topic": "oedipus-death-place"
+    },
+    {
+      "text": "Exiled from Thebes, he wandered into Attica with his daughter Antigone and died at Colonus near Athens.",
+      "sources": [
+        "apollodorus"
+      ],
+      "citation": "Bibliotheca 3.5.9",
+      "topic": "oedipus-death-place"
     }
   ],
   "story": [
@@ -57,22 +66,21 @@
       "citation": "Bibliotheca 3.5.8; Metamorphoses 7.759–761; Fabulae 67"
     },
     {
-      "text": "He lived for years in ignorance of his crimes. When plague and barrenness struck Thebes, the seer Tiresias revealed that the pollution was Oedipus himself. Jocasta hanged herself; Oedipus put out his own eyes and was driven into exile, escorted only by his loyal daughter Antigone, until he found a final resting place at Colonus.",
+      "text": "He lived for years in ignorance of his crimes. In Hyginus, when barrenness and want fell on Thebes because of them, the seer Tiresias called only for one sprung from the dragon's blood to die for the city; the truth came out when Polybus died at Corinth, for Periboea revealed his adoption, and Menoetes, the old man who had exposed him, knew him by the scars on his feet. Oedipus blinded himself with the brooches of his mother's robe and fled from Thebes, his daughter Antigone leading him. Apollodorus says only that the secret came to light: Jocasta hanged herself in a noose, and Oedipus put out his eyes and was driven from Thebes, until he came with Antigone to Colonus in Attica, sat as a suppliant in the precinct of the Eumenides, was kindly received by Theseus, and died not long afterwards.",
       "sources": [
         "apollodorus",
-        "pausanias",
         "hyginus"
       ],
-      "citation": "Bibliotheca 3.5.9; Description of Greece 1.28.7; Fabulae 67",
+      "citation": "Bibliotheca 3.5.9; Fabulae 67",
       "topic": "oedipus-death-place"
     },
     {
-      "text": "Homer remembers otherwise: in the underworld Odysseus saw Oedipus still bearing the woes the Avengers of a mother bring to pass, and in the Iliad the Argive Mecisteus came to Thebes for the burial of Oedipus when he had fallen — funeral games at the seven-gated city, not a quiet death in Attica.",
+      "text": "Homer remembers otherwise: in the underworld Odysseus saw Epicaste, who had hanged herself, while Oedipus lived on as lord of the Cadmeans in Thebes, suffering all the woes the Avengers of a mother bring to pass; and in the Iliad the Argive Mecisteus came to Thebes for the burial of Oedipus when he had fallen — funeral games at the seven-gated city, not a quiet death in Attica. Pausanias follows Homer: the monument to Oedipus he saw in Athens, in the precinct of the August goddesses beside the Areopagus, held bones brought from Thebes, and Homer kept him from believing the death Sophocles gives him. At Colonus Hippius, shown as the first place in Attica Oedipus reached — a current tradition that, he notes, differs from Homer's — Oedipus shared a hero-shrine with Peirithous, Theseus and Adrastus.",
       "sources": [
         "homer",
         "pausanias"
       ],
-      "citation": "Odyssey 11.275–280; Iliad 23.677–679; Description of Greece 1.28.7",
+      "citation": "Odyssey 11.271–280; Iliad 23.677–680; Description of Greece 1.28.6–7, 1.30.4",
       "topic": "oedipus-death-place"
     }
   ],
@@ -109,7 +117,7 @@
         "apollodorus",
         "pausanias"
       ],
-      "citation": "Bibliotheca 3.5.9; Description of Greece 1.28.7, 1.30.4"
+      "citation": "Bibliotheca 3.5.9; Description of Greece 1.30.4"
     }
   ]
 }

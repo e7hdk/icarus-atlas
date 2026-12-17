@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Icarus Atlas — Logo Concepts A · B · C</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap">
+<style>
+  /* ============ LOGO CONCEPTS ============
+     Three marks for the atlas, each shown where it has to live: alone,
+     beside the wordmark in the bar, and as an app icon down to 16px.
+     The marks are the SVG files in mockups/logo/. */
+  * { margin: 0; box-sizing: border-box; }
+  :root {
+    --cosmos: #08041d; --cosmos-deep: #05020f; --cosmos-raised: #140c30;
+    --violet: #7c4dff; --soft: #c084fc; --cyan: #00e5ff; --pink: #ff4081;
+    --aether: #f1f5f9; --muted: #aab4c8; --faint: #6b7488;
+    --glass: rgba(255,255,255,.06); --glass-border: rgba(255,255,255,.14);
+    --gold: #fcd34d;
+  }
+  body {
+    min-height: 100vh; padding: 56px 48px 64px; color: var(--aether);
+    font-family: 'Cormorant Garamond', serif;
+    background:
+      radial-gradient(900px 520px at 12% -6%, rgba(124,77,255,.20), transparent 70%),
+      radial-gradient(760px 480px at 96% 104%, rgba(0,229,255,.10), transparent 70%),
+      var(--cosmos);
+  }
+  header { text-align: center; margin-bottom: 44px; }
+  h1 { font-family: 'Cinzel', serif; font-weight: 400; font-size: 22px; letter-spacing: .42em; color: var(--gold); text-shadow: 0 0 18px rgba(252,211,77,.4); }
+  header p { margin-top: 12px; font-size: 20px; font-style: italic; color: var(--muted); }
+
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; max-width: 1560px; margin: 0 auto; }
+  .card { border: 1px solid var(--glass-border); border-radius: 22px; background: var(--glass); backdrop-filter: blur(14px); overflow: hidden; }
+  .stage {
+    aspect-ratio: 1.12; display: grid; place-items: center;
+    background:
+      radial-gradient(60% 60% at 50% 46%, rgba(124,77,255,.20), transparent 72%),
+      radial-gradient(1px 1px at 16% 22%, rgba(241,245,249,.55), transparent),
+      radial-gradient(1px 1px at 82% 14%, rgba(241,245,249,.4), transparent),
+      radial-gradient(1.5px 1.5px at 72% 84%, rgba(192,132,252,.5), transparent),
+      radial-gradient(1px 1px at 24% 78%, rgba(0,229,255,.45), transparent),
+      var(--cosmos-deep);
+    border-bottom: 1px solid var(--glass-border);
+  }
+  .stage img { width: 70%; filter: drop-shadow(0 0 26px rgba(192,132,252,.28)); }
+  .body { padding: 26px 28px 30px; }
+  .name { font-family: 'Cinzel', serif; font-size: 17px; letter-spacing: .3em; }
+  .name b { color: var(--gold); font-weight: 400; margin-right: .5em; }
+  .idea { margin-top: 12px; font-size: 20px; line-height: 1.42; color: var(--muted); min-height: 5.7em; }
+
+  .label { margin: 22px 0 10px; font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: .34em; color: var(--faint); }
+
+  /* the bar, as the atlas wears it (Gilded: gold wordmark, a gold thread below) */
+  .bar { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 56px; padding: 0 20px; border-radius: 16px; border: 1px solid var(--glass-border); background: rgba(20,12,48,.55); }
+  .bar::after { content: ''; position: absolute; left: 8%; right: 8%; bottom: -1px; height: 1px; background: linear-gradient(to right, transparent, rgba(252,211,77,.55), transparent); }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-family: 'Cinzel', serif; font-size: 14px; letter-spacing: .34em; color: var(--gold); text-shadow: 0 0 16px rgba(252,211,77,.45); white-space: nowrap; }
+  .brand img { width: 36px; height: 36px; filter: drop-shadow(0 0 8px rgba(252,211,77,.42)); }
+  .doors { display: flex; gap: 14px; font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: .22em; color: var(--faint); white-space: nowrap; overflow: hidden; }
+  .doors .on { color: var(--gold); }
+
+  /* app icons */
+  .icons { display: flex; align-items: flex-end; gap: 20px; }
+  .icon { display: grid; justify-items: center; gap: 8px; font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: .2em; color: var(--faint); }
+  .tile { display: grid; place-items: center; border-radius: 22%; background: radial-gradient(120% 120% at 30% 20%, #23165a, #0b0626 62%, #05020f); box-shadow: inset 0 0 0 1px rgba(255,255,255,.10); }
+  .tile img { width: 88%; height: 88%; }
+  .s120 { width: 120px; height: 120px; } .s64 { width: 64px; height: 64px; } .s32 { width: 32px; height: 32px; } .s16 { width: 16px; height: 16px; }
+
+  /* the stacked lockup, for a title card or a share image */
+  .lockup { display: grid; justify-items: center; gap: 6px; padding: 18px 0 6px; border-radius: 16px; border: 1px solid var(--glass-border); background: var(--cosmos-deep); }
+  .lockup img { width: 92px; }
+  .lockup span { font-family: 'Cinzel', serif; font-size: 20px; letter-spacing: .4em; padding-left: .4em; color: var(--aether); }
+  .lockup span i { font-style: normal; color: var(--gold); text-shadow: 0 0 16px rgba(252,211,77,.4); }
+  .lockup small { margin-bottom: 14px; font-size: 15px; font-style: italic; color: var(--faint); }
+</style>
+</head>
+<body>
+<header>
+  <h1>ICARUS ATLAS · LOGO CONCEPTS</h1>
+  <p>Three marks, each shown alone, in the bar beside the wordmark, and as an icon down to sixteen pixels.</p>
+</header>
+
+<main class="grid">
+  <section class="card">
+    <div class="stage"><img src="logo/logo-a-quill-star.svg" alt="The Quill Star"></div>
+    <div class="body">
+      <h2 class="name"><b>A</b>THE QUILL STAR</h2>
+      <p class="idea">The feather that fell from Icarus's wing is the teller's pen, and its nib is a star. A falling star, a quill, a comet: the myth and its many tellers in one stroke.</p>
+      <div class="label">IN THE BAR</div>
+      <div class="bar">
+        <span class="brand"><img src="logo/logo-a-quill-star.svg" alt="">ICARUS ATLAS</span>
+        <span class="doors"><span class="on">GALAXY</span><span>LANDS</span><span>MYTHS</span></span>
+      </div>
+      <div class="label">AS AN ICON</div>
+      <div class="icons">
+        <div class="icon"><div class="tile s120"><img src="logo/logo-a-quill-star.svg" alt=""></div>120</div>
+        <div class="icon"><div class="tile s64"><img src="logo/logo-a-quill-star.svg" alt=""></div>64</div>
+        <div class="icon"><div class="tile s32"><img src="logo/logo-a-quill-star.svg" alt=""></div>32</div>
+        <div class="icon"><div class="tile s16"><img src="logo/logo-a-quill-star.svg" alt=""></div>16</div>
+      </div>
+      <div class="label">STACKED</div>
+      <div class="lockup"><img src="logo/logo-a-quill-star.svg" alt=""><span>ICARUS <i>ATLAS</i></span><small>every figure a star, every story with more than one teller</small></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="stage"><img src="logo/logo-b-alpha-dividers.svg" alt="The Alpha Dividers"></div>
+    <div class="body">
+      <h2 class="name"><b>B</b>THE ALPHA DIVIDERS</h2>
+      <p class="idea">An A, and a Λ, drawn as a mapmaker's dividers: the thin stroke is the needle, the thick stroke a feather, the pivot a star, and the bar is the arc they trace across the sky.</p>
+      <div class="label">IN THE BAR</div>
+      <div class="bar">
+        <span class="brand"><img src="logo/logo-b-alpha-dividers.svg" alt="">ICARUS ATLAS</span>
+        <span class="doors"><span class="on">GALAXY</span><span>LANDS</span><span>MYTHS</span></span>
+      </div>
+      <div class="label">AS AN ICON</div>
+      <div class="icons">
+        <div class="icon"><div class="tile s120"><img src="logo/logo-b-alpha-dividers.svg" alt=""></div>120</div>
+        <div class="icon"><div class="tile s64"><img src="logo/logo-b-alpha-dividers.svg" alt=""></div>64</div>
+        <div class="icon"><div class="tile s32"><img src="logo/logo-b-alpha-dividers.svg" alt=""></div>32</div>
+        <div class="icon"><div class="tile s16"><img src="logo/logo-b-alpha-dividers.svg" alt=""></div>16</div>
+      </div>
+      <div class="label">STACKED</div>
+      <div class="lockup"><img src="logo/logo-b-alpha-dividers.svg" alt=""><span>ICARUS <i>ATLAS</i></span><small>every figure a star, every story with more than one teller</small></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="stage"><img src="logo/logo-c-winged-galaxy.svg" alt="The Winged Galaxy"></div>
+    <div class="body">
+      <h2 class="name"><b>C</b>THE WINGED GALAXY</h2>
+      <p class="idea">Two wings chase each other round a golden star and become the arms of a galaxy: the sky of the atlas itself, seen at a tilt, with Icarus's sun at its heart.</p>
+      <div class="label">IN THE BAR</div>
+      <div class="bar">
+        <span class="brand"><img src="logo/logo-c-winged-galaxy.svg" alt="">ICARUS ATLAS</span>
+        <span class="doors"><span class="on">GALAXY</span><span>LANDS</span><span>MYTHS</span></span>
+      </div>
+      <div class="label">AS AN ICON</div>
+      <div class="icons">
+        <div class="icon"><div class="tile s120"><img src="logo/logo-c-winged-galaxy.svg" alt=""></div>120</div>
+        <div class="icon"><div class="tile s64"><img src="logo/logo-c-winged-galaxy.svg" alt=""></div>64</div>
+        <div class="icon"><div class="tile s32"><img src="logo/logo-c-winged-galaxy.svg" alt=""></div>32</div>
+        <div class="icon"><div class="tile s16"><img src="logo/logo-c-winged-galaxy.svg" alt=""></div>16</div>
+      </div>
+      <div class="label">STACKED</div>
+      <div class="lockup"><img src="logo/logo-c-winged-galaxy.svg" alt=""><span>ICARUS <i>ATLAS</i></span><small>every figure a star, every story with more than one teller</small></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

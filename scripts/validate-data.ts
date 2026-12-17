@@ -73,6 +73,8 @@ const STORY_FORCE_PLAIN = new Set([
   normStoryPlaceName('Panchaea'),
   normStoryPlaceName('India'),
   normStoryPlaceName('Arabia'),
+  normStoryPlaceName('Italy'),
+  normStoryPlaceName('Wandering Rocks'),
   normStoryPlaceName('Scythia'),
   normStoryPlaceName('Thrace'),
   normStoryPlaceName('Thracian'),

@@ -6,40 +6,40 @@
   "parent": "perseus-cycle",
   "era": 5.82,
   "summary": {
-    "text": "Flying home with Medusa's head, Perseus saw Andromeda chained to a rock in Ethiopia — exposed because her mother Cassiopeia had boasted against the Nereids — and turned the sea-monster Cetus to stone before he claimed the princess and wed her with her father's blessing.",
+    "text": "Flying home with Medusa's head, Perseus saw Andromeda chained to a rock in Ethiopia — exposed because her mother Cassiopeia had boasted against the Nereids — and slew the sea-monster Cetus before he claimed the princess as his bride.",
     "sources": ["apollodorus", "ovid", "hyginus"],
     "citation": "Apollod. 2.4.3; Ov. Met. 4.668–5.249; Hyg. Fab. 64"
   },
   "chapters": [
     {
       "title": "Cassiopeia's boast",
-      "text": "Cepheus and Cassiopeia ruled Ethiopia — or the coast where the poets placed the tale — when the queen declared herself fairer than the Nereids. Poseidon sent a flood and a sea-monster; Ammon declared that only the exposure of their daughter Andromeda would appease the god. The maiden was chained naked to a rock by the shore, prey for Cetus while her parents watched from the heights.",
+      "text": "Cepheus and Cassiopeia ruled Ethiopia — or the coast where the poets placed the tale — when the queen vied with the Nereids in beauty and boasted herself better than them all; in Hyginus' Fabulae it is her daughter Andromeda's beauty she sets above theirs. Poseidon sent a flood and a sea-monster, and Ammon foretold deliverance if Andromeda were exposed to the beast; in Hyginus it is Neptune himself who demands that she be offered. The maiden was bound to a rock by the shore, prey for Cetus, and in Ovid her grieving parents stood beside her there, clinging to her chained body.",
       "sources": ["apollodorus", "ovid", "hyginus"],
-      "citation": "Apollod. 2.4.3; Ov. Met. 4.668–5.18; Hyg. Fab. 64"
+      "citation": "Apollod. 2.4.3; Ov. Met. 4.669–694; Hyg. Fab. 64"
     },
     {
       "title": "The rescue",
-      "text": "Perseus, flying over the coast on his return from the Gorgons, saw Andromeda and fell in love. He promised Cepheus he would destroy the monster if he might have the princess; the king agreed. When Cetus rose from the sea, Perseus soared above it and showed the Gorgon's face — the beast turned to stone mid-leap, and the rock still bore the shape of the petrified monster in later ages.",
+      "text": "Perseus, flying over the coast on his return from the Gorgons, saw Andromeda and fell in love. He promised Cepheus he would destroy the monster if he might have the princess; the king agreed. When Cetus rose from the sea, Perseus soared into the air, dropped on the beast's back and drove his curved blade into it again and again until it was slain, and Andromeda was loosed from her chains.",
       "sources": ["apollodorus", "ovid"],
-      "citation": "Apollod. 2.4.3; Ov. Met. 5.1–249"
+      "citation": "Apollod. 2.4.3; Ov. Met. 4.669–739"
     },
     {
       "title": "The wedding and Phineus",
-      "text": "At the wedding feast Phineus, who had been betrothed to Andromeda, attacked with armed men. Perseus turned them to stone with the Gorgon's head — the last great use of the trophy before he laid it under the earth. He took Andromeda to Seriphos and then to Argos, and from their union came Perses, who stayed in Ethiopia, and the sons who would carry the Perseid line into the age of Heracles.",
+      "text": "At the wedding feast Phineus, who had been betrothed to Andromeda, attacked with armed men, and Perseus turned them to stone with the Gorgon's head. Hyginus tells the plot otherwise: he names the betrothed Agenor, not Phineus, and has Cepheus her father join him in planning Perseus' death, until the Gorgon's head turned them all to stone. Perseus took Andromeda to Seriphos and then to Argos, though Ovid has him enter his fathers' city with her before he turns Polydectes of Seriphos to stone, and from their union came Perses, who stayed in Ethiopia, and the sons who would carry the Perseid line into the age of Heracles.",
       "sources": ["apollodorus", "ovid", "hyginus"],
-      "citation": "Apollod. 2.4.3–4; Ov. Met. 5.1–249; Hyg. Fab. 64"
+      "citation": "Apollod. 2.4.3–5; Ov. Met. 5.1–249; Hyg. Fab. 64"
     },
     {
       "title": "The stars",
-      "text": "The poets set the rescued princess among the constellations beside her mother and the sea-monster — Cassiopeia in the chair that never dips below the horizon, Cetus in the southern sky, Andromeda chained between them. Perseus himself holds the Gorgon's head in the star-map, the hero who turned death to stone fixed forever above Ethiopia.",
-      "sources": ["apollodorus", "hyginus"],
-      "citation": "Apollod. 2.4.3; Hyg. Fab. 64"
+      "text": "Hyginus sets the tale among the constellations. Andromeda was placed there by Minerva's favour, for the valour of Perseus who freed her from the sea-monster; Cassiopeia, for her boast that she excelled the Nereids in beauty, sits among the stars in a chair, and for her impiety she seems, as the sky turns, to be carried along lying on her back. The monster Neptune had sent was set among them too, for its huge size and the valour of Perseus who killed it, and Perseus himself came to the stars for his nobility and the unusual nature of his conception.",
+      "sources": ["hyginus"],
+      "citation": "Hyg. Astr. 2.10.1, 2.11.1, 2.12.1, 2.31.1"
     }
   ],
   "cast": [
-    { "id": "perseus", "name": "Perseus", "role": "The rescuer who petrified the monster" },
+    { "id": "perseus", "name": "Perseus", "role": "The rescuer who slew the monster" },
     { "id": "andromeda", "name": "Andromeda", "role": "The princess chained to the rock" },
-    { "id": "cetus", "name": "Cetus", "role": "The sea-beast turned to stone" },
+    { "id": "cetus", "name": "Cetus", "role": "The sea-beast Perseus slew" },
     { "id": "poseidon", "name": "Poseidon", "role": "He who sent the flood and monster" },
     { "id": "cepheus-ethiopia", "name": "Cepheus", "role": "King of Ethiopia, Andromeda's father" },
     { "id": "cassiopeia-ethiopia", "name": "Cassiopeia", "role": "Queen whose boast doomed her daughter" },
@@ -52,6 +52,7 @@
   "attestations": [
     { "source": "apollodorus", "work": "The Library", "citation": "2.4.3–4" },
     { "source": "ovid", "work": "Metamorphoses", "citation": "4.668–5.249" },
-    { "source": "hyginus", "work": "Fabulae", "citation": "64" }
+    { "source": "hyginus", "work": "Fabulae", "citation": "64" },
+    { "source": "hyginus", "work": "Astronomica", "citation": "2.10.1, 2.11.1, 2.12.1, 2.31.1" }
   ]
 }

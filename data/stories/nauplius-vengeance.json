@@ -36,7 +36,7 @@
     },
     {
       "title": "The wives corrupted",
-      "text": "Denied at the ships, Nauplius coasted along the Greek lands and contrived that the wives of the victors should play their husbands false: Clytemnestra with Aegisthus, Aegialia with Cometes son of Sthenelus, and Meda wife of Idomeneus with Leucus. Hyginus adds a trigger for the Mycenaean plot — Oiax, brother of Palamedes, falsely told Clytemnestra that Cassandra was coming as a concubine to her house, vengeance for the wrong done to his brother. The seeds of the bath at Mycenae, the barred gates at Argos, and the coup on Crete were sown before the fleet touched home.",
+      "text": "Denied at the ships, Nauplius coasted along the Greek lands and contrived that the wives of the victors should play their husbands false: Clytemnestra with Aegisthus, Aegialia with Cometes son of Sthenelus, and Meda wife of Idomeneus with Leucus. Hyginus adds a trigger for the Mycenaean plot — Oiax, brother of Palamedes, falsely told Clytemnestra that Cassandra was coming as a concubine to her house, vengeance for the wrong done to his brother. The seeds of the murder at Mycenae, the faithless wife at Argos, and the coup on Crete were sown before the fleet touched home.",
       "sources": [
         "apollodorus",
         "hyginus"
@@ -45,17 +45,17 @@
     },
     {
       "title": "The beacons on Caphareus",
-      "text": "When the Greeks sailed from Troy, others were driven to Euboea by night. Nauplius kindled a beacon on Mount Caphareus — the headland Hyginus calls Xylophagus — and the victors, thinking it marked a safe harbour where comrades had been saved, stood in for the shore. Their vessels were wrecked on the Capherian rocks and many men perished. Hyginus says Nauplius heard the Greeks imploring the gods in the darkness and feigned aid with a burning torch on the cliffs — the same art, Apollodorus remembered, by which an earlier Nauplius had once lured ships to destruction in his old age.",
+      "text": "When the Greeks sailed from Troy, others were driven to Euboea by night. Nauplius kindled a beacon on Mount Caphareus — the headland, Apollodorus says, now called Xylophagus — and the victors, thinking it marked a safe harbour where comrades had been saved, stood in for the shore. Their vessels were wrecked on the Capherian rocks and many men perished. Hyginus says Nauplius heard the Greeks imploring the gods in the darkness and feigned aid with a burning torch on the cliffs — the same art, Apollodorus says, by which Nauplius in his long old age lured to death such ships as he fell in with.",
       "sources": [
         "apollodorus",
         "hyginus",
         "ovid"
       ],
-      "citation": "Apollod. Epit. 6.7, 6.11; Hyg. Fab. 116; Ov. Met. 14.639–761"
+      "citation": "Apollod. 2.1.5; Apollod. Epit. 6.7, 6.11; Hyg. Fab. 116; Ov. Met. 14.470–482"
     },
     {
       "title": "The poison in the houses",
-      "text": "The storm on Caphareus and the beacon were only the sea's part of Nauplius' vengeance; the land already waited with adultery and murder. Agamemnon would find Clytemnestra and Aegisthus in league at Mycenae — the nested episodes on Cassandra and the Oresteia carry that end. Diomedes would be barred from Argos by Aegialia and Cometes; Leucus would kill Meda and drive Idomeneus from Crete. The Returns were never a single homecoming but a chain of reckonings, and the stoning of Palamedes was the link Odysseus forged.",
+      "text": "The storm on Caphareus and the beacon were only the sea's part of Nauplius' vengeance; the land already waited with adultery and murder. Agamemnon would find Clytemnestra and Aegisthus in league at Mycenae — the nested episodes on Cassandra and the Oresteia carry that end. At Argos Aegialia had taken Cometes; Leucus would kill Meda and drive Idomeneus from Crete. The Returns were never a single homecoming but a chain of reckonings, and the stoning of Palamedes was the link Odysseus forged.",
       "sources": [
         "apollodorus",
         "hyginus"
@@ -102,7 +102,7 @@
     {
       "id": "diomedes",
       "name": "Diomedes",
-      "role": "He who would be barred from Argos"
+      "role": "Aegialia's husband"
     },
     {
       "id": "idomeneus",
@@ -159,7 +159,7 @@
     {
       "id": "argos",
       "name": "Argos",
-      "role": "Where Aegialia would bar Diomedes"
+      "role": "Where Aegialia took Cometes as her lover"
     },
     {
       "id": "nauplion",
@@ -196,7 +196,7 @@
     {
       "source": "ovid",
       "work": "Metamorphoses",
-      "citation": "13.1–141, 14.639–761"
+      "citation": "13.1–141, 14.470–482"
     }
   ]
 }

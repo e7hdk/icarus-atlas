@@ -2,18 +2,12 @@
   "city": "argos-amphilochicum",
   "reigns": [
     {
-      "ruler": "Alcmaeon",
-      "characterId": "alcmaeon",
-      "sources": ["apollodorus"],
-      "citation": "Bibliotheca 3.7.7",
-      "note": "Colonizer who gathered settlers from Epirus and founded the Acarnanian settlement."
-    },
-    {
-      "ruler": "Acarnan",
-      "characterId": "acarnan",
+      "ruler": "Amphilochus",
+      "characterId": "amphilochus",
       "sources": ["apollodorus", "pausanias"],
-      "citation": "Bibliotheca 3.7.7",
-      "note": "Eponymous son of Alcmaeon after whom the region was named."
+      "citation": "Bibliotheca 3.7.7; Description of Greece 2.18.4–5",
+      "note": "Founder. In the Euripidean variant Apollodorus reports, Amphilochus, Alcmaeon's son by Manto, colonized Amphilochian Argos in obedience to oracles of Apollo; Pausanias' Amphilochus, son of Amphiaraus, migrated after the capture of Troy to the people now called the Amphilochians. Alcmaeon's sons Acarnan and Amphoterus colonized Acarnania, not this city.",
+      "topic": "amphilochus-parentage"
     }
   ]
 }

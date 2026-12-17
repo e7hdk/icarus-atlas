@@ -10,13 +10,22 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "Queen of Thebes, wife of Laius. She unwittingly married the man who defeated the Sphinx, only to discover years later that he was both the murderer of her first husband and the son she had exposed at birth.",
+      "text": "Queen of Thebes, wife of Laius, who unwittingly married her own son Oedipus, the slayer of her first husband.",
       "sources": [
         "homer",
         "apollodorus",
         "pausanias"
       ],
-      "citation": "Odyssey 11.275; Bibliotheca 3.5.7–9; Description of Greece 9.5.10"
+      "citation": "Odyssey 11.271–276; Bibliotheca 3.5.7–8; Description of Greece 9.5.10–11"
+    },
+    {
+      "text": "She married the man who had solved the Sphinx's riddle and bore him four children before the truth came to light.",
+      "sources": [
+        "apollodorus",
+        "hyginus"
+      ],
+      "citation": "Bibliotheca 3.5.8–9; Fabulae 67",
+      "topic": "oedipus-children-mother"
     }
   ],
   "story": [
@@ -37,13 +46,12 @@
       "citation": "Bibliotheca 3.5.8; Fabulae 67"
     },
     {
-      "text": "Thus she wedded her own son, and he his mother. When the monstrous truth finally came to light—that the king was his father's murderer and his mother's husband—Jocasta hanged herself in a noose from the roof-beams.",
+      "text": "Thus she wedded her own son, and he his mother. When the monstrous truth came to light—that the king was his father's murderer and his mother's husband—Jocasta hanged herself in a noose from the roof-beams.",
       "sources": [
         "homer",
-        "apollodorus",
-        "hyginus"
+        "apollodorus"
       ],
-      "citation": "Odyssey 11.275–320; Bibliotheca 3.5.9; Fabulae 243"
+      "citation": "Odyssey 11.271–280; Bibliotheca 3.5.9"
     }
   ],
   "residences": [

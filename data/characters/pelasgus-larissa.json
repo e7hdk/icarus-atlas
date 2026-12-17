@@ -7,21 +7,29 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "Father of Hippothous from Larissa — attested by Apollodorus among the Trojan allies, while Homer names the captain son of Pelasgian Lethus instead.",
-      "sources": ["homer", "apollodorus"],
-      "citation": "Iliad 2.820–855; Epitome 3.35"
+      "text": "Father of Hippothous from Larissa — attested by Apollodorus among the Trojan allies.",
+      "sources": ["apollodorus"],
+      "citation": "Epitome 3.35",
+      "topic": "hippothous-pelasgian-parentage"
+    },
+    {
+      "text": "Homer knows no such father: he names Hippothous and Pylaeus, captains of the Pelasgi from deep-soiled Larisa, the two sons of Pelasgian Lethus, son of Teutamus.",
+      "sources": ["homer"],
+      "citation": "Iliad 2.840–843",
+      "topic": "hippothous-pelasgian-parentage"
     }
   ],
   "story": [
     {
       "text": "Apollodorus, listing the allies who joined the Trojans after nine years of siege, makes Hippothous son of Pelasgus from Larissa — a parentage that stands beside Homer's Lethus son of Teutamus.",
       "sources": ["apollodorus"],
-      "citation": "Epitome 3.35"
+      "citation": "Epitome 3.35",
+      "topic": "hippothous-pelasgian-parentage"
     },
     {
       "text": "He must be kept distinct from Pelasgus king of Arcadia, the eponym of the Pelasgian race, and from other Pelasgus figures in the genealogies.",
-      "sources": ["homer", "apollodorus"],
-      "citation": "Iliad 2.820–855; Epitome 3.35"
+      "sources": ["apollodorus"],
+      "citation": "Epitome 3.35"
     }
   ],
   "residences": [

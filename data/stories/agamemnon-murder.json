@@ -6,7 +6,7 @@
   "parent": "nostoi",
   "era": 8.9,
   "summary": {
-    "text": "Agamemnon sailed first to Mycenae with Trojan spoils and the prophetess Cassandra — and Clytemnestra, who had never forgiven the sacrifice of Iphigenia at Aulis, welcomed him with a feast and cut him down in the bath, Aegisthus sharing the crime in most accounts. Cassandra died with him; Electra saved the infant Orestes, and the Erinyes would wait for the avenger.",
+    "text": "Agamemnon came home to Mycenae with the prophetess Cassandra and was murdered: in Homer Aegisthus called him to his house, feasted him and slew him with the aid of his accursed wife; in Apollodorus Aegisthus and Clytemnestra cut him down as he put on the shirt she had given him; in Hyginus the two killed him with an axe as he was sacrificing. Cassandra died with him; Electra saved the infant Orestes, and the Erinyes would wait for the avenger.",
     "sources": [
       "homer",
       "apollodorus",
@@ -17,23 +17,23 @@
   },
   "chapters": [
     {
-      "title": "The first homecoming",
-      "text": "Of all the kings who took Troy, Agamemnon reached Mycenae first — bringing the spoils of Ilion and Cassandra daughter of Priam, whom he had claimed as prize. His brother Menelaus was still storm-driven toward Egypt; Nestor had already made safe harbour at Pylos; Odysseus wandered yet among gods and monsters.",
+      "title": "The homecoming",
+      "text": "Agamemnon came home to Mycenae, bringing the spoils of Ilion and Cassandra daughter of Priam, whom he had claimed as prize. His brother Menelaus was still storm-driven toward Egypt; Nestor had already made safe harbour at Pylos; Odysseus wandered yet among gods and monsters.",
       "sources": [
         "homer",
         "apollodorus"
       ],
-      "citation": "Hom. Od. 3.303–312, 4.514–519; Apollod. Epit. 6.23"
+      "citation": "Hom. Od. 3.165–183, 3.303–312, 4.514–519; Apollod. Epit. 6.23"
     },
     {
-      "title": "The bath",
-      "text": "Clytemnestra had never forgiven the sacrifice of Iphigenia at Aulis. She welcomed her husband with a feast and, when he stepped into the bath, cut him down — Aegisthus her lover sharing the murder in Apollodorus and Hyginus, though Homer's shade of Agamemnon sometimes lays the killing on Aegisthus alone while naming Clytemnestra as the plotter who did not even close her husband's eyes as he died.",
+      "title": "The murder",
+      "text": "In Homer Aegisthus is the chief killer. Agamemnon's shade tells Odysseus that Aegisthus bade him to his house, made him a feast and slew him with the aid of his accursed wife, as one slays an ox at the stall, while his comrades were cut down round the laden tables until the floor ran with blood; and Clytemnestra, who had plotted her husband's death, did not even close his eyes as he died. In Apollodorus the two murdered him together: Clytemnestra gave him a shirt without sleeves and without a neck, and he was cut down as he was putting it on. In Hyginus Clytemnestra and Aegisthus killed him with an axe as he was sacrificing.",
       "sources": [
         "homer",
         "apollodorus",
         "hyginus"
       ],
-      "citation": "Hom. Od. 11.385–434; Apollod. Epit. 6.23; Hyg. Fab. 117–119",
+      "citation": "Hom. Od. 11.385–434; Apollod. Epit. 6.23; Hyg. Fab. 117",
       "topic": "agamemnon-murder-agency"
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "title": "The warning in Hades",
-      "text": "When Odysseus descended to the house of Hades, Agamemnon's shade came among the heroes of Troy and told how he had died — not like Achilles, glorious on the plain, but betrayed in his own hall. He warned the Ithacan king that no death is more terrible than when a treacherous wife plots against the husband who trusted her.",
+      "text": "When Odysseus descended to the house of Hades, Agamemnon's shade came among the heroes of Troy and told how he had died — not overwhelmed among his ships by Poseidon's storm, nor slain by enemies on land, but betrayed at a feast. He warned the Ithacan king that no death is more terrible than when a treacherous wife plots against the husband who trusted her.",
       "sources": [
         "homer"
       ],
@@ -59,12 +59,12 @@
     {
       "id": "agamemnon",
       "name": "Agamemnon",
-      "role": "King murdered in the bath"
+      "role": "King murdered on his homecoming"
     },
     {
       "id": "clytemnestra",
       "name": "Clytemnestra",
-      "role": "The axe and the long memory of Aulis"
+      "role": "The wife who plotted her husband's death"
     },
     {
       "id": "aegisthus",
@@ -79,7 +79,7 @@
     {
       "id": "iphigenia",
       "name": "Iphigenia",
-      "role": "The sacrifice remembered in the murder"
+      "role": "The girl offered at Aulis"
     },
     {
       "id": "electra",
@@ -126,7 +126,7 @@
     {
       "id": "mycenae",
       "name": "Mycenae",
-      "role": "Where the king was slain in his own hall"
+      "role": "Where the king came home to his murder"
     }
   ],
   "attestations": [

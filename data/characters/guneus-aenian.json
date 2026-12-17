@@ -1,7 +1,7 @@
 {
   "id": "guneus-aenian",
   "name": "Guneus",
-  "greekName": "Guneus (Γυνεύς)",
+  "greekName": "Guneus (Γουνεύς)",
   "type": "hero",
   "cluster": "mortal-arm",
   "domains": [
@@ -28,16 +28,16 @@
       "citation": "Epitome 6.15, 6.15a"
     },
     {
-      "text": "Pausanias, listing those who came with Guneus, makes the river Titaresius receive its water from the Styx — anchoring the Aenianian captain in Thessalian geography distinct from the Guneus whom Alcaeus' genealogy knows as father of Laonome of Pheneus.",
+      "text": "Pausanias notes that Homer, in the list of those who came with Guneus, makes the river Titaresius receive its water from the Styx — anchoring the Aenianian captain in Thessalian geography distinct from the Guneus whom Alcaeus' genealogy knows as father of Laonome of Pheneus.",
       "sources": ["pausanias", "apollodorus"],
-      "citation": "Description of Greece 8.18.2; Bibliotheca 2.4.5"
+      "citation": "Description of Greece 8.18.2, 8.14.2; Bibliotheca 2.4.5"
     }
   ],
   "residences": [
     {
-      "city": "hypata-thessaly",
-      "sources": ["homer", "apollodorus", "pausanias"],
-      "citation": "Iliad 2.735–775; Epitome 3.14; Description of Greece 8.18.2"
+      "city": "cyphus-perrhaebia",
+      "sources": ["homer"],
+      "citation": "Iliad 2.748–755"
     },
     {
       "city": "troy",

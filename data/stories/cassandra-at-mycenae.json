@@ -6,7 +6,7 @@
   "parent": "agamemnon-murder",
   "era": 8.906,
   "summary": {
-    "text": "Apollo's cursed prophetess — unheeded at the wooden horse, dragged from Athena's image at the sack, and given to Agamemnon as prize — died at Mycenae beside the king in the bath; her cry was the most piteous Agamemnon's shade remembered when Odysseus walked the house of Hades.",
+    "text": "Apollo's cursed prophetess — unheeded at the wooden horse, dragged from Athena's image at the sack, and given to Agamemnon as prize — died at Mycenae beside the king; her cry was the most piteous Agamemnon's shade remembered when Odysseus walked the house of Hades.",
     "sources": [
       "homer",
       "apollodorus",
@@ -53,16 +53,16 @@
     },
     {
       "title": "The road to Mycenae",
-      "text": "Of all the kings who took Troy, Agamemnon reached Mycenae first — bringing Ilion's spoils and Cassandra daughter of Priam. His brother Menelaus was still storm-driven toward Egypt; Nestor had already made safe harbour at Pylos; Odysseus wandered among gods and monsters. The prophetess entered the lion-gated citadel as captive concubine in the house of the man who had led the host against her father and her brothers.",
+      "text": "Agamemnon came home to Mycenae, bringing Ilion's spoils and Cassandra daughter of Priam. His brother Menelaus was still storm-driven toward Egypt; Nestor had already made safe harbour at Pylos; Odysseus wandered among gods and monsters. The prophetess entered the lion-gated citadel as captive concubine in the house of the man who had led the host against her father and her brothers.",
       "sources": [
         "homer",
         "apollodorus"
       ],
-      "citation": "Hom. Od. 3.303–312, 4.514–519; Apollod. Epit. 6.23"
+      "citation": "Hom. Od. 3.165–183, 3.303–312, 4.514–519; Apollod. Epit. 6.23"
     },
     {
       "title": "The queen's plot",
-      "text": "Clytemnestra had never forgiven the sacrifice of Iphigenia at Aulis. Hyginus adds a trigger before the ships touched shore: Oiax, brother of Palamedes, falsely told the queen that Cassandra was being brought as a concubine to her house — vengeance for the wrong done to his brother — and Clytemnestra, together with Aegisthus son of Thyestes, planned to kill both Agamemnon and the Trojan girl. The curse Apollo set on Cassandra's voice would not save her from the axe.",
+      "text": "Hyginus gives the trigger: before the ships touched shore Oiax, brother of Palamedes, falsely told the queen that Cassandra was being brought as a concubine to her house — vengeance for the wrong done to his brother — and Clytemnestra, together with Aegisthus son of Thyestes, planned to kill both Agamemnon and the Trojan girl. The curse Apollo set on Cassandra's voice would not save her from the axe.",
       "sources": [
         "hyginus",
         "apollodorus"
@@ -71,13 +71,13 @@
     },
     {
       "title": "The most piteous cry",
-      "text": "Agamemnon was welcomed with a feast and cut down in the bath — Aegisthus sharing the murder in most accounts, though Homer's shade sometimes lays the killing on the lover alone while naming Clytemnestra as plotter who would not even close her husband's eyes. Cassandra died with him. In Hades Agamemnon told Odysseus that hers was the most piteous cry he ever heard, guileful Clytemnestra slaying her over the fallen king while the floor swam with blood.",
+      "text": "In Homer Aegisthus bade Agamemnon to his house, made him a feast and slew him with the aid of his accursed wife, and the shade names Clytemnestra as the plotter who would not even close her husband's eyes; in Apollodorus Aegisthus and Clytemnestra cut him down as he put on the shirt she had given him; in Hyginus the two killed him with an axe as he was sacrificing. Cassandra died with him. In Hades Agamemnon told Odysseus that hers was the most piteous cry he ever heard, guileful Clytemnestra slaying her over the fallen king while the floor swam with blood.",
       "sources": [
         "homer",
         "apollodorus",
         "hyginus"
       ],
-      "citation": "Hom. Od. 11.385–434; Apollod. Epit. 6.23; Hyg. Fab. 117–119",
+      "citation": "Hom. Od. 11.385–434; Apollod. Epit. 6.23; Hyg. Fab. 117",
       "topic": "agamemnon-murder-agency"
     },
     {
@@ -128,7 +128,7 @@
     {
       "id": "iphigenia",
       "name": "Iphigenia",
-      "role": "The sacrifice remembered in Clytemnestra's wrath"
+      "role": "The girl offered at Aulis"
     },
     {
       "id": "hector",
@@ -160,7 +160,7 @@
     {
       "id": "mycenae",
       "name": "Mycenae",
-      "role": "Where she died in the bath-chamber"
+      "role": "Where she died beside the king"
     },
     {
       "id": "troy",

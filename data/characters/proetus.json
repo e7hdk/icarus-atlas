@@ -10,31 +10,49 @@
   "cluster": "mortal-arm",
   "summary": [
     {
-      "text": "The twin brother of Acrisius. Driven from Argos, he returned with a Lycian army and fortified the mighty walls of Tiryns.",
+      "text": "The twin brother of Acrisius. Driven from Argos by his brother, he returned with a Lycian army and occupied Tiryns, which the Cyclopes had walled for him.",
       "sources": [
-        "apollodorus",
-        "pausanias",
+        "apollodorus"
+      ],
+      "citation": "Bibliotheca 2.2.1"
+    },
+    {
+      "text": "A son of Abas and brother of Acrisius, with whom he fought for the throne to a draw and then divided the kingdom, taking Tiryns for his share.",
+      "sources": [
+        "pausanias"
+      ],
+      "citation": "Description of Greece 2.16.2, 2.25.7"
+    },
+    {
+      "text": "In Ovid it is Proetus who drove his brother out by force of arms and held Acrisius' citadel.",
+      "sources": [
         "ovid"
       ],
-      "citation": "Bibliotheca 2.2.1; Description of Greece 2.16.2; Metamorphoses 5.238–239"
+      "citation": "Metamorphoses 5.238–239"
     }
   ],
   "story": [
     {
-      "text": "Proetus and his twin brother Acrisius fought a lifelong war that began in the womb. After being driven out of Argos, Proetus fled to Lycia, married the king's daughter, and returned with an army to seize Tiryns. With the help of the Cyclopes, he built Tiryns' massive walls.",
+      "text": "Proetus and his twin brother Acrisius quarrelled while still in the womb, and when grown they made war for the kingdom, the first to invent shields. Acrisius won and drove Proetus from Argos; Proetus went to Lycia, married the king's daughter, and came back with a Lycian army to occupy Tiryns, which the Cyclopes had fortified for him. The brothers then divided the Argive land, Acrisius reigning at Argos and Proetus at Tiryns.",
       "sources": [
-        "apollodorus",
-        "pausanias"
+        "apollodorus"
       ],
-      "citation": "Bibliotheca 2.2.1; Description of Greece 2.16.2"
+      "citation": "Bibliotheca 2.2.1"
     },
     {
-      "text": "According to one tradition, it was Proetus who secretly seduced his niece Danae, sparking the final and most bitter phase of his feud with Acrisius. Ovid claims that Perseus eventually punished Proetus for usurping Acrisius' throne by showing him the Gorgon's head.",
+      "text": "Pausanias saw, on the road from Argos to Epidaurus, a building like a pyramid where Proetus and Acrisius fought for the throne, the first battle with shields; it ended, they say, in a draw and later a reconciliation, and the fallen of both sides share a common tomb. The sons of Abas divided the kingdom: Acrisius stayed at Argos, while Proetus took the Heraeum, Mideia, Tiryns and the Argive coast. The Cyclopes made his wall at Tiryns.",
+      "sources": [
+        "pausanias"
+      ],
+      "citation": "Description of Greece 2.16.2, 2.16.5, 2.25.7"
+    },
+    {
+      "text": "According to some, it was Proetus who seduced his niece Danae, and from this arose his quarrel with Acrisius. Ovid tells that Perseus later punished Proetus for seizing Acrisius' citadel by showing him the Gorgon's head.",
       "sources": [
         "apollodorus",
         "ovid"
       ],
-      "citation": "Bibliotheca 2.4.1; Metamorphoses 5.178"
+      "citation": "Bibliotheca 2.4.1; Metamorphoses 5.236–241"
     }
   ],
   "residences": [

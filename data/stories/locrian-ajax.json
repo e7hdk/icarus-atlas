@@ -13,17 +13,17 @@
       "hyginus",
       "pausanias"
     ],
-    "citation": "Hom. Il. 17.250–270; Od. 4.499–511; Apollod. Epit. 5.22, 6.6; Hyg. Fab. 116; Paus. 10.26.3, 10.31.1"
+    "citation": "Hom. Il. 17.245–257; Od. 4.499–511; Apollod. Epit. 5.22, 6.6; Hyg. Fab. 116; Paus. 10.26.3, 10.31.1"
   },
   "chapters": [
     {
       "title": "The second Ajax",
-      "text": "Homer knows two Aiantes in the host: Telamonian Ajax, bulwark of the Achaeans with his tower-shield, and this Ajax son of Oileus, lord of the Locrians over against sacred Euboea with forty black ships — Hyginus counts twenty under the nymph Rhene. He is the lighter, swifter fighter: in the slaughter by the ships he leapt on Cleobulus and smote him with his hilted sword until the blade grew warm with blood; when Patroclus fell, Odysseus shouted that every man must go forth unbidden, and swift Aias son of Oileus was first to come running through the battle.",
+      "text": "Homer knows two Aiantes in the host: Telamonian Ajax, bulwark of the Achaeans with his tower-shield, and this Ajax son of Oileus, lord of the Locrians over against sacred Euboea with forty black ships — Hyginus gives him twenty ships and makes the nymph Rhene his mother. He is the lighter, swifter fighter: in the slaughter by the ships he leapt on Cleobulus and smote him with his hilted sword until the blade grew warm with blood; when Patroclus fell, Menelaus, at the Telamonian's bidding, shouted that every man must go forth unbidden, and swift Aias son of Oileus was first to come running through the battle.",
       "sources": [
         "homer",
         "hyginus"
       ],
-      "citation": "Hom. Il. 2.527–535, 16.330–350, 17.250–270; Hyg. Fab. 97"
+      "citation": "Hom. Il. 2.527–535, 16.330–350, 17.245–257; Hyg. Fab. 97"
     },
     {
       "title": "The outrage at the Palladium",
@@ -55,16 +55,15 @@
     },
     {
       "title": "Burial on Myconos",
-      "text": "His body was washed up and buried by Thetis on Myconos — the level Cycladic isle east of Delos where some said he had been cast ashore before burial, since it was unlawful to die on Delos itself. The captain who had been swiftest to Patroclus' side never saw Opuntian Locris again; his end belongs to the Epic Cycle's bitter Returns, not to the honour the greater Ajax won by suicide on Troy's shore.",
+      "text": "His body was washed up and buried by Thetis on Myconos, the Cycladic isle beside Delos. The captain who had been swiftest to Patroclus' side never saw Opuntian Locris again; his end belongs to the Epic Cycle's bitter Returns, not to the honour the greater Ajax won by suicide on Troy's shore.",
       "sources": [
-        "apollodorus",
-        "hyginus"
+        "apollodorus"
       ],
-      "citation": "Apollod. Epit. 6.6; Hyg. Fab. 116, 276"
+      "citation": "Apollod. Epit. 6.6"
     },
     {
       "title": "Castaway among the dead",
-      "text": "Polygnotus painted the underworld at Delphi: among the heroes of Troy the Locrian Ajax appears as a shipwrecked man, brine forming a scurf on his skin — punishment visible even in the house of the dead. At Troy he had been first to the rescue; on the sea he was first among those the gods singled out for ruin. The nested episode on Cassandra at Mycenae carries her from the same outrage to the bath at Mycenae; here the story ends on the rocks and the island grave.",
+      "text": "Polygnotus painted the underworld at Delphi: among the heroes of Troy the Locrian Ajax appears as a shipwrecked man, brine forming a scurf on his skin — punishment visible even in the house of the dead. At Troy he had been first to the rescue; on the sea he was first among those the gods singled out for ruin. The nested episode on Cassandra at Mycenae carries her from the same outrage to her death at Mycenae; here the story ends on the rocks and the island grave.",
       "sources": [
         "pausanias"
       ],
@@ -72,12 +71,12 @@
     },
     {
       "title": "Not the Telamonian",
-      "text": "He must never be merged with Ajax son of Telamon, who took his own life when Odysseus won Achilles' arms — the nested episode on Ajax and the Arms tells the contest, the madness, and the sword on Troy's shore, and his shade in Hades would not speak to the Ithacan king. That greater Ajax died before the wooden horse; the Locrian perished on the Gyraean rocks for Cassandra. Two heroes, one name, two ruins on the long road home from Ilion — and only one of them left a tomb the Locrians would mourn with black sails and burning offerings on the sea.",
+      "text": "He must never be merged with Ajax son of Telamon, who took his own life when Odysseus won Achilles' arms — the nested episode on Ajax and the Arms tells the contest, the madness, and the sword on Troy's shore, and his shade in Hades would not speak to the Ithacan king. That greater Ajax died before the wooden horse; the Locrian perished on the Gyraean rocks for Cassandra. Two heroes, one name, two ruins: the Telamonian, alone of all who fell at Ilium, was laid in a coffin, and his grave is at Rhoeteum; the sea gave the Locrian to Thetis and Myconos.",
       "sources": [
         "homer",
         "apollodorus"
       ],
-      "citation": "Hom. Od. 11.543–567; Apollod. Epit. 5.5, 6.6"
+      "citation": "Hom. Od. 11.543–567; Apollod. Epit. 5.6–5.7, 6.6"
     }
   ],
   "cast": [
@@ -114,7 +113,7 @@
     {
       "id": "odysseus",
       "name": "Odysseus",
-      "role": "He who called him first to Patroclus' body"
+      "role": "The Ithacan whom the Telamonian's shade would not answer"
     },
     {
       "id": "patroclus",
@@ -124,7 +123,7 @@
     {
       "id": "menelaus",
       "name": "Menelaus",
-      "role": "He who told Proteus' tale of the wreck"
+      "role": "He who called the Achaeans to Patroclus' body, and told Proteus' tale of the wreck"
     },
     {
       "id": "proteus",
@@ -168,7 +167,7 @@
     {
       "source": "homer",
       "work": "Iliad",
-      "citation": "2.527–535, 16.330–350, 17.250–270"
+      "citation": "2.527–535, 16.330–350, 17.245–257"
     },
     {
       "source": "homer",
@@ -183,7 +182,7 @@
     {
       "source": "hyginus",
       "work": "Fabulae",
-      "citation": "116, 276"
+      "citation": "116"
     },
     {
       "source": "pausanias",

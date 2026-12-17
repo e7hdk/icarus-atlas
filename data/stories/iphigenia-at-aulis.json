@@ -36,7 +36,7 @@
     },
     {
       "title": "The false marriage",
-      "text": "On receipt of the oracle, Agamemnon sent Odysseus and Talthybius to Clytaemnestra at Mycenae and asked for Iphigenia, alleging a promise that he would give her to Achilles in reward for his military service. The king's deception bought the girl's journey to the camp: a bride's procession masking a sacrifice. Hyginus and Apollodorus agree on the lure; only the ending divides them. Clytaemnestra sent her daughter; Agamemnon set her beside the altar — and the memory of that sending would live in the bath at Mycenae when the Returns came home.",
+      "text": "On receipt of the oracle, Agamemnon sent Odysseus and Talthybius to Clytaemnestra and asked for Iphigenia, alleging a promise that he would give her to Achilles in reward for his military service. The king's deception bought the girl's journey to the camp: a bride's procession masking a sacrifice. Hyginus and Apollodorus agree on the lure, though not on the envoys: in Hyginus it is Odysseus, whose counsel had won the king over, who goes with Diomedes. Clytaemnestra sent her daughter, and Agamemnon set her beside the altar.",
       "sources": [
         "apollodorus",
         "hyginus"
@@ -55,7 +55,7 @@
     },
     {
       "title": "Whose daughter was she?",
-      "text": "Apollodorus and Hyginus make Iphigenia Agamemnon's daughter by Clytaemnestra — the genealogy the Epic Cycle and the Oresteia assume when the queen remembers Aulis in the bath. Pausanias preserves a local tradition at Hermione: Helen bore Iphigenia to Theseus and entrusted the child to Clytaemnestra, who brought her up as her own. The dispute is not whether she died or was snatched, but whose blood-line Artemis claimed — the house of Atreus alone, or a child of Theseus raised in Mycenae's halls.",
+      "text": "Apollodorus and Hyginus make Iphigenia Agamemnon's daughter by Clytaemnestra — the genealogy the Epic Cycle and the Oresteia assume. Pausanias preserves a local tradition at Hermione: Helen bore Iphigenia to Theseus and entrusted the child to Clytaemnestra, who brought her up as her own. The dispute is not whether she died or was snatched, but whose blood-line Artemis claimed — the house of Atreus alone, or a child of Theseus raised in Mycenae's halls.",
       "sources": [
         "apollodorus",
         "hyginus",
@@ -88,7 +88,7 @@
     {
       "id": "clytemnestra",
       "name": "Clytemnestra",
-      "role": "Mother who sent her and never forgave"
+      "role": "Mother who sent her to Aulis"
     },
     {
       "id": "chrysothemis",
@@ -113,7 +113,7 @@
     {
       "id": "odysseus",
       "name": "Odysseus",
-      "role": "Sent to fetch the girl from Mycenae"
+      "role": "Sent to fetch the girl from her mother"
     },
     {
       "id": "helen",

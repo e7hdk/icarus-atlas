@@ -140,3 +140,13 @@ Open the files directly in a browser.
 | `library-a-shelf.html` | **The Shelf** (the door) | Eleven works on a time line, oldest at the left. Each spine is as tall as its work is long, and its gilt level is the share of it some atlas fact cites. The sagas run beneath as threads, knotted at the works that tell them. Between Hesiod and Apollonius the shelf stands empty, and its label says why. Hover a spine, a thread or a teller's name; the *Iliad* and *Theogony* spines open the other two files |
 | `library-b-reading-room.html` | **The Reading Room** (one book) | *Iliad* 5 as if reached from a footnote on Aphrodite's codex: the cited lines 370–417 settle on a gold reading line. The Greek runs line by line beside Murray's English, and names link only when the atlas is sure who is meant. The margin shows what rests on the block being read: figures, ⚖ quarrels, the lines in the sky, stories and works on the Loom. A switch in the bar picks Greek, English or both; on a phone the margin becomes a bottom sheet |
 | `library-c-first-chaos.html` | ***First, Chaos*** (the flagship reading) | The galaxy goes dark. Scroll the *Theogony* and 232 figures ignite in Hesiod's order, with his parent lines drawing in. At the end the lens turns to Homer, the stars he never names sink back, and Aphrodite's line leaves Uranus for Zeus and Dione. `?beat=6` or `?beat=end` opens it part way; a phone splits the screen, the sky above and the poem below |
+
+## Logo concepts
+
+Three marks to replace the traced bitmap logo, all in the Aether Nebula palette with gold as jewelry. **Chosen: A, the Quill Star** (2026-12-10); the site's cuts of it are drawn by `scripts/draw-brand.tsx`. `logo-concepts.html` shows each alone, in the bar beside the wordmark, and as an icon down to 16px; the marks themselves are the SVG files in `logo/`.
+
+| File | Concept | Idea |
+|------|---------|------|
+| `logo/logo-a-quill-star.svg` | The Quill Star | Icarus's fallen feather as the teller's pen, its nib a star |
+| `logo/logo-b-alpha-dividers.svg` | The Alpha Dividers | An A (and a Λ) as a mapmaker's dividers: needle, feather, a star at the pivot |
+| `logo/logo-c-winged-galaxy.svg` | The Winged Galaxy | Two wings as the arms of a galaxy round a golden star |
