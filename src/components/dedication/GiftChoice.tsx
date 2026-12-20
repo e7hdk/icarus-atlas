@@ -12,6 +12,13 @@ const COUNTS = ['', 'One poem', 'Two poems', 'Three poems', 'Four poems', 'Five 
 export const giftNumeral = (index: number): string => NUMERALS[index] ?? String(index + 1);
 
 const wayClass = 'flex-1 border px-4 py-2.5 text-center font-display text-[10.5px] uppercase tracking-[0.2em] transition-all';
+const cardClass = 'flex flex-col border px-5 py-3.5 backdrop-blur-md sm:px-6 sm:py-5';
+/** Two in a row from a tablet up; a count that goes by threes stands three in a row where the screen has the width. */
+const PAIRS = 'max-w-[46rem]';
+const THREES = 'max-w-[46rem] lg:max-w-[69.5rem] lg:grid-cols-3';
+/** A last card with no pair stands in the middle, under the pair above it. */
+const LONE = 'sm:last:col-span-2 sm:last:mx-auto sm:last:w-[calc(50%-0.5rem)]';
+const LONE_OF_THREES = 'lg:last:col-span-1 lg:last:mx-0 lg:last:w-auto';
 
 /** A small padlock, for a gift still sealed. */
 function Padlock({ color }: { color: string }) {
@@ -57,10 +64,15 @@ export function GiftChoice({
   const clip: CSSProperties = { backgroundImage: `linear-gradient(90deg, ${dedication.from}, ${dedication.to})`, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' };
   const cards = [...gifts.map((gift) => ({ index: gift.index, gift })), ...sealed.map((index) => ({ index, gift: null }))].sort((a, b) => a.index - b.index);
   const count = cards.length;
+  const threes = count % 3 === 0;
+  const card = count > 1 && count % 2 === 1 ? `${cardClass} ${LONE}${threes ? ` ${LONE_OF_THREES}` : ''}` : cardClass;
 
   return (
-    <div className="fixed inset-0 z-40 flex flex-col items-center justify-end overflow-y-auto overscroll-contain px-5 pb-[max(7vh,3.2rem)] pt-20 motion-safe:animate-[gift-rise_1400ms_cubic-bezier(0.2,0.7,0.2,1)_500ms_both]">
+    <div className="fixed inset-0 z-40 flex flex-col items-center overflow-y-auto overscroll-contain px-5 pb-[max(7vh,3.2rem)] pt-16 sm:pt-20 motion-safe:animate-[gift-rise_1400ms_cubic-bezier(0.2,0.7,0.2,1)_500ms_both]">
       <div className="pointer-events-none fixed inset-x-0 bottom-0 h-[78vh] bg-gradient-to-t from-cosmos-deep/95 via-cosmos-deep/70 to-transparent" />
+      {/* The cards stand at the foot of the screen. On one too short for them they begin at its head and the screen
+          scrolls: what `justify-end` pushes out over the top cannot be scrolled to, so a spacer takes the room instead. */}
+      <div className="flex-1" aria-hidden />
       {/* On a phone the cards reach up to the star: where there is a greeting, it alone stands over them. */}
       <div className={`relative w-28 shrink-0 items-center gap-2.5 ${greeting ? 'hidden sm:flex' : 'flex'}`} aria-hidden>
         <span className="h-px flex-1" style={{ background: `linear-gradient(to right, transparent, ${dedication.from}99)` }} />
@@ -72,13 +84,13 @@ export function GiftChoice({
       </p>
       {greeting && <p className="relative text-center sm:mt-3 font-body text-[24px] italic text-aether [text-shadow:0_2px_22px_rgba(5,2,15,0.95)]">{greeting}</p>}
 
-      <ol className="relative mt-5 grid w-full max-w-[46rem] gap-3 sm:mt-7 sm:grid-cols-2 sm:gap-4">
+      <ol className={`relative mt-5 grid w-full gap-3 sm:mt-7 sm:grid-cols-2 sm:gap-4 ${threes ? THREES : PAIRS}`}>
         {cards.map(({ index, gift }) => {
           if (!gift) {
             return (
               <li
                 key={`sealed-${index}`}
-                className="flex flex-col border px-5 py-3.5 backdrop-blur-md sm:px-6 sm:py-5"
+                className={card}
                 style={{ borderColor: `${dedication.color}33`, background: 'rgb(9 5 28 / 0.62)' }}
               >
                 <div className="flex items-baseline justify-between gap-3">
@@ -112,7 +124,7 @@ export function GiftChoice({
           return (
             <li
               key={gift.index}
-              className="flex flex-col border px-5 py-3.5 backdrop-blur-md sm:px-6 sm:py-5"
+              className={card}
               style={{
                 borderColor: `${dedication.color}${isNew ? '8c' : '3d'}`,
                 background: 'rgb(9 5 28 / 0.62)',

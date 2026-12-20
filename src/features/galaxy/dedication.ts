@@ -17,6 +17,11 @@ export interface DoorGift {
    *  copy stays, for the first gift is the door's proof of its answer and the
    *  later ones share its key. */
   open?: string;
+  /** The gift's poem in English, under public/: a line for each line, naming
+   *  the same stars (src/features/dedication/english.ts). It stands in the
+   *  clear, so only a gift that is `open` may have one; its leaf then reads in
+   *  the original, in English, or in both side by side. */
+  english?: string;
   /** The music the gift is performed to, under public/: the performance keeps its time. */
   music?: string;
 }
@@ -89,8 +94,14 @@ export const DEDICATIONS: Readonly<Record<string, Dedication>> = {
       kept: 'It opens to her alone.',
       prompt: 'Then tell the sky the day you were born.',
       gifts: [
-        { sealed: '/dedication/talia.json', open: '/dedication/talia.open.json', music: '/audio/dawn-on-the-lyre.mp3' },
+        {
+          sealed: '/dedication/talia.json',
+          open: '/dedication/talia.open.json',
+          english: '/dedication/talia.en.json',
+          music: '/audio/dawn-on-the-lyre.mp3',
+        },
         { sealed: '/dedication/talia-2.json', music: '/audio/the-hanging-lyre-note.mp3' },
+        { sealed: '/dedication/talia-3.json', music: '/audio/the-last-warm-note.mp3' },
       ],
       stageSize: 2.4,
     },

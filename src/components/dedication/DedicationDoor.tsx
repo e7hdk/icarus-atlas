@@ -18,6 +18,7 @@ import { GiftMusic, type MusicRefusal } from '@/features/dedication/music';
 import { canUnseal, exportKey, importKey } from '@/features/dedication/seal';
 import { resetStage, stage } from '@/features/dedication/stage';
 import { useDoorStore } from '@/features/dedication/store';
+import { fetchEnglish, useGiftEnglish } from '@/features/dedication/useGiftEnglish';
 import { dedicationOf, type Dedication, type DedicationDoor as DoorConfig } from '@/features/galaxy/dedication';
 import { REFERENCE_SPACING } from '@/features/galaxy/spacing';
 import { useGalaxyStore } from '@/features/galaxy/store';
@@ -176,6 +177,8 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
     door.gifts.forEach((entry, index) => {
       if (kept || !anyOpen || entry.open) tuneFor(index);
     });
+    // The English of a gift open to all is sent for now, for its leaf.
+    fetchEnglish(door.gifts);
     const bless = () => music.current.forEach((tune) => tune?.bless());
     const gestures = ['pointerup', 'touchend', 'click', 'keydown'] as const;
     for (const gesture of gestures) window.addEventListener(gesture, bless, { capture: true });
@@ -393,6 +396,7 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
   const leave = useCallback(() => router.push(`/?fly=${starId}`), [router, starId]);
 
   const gift = chosen?.score ?? null;
+  const english = useGiftEnglish(chosen ? door.gifts[chosen.index] : undefined, gift);
   const several = door.gifts.length > 1;
   const others = !several ? undefined : door.gifts.length === 2 ? 'The other poem' : 'The other poems';
   /** The places of the gifts this visitor has not opened: sealed to them. */
@@ -456,6 +460,7 @@ function Stage({ sky, starId, dedication, door }: { sky: GalaxySky; starId: stri
       {phase === 'reading' && chosen && gift && (
         <GiftLeaf
           gift={gift}
+          english={english}
           dedication={dedication}
           characters={sky.characters}
           numeral={several ? giftNumeral(chosen.index) : undefined}

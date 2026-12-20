@@ -14,6 +14,16 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.9.6',
+    codename: 'A Third Gift',
+    date: '2026-12-20',
+    lines: [
+      'The door in the star keeps a third gift, sealed as the second is. The one answer opens it with the others, and a device that has been through the door before is shown which is new.',
+      'The first poem, open to all, may now be read in English beside the words it was written in: side by side on a wide page, under each line on a narrow one, or either alone. The choice is kept on the device.',
+      'The colophon in the atlas’s panel names the one its fire came from, and leads to her door.',
+    ],
+  },
+  {
     version: '0.9.5',
     codename: 'The Quill and the Record',
     date: '2026-12-17',

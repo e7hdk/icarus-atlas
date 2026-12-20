@@ -4,12 +4,19 @@ import { usePathname } from 'next/navigation';
 import { useState } from 'react';
 import type { LensId, Source } from '@/types/character';
 import { GlassPanel } from '@/components/ui/GlassPanel';
+import { Link } from '@/components/ui/Link';
+import { dedicationOf } from '@/features/galaxy/dedication';
 import { MAX_SPACING, MIN_SPACING } from '@/features/galaxy/spacing';
 import { useGalaxyStore } from '@/features/galaxy/store';
 import { useLandsStore } from '@/features/geo/lands-store';
 import { MAP_LAYER_IDS, MAP_LAYER_LABELS } from '@/features/geo/map-layers';
 import { APP_VERSION } from '@/lib/changelog';
 import { ChangelogPanel } from './ChangelogPanel';
+
+/** The atlas's maker, and the one its colophon names: her star's dedication
+ *  gives her name its colour and the way to her door. */
+const MAKER_HREF = 'https://github.com/e7hdk';
+const MUSE = dedicationOf('thalia-muse');
 
 const CONSENSUS: { id: LensId; name: string; note: string } = {
   id: 'consensus',
@@ -228,9 +235,31 @@ export function SettingsPanel({ sources, starCount }: { sources: Source[]; starC
             </button>
           </div>
           <p className="mt-3 font-body text-[13px] italic leading-relaxed text-aether-muted">
-            Created by <span className="text-aether">Mehmet Fatih Aksoy</span>,
+            Created by{' '}
+            <a
+              href={MAKER_HREF}
+              target="_blank"
+              rel="noreferrer"
+              className="py-1.5 text-aether underline-offset-[3px] transition-colors hover:text-white hover:underline"
+            >
+              Mehmet Fatih Aksoy
+            </a>
+            ,
             <br />
-            with the Muses&rsquo; fire and a mortal&rsquo;s devotion.
+            with{' '}
+            {MUSE?.door ? (
+              <Link
+                href={MUSE.door.route}
+                onClick={() => setOpen(false)}
+                className="py-1.5 underline-offset-[3px] transition-[filter] hover:underline hover:brightness-110"
+                style={{ color: MUSE.color }}
+              >
+                Talia
+              </Link>
+            ) : (
+              'Talia'
+            )}
+            &rsquo;s fire and a mortal&rsquo;s devotion.
           </p>
         </footer>
       </GlassPanel>

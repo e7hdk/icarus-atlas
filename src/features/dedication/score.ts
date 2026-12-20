@@ -111,6 +111,8 @@ export const giftSchema = z.object({
   signature: z.string().optional(),
   /** The poem, line by line, with its star names marked. */
   poem: z.array(z.string().min(1)).min(1),
+  /** The lines that open a stanza after the first (1-based), where the poem is written in stanzas. */
+  stanzas: z.array(z.number().int().min(2)).optional(),
   /** When each line is spoken: `n` is its index in the poem, null a silence. */
   track: z.array(z.object({ t: z.number().min(0), n: z.number().int().min(0).nullable() })).min(1),
   /** Where the movements begin, for the thread of progress. */
@@ -166,6 +168,7 @@ export class ScoreBuilder {
   private now = 0;
   private rate = 1;
   private readonly poem: string[] = [];
+  private readonly stanzas: number[] = [];
   private readonly track: GiftScore['track'] = [];
   private readonly marks: number[] = [];
   private readonly cues: Cue[] = [];
@@ -198,6 +201,12 @@ export class ScoreBuilder {
   hush(seconds: number): this {
     this.track.push({ t: this.now, n: null });
     this.now += seconds;
+    return this;
+  }
+
+  /** A stanza ends here: the next line of the poem opens a new one. */
+  stanza(): this {
+    if (this.poem.length > 0) this.stanzas.push(this.poem.length + 1);
     return this;
   }
 
@@ -245,6 +254,7 @@ export class ScoreBuilder {
       v: 1,
       ...meta,
       poem: this.poem,
+      ...(this.stanzas.length > 0 ? { stanzas: this.stanzas } : {}),
       track: this.track,
       marks: this.marks,
       cues: [...this.cues].sort((a, b) => a.t - b.t),
