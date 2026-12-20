@@ -1,8 +1,9 @@
 'use client';
 
-import { useMemo, type CSSProperties } from 'react';
+import { useMemo, useSyncExternalStore, type CSSProperties } from 'react';
 import { Link } from '@/components/ui/Link';
 import { glowColorOf, type Dedication } from '@/features/galaxy/dedication';
+import { LEAF_LANGUAGES, ORIGINAL_LANG, keptLeafLanguage } from '@/features/dedication/language';
 import { lineSpans, type GiftScore } from '@/features/dedication/score';
 import type { CharacterType, SkyCharacter } from '@/types/character';
 
@@ -12,9 +13,13 @@ const doorClass =
 /** The poem as it stays: one leaf, set as the Library sets its books, every
  *  fifth line numbered in the margin as an edition numbers them. A star's name
  *  keeps its star's colour and leads to its codex; the passages the poem
- *  echoes are listed under it, each a way into the Library. */
+ *  echoes are listed under it, each a way into the Library. Where the gift has
+ *  an English, the leaf is read in the original, in English, or in both: a row
+ *  to a line, the English beside the line it renders (under it where the
+ *  screen is narrow). A poem written in stanzas keeps the space between them. */
 export function GiftLeaf({
   gift,
+  english,
   dedication,
   characters,
   numeral,
@@ -24,6 +29,8 @@ export function GiftLeaf({
   onLeave,
 }: {
   gift: GiftScore;
+  /** The poem in English, line for line, where the gift has one. */
+  english?: readonly string[] | null;
   dedication: Dedication;
   characters: SkyCharacter[];
   /** The gift's numeral, where the door keeps more than one. */
@@ -36,6 +43,11 @@ export function GiftLeaf({
 }) {
   const types = useMemo(() => new Map<string, CharacterType>(characters.map((character) => [character.id, character.type])), [characters]);
   const clip: CSSProperties = { backgroundImage: `linear-gradient(90deg, ${dedication.from}, ${dedication.to})`, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' };
+  // The reader's language, where there is an English to choose: kept on the device, both until chosen.
+  const kept = useSyncExternalStore(keptLeafLanguage.subscribe, keptLeafLanguage.read, () => null);
+  const shown = english ? (kept ?? 'both') : undefined;
+  // The lines that open a stanza, where the poem is written in stanzas.
+  const stanzas = useMemo(() => new Set(gift.stanzas ?? []), [gift.stanzas]);
 
   const name = (ref: string, text: string, key: number) => {
     if (ref === '@muses') return <span key={key} className="gift-name-muses">{text}</span>;
@@ -53,7 +65,7 @@ export function GiftLeaf({
   return (
     <div className="fixed inset-0 z-40 overflow-y-auto overscroll-contain motion-safe:animate-[gift-veil-in_900ms_ease-out_both]">
       <div className="pointer-events-none fixed inset-0 bg-cosmos-deep/80" />
-      <article className="gift-leaf" style={{ '--leaf-from': dedication.from, '--leaf-to': dedication.to } as CSSProperties}>
+      <article className="gift-leaf" data-shown={shown} style={{ '--leaf-from': dedication.from, '--leaf-to': dedication.to, '--leaf-color': dedication.color } as CSSProperties}>
         <header className="flex flex-col items-center">
           <div className="flex w-28 items-center gap-2.5" aria-hidden>
             <span className="h-px flex-1" style={{ background: `linear-gradient(to right, transparent, ${dedication.from}99)` }} />
@@ -66,10 +78,34 @@ export function GiftLeaf({
           {numeral && <p className="mt-3 font-display text-[12px] tracking-[0.34em] text-aether-faint">{numeral}</p>}
         </header>
 
-        <ol className="gift-poem">
+        {shown && (
+          <div className="gift-language" role="group" aria-label="Language of the poem">
+            {LEAF_LANGUAGES.map((choice) => (
+              <button
+                key={choice.key}
+                type="button"
+                aria-pressed={shown === choice.key}
+                onClick={() => keptLeafLanguage.keep(choice.key)}
+                lang={choice.key === 'original' ? ORIGINAL_LANG : undefined}
+              >
+                {choice.label}
+              </button>
+            ))}
+          </div>
+        )}
+
+        {/* Keyed by the language: the poem comes in anew when the reader changes it. */}
+        <ol key={shown ?? 'original'} className="gift-poem">
           {gift.poem.map((line, index) => (
-            <li key={index} data-n={(index + 1) % 5 === 0 ? index + 1 : undefined}>
-              {lineSpans(line).map((span, at) => (span.ref ? name(span.ref, span.text, at) : span.text))}
+            <li key={index} data-n={(index + 1) % 5 === 0 ? index + 1 : undefined} data-stanza={stanzas.has(index + 1) ? '' : undefined}>
+              <span className="gift-original" lang={ORIGINAL_LANG}>
+                {lineSpans(line).map((span, at) => (span.ref ? name(span.ref, span.text, at) : span.text))}
+              </span>
+              {english && (
+                <span className="gift-english" lang="en">
+                  {lineSpans(english[index]).map((span, at) => (span.ref ? name(span.ref, span.text, at) : span.text))}
+                </span>
+              )}
             </li>
           ))}
         </ol>
@@ -77,7 +113,7 @@ export function GiftLeaf({
         {gift.signature && <p className="gift-signature">{gift.signature}</p>}
 
         {gift.notes.length > 0 && (
-          <section className="mt-12 border-t border-white/10 pt-7">
+          <section className="gift-echoes mt-12 border-t border-white/10 pt-7">
             <h2 className="text-center font-display text-[10px] uppercase tracking-[0.3em] text-aether-faint">What it echoes</h2>
             <ul className="mt-5 space-y-3">
               {gift.notes.map((note) => {

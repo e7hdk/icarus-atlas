@@ -4,16 +4,26 @@ import type { StagePiece } from '@/features/dedication/director';
 import type { Dedication } from '@/features/galaxy/dedication';
 import type { Vec3 } from '@/features/galaxy/layout';
 import { Arrow } from './Arrow';
+import { Bolt } from './Bolt';
 import { Braid } from './Braid';
 import { Chain } from './Chain';
+import { Eagle } from './Eagle';
+import { Ember } from './Ember';
 import { Eyes } from './Eyes';
 import { Fall } from './Fall';
 import { Frost } from './Frost';
 import { Guest } from './Guest';
+import { Mirage } from './Mirage';
 import { NameInStars } from './NameInStars';
+import { Petrify } from './Petrify';
 import { Road } from './Road';
 import { Scales } from './Scales';
+import { Serpents } from './Serpents';
+import { Shards } from './Shards';
+import { Shatter } from './Shatter';
+import { Spell } from './Spell';
 import { Stone } from './Stone';
+import { Visit } from './Visit';
 import { Wave } from './Wave';
 import { Wheel } from './Wheel';
 
@@ -52,6 +62,26 @@ export function StagePieces({ pieces, positions, dedication }: { pieces: StagePi
             return <Stone key={key} piece={piece} positions={positions} />;
           case 'road':
             return <Road key={key} piece={piece} positions={positions} dedication={dedication} />;
+          case 'ember':
+            return <Ember key={key} piece={piece} positions={positions} />;
+          case 'shards':
+            return <Shards key={key} piece={piece} positions={positions} />;
+          case 'spell':
+            return <Spell key={key} piece={piece} positions={positions} />;
+          case 'eagle':
+            return <Eagle key={key} piece={piece} positions={positions} />;
+          case 'bolt':
+            return <Bolt key={key} piece={piece} positions={positions} />;
+          case 'shatter':
+            return <Shatter key={key} piece={piece} positions={positions} />;
+          case 'petrify':
+            return <Petrify key={key} piece={piece} positions={positions} />;
+          case 'serpents':
+            return <Serpents key={key} piece={piece} positions={positions} />;
+          case 'mirage':
+            return <Mirage key={key} piece={piece} positions={positions} dedication={dedication} />;
+          case 'visit':
+            return <Visit key={key} piece={piece} positions={positions} dedication={dedication} />;
           default:
             return null;
         }

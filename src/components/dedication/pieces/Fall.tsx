@@ -7,12 +7,13 @@ import { pieceNumber, type StagePiece } from '@/features/dedication/director';
 import { stage } from '@/features/dedication/stage';
 import { ease, scatter } from './Sprites';
 
-/** What falls through the whole sky: snow, slow and swaying, or rain, in long
- *  streaks. It falls round the camera wherever the camera stands, so no shot
- *  leaves it behind; every flake and drop is placed by the stage's time alone,
- *  so a hold stills it in the air and a step back puts it where it was.
+/** What falls through the whole sky: snow, slow and swaying, rain, in long
+ *  streaks, or sand, driven sideways on a wind and hardly sinking. It falls
+ *  round the camera wherever the camera stands, so no shot leaves it behind;
+ *  every flake and drop is placed by the stage's time alone, so a hold stills
+ *  it in the air and a step back puts it where it was.
  *
- *  `kind`: 'snow' or 'rain'. `rise`, `set`: seconds it takes to come and to
+ *  `kind`: 'snow', 'rain' or 'sand'. `rise`, `set`: seconds it takes to come and to
  *  pass. `gain`: its light. `warmAt`: seconds from the start at which a rain
  *  begins to turn from silver to gold (`warmOver` seconds it takes). */
 
@@ -76,11 +77,12 @@ void main() {
 const KINDS = {
   snow: { count: 1700, box: 70, speed: 3.4, length: 0.8, width: 0.8, vary: 1, sway: 1.5, slant: 0.05, round: 1, cold: '#bcd9ff', warm: '#bcd9ff', gain: 0.72 },
   rain: { count: 2600, box: 64, speed: 78, length: 4.2, width: 0.07, vary: 0, sway: 0, slant: 0.1, round: 0, cold: '#a9cdfb', warm: '#f9c79a', gain: 0.8 },
+  sand: { count: 2400, box: 62, speed: 7, length: 1.3, width: 0.09, vary: 1, sway: 0.9, slant: 4.2, round: 0, cold: '#e9c78d', warm: '#e9c78d', gain: 0.55 },
 } as const;
 
 export function Fall({ piece }: { piece: StagePiece }) {
   const mesh = useRef<THREE.InstancedMesh>(null);
-  const kind = piece.params?.kind === 'rain' ? KINDS.rain : KINDS.snow;
+  const kind = piece.params?.kind === 'rain' ? KINDS.rain : piece.params?.kind === 'sand' ? KINDS.sand : KINDS.snow;
   const rise = pieceNumber(piece, 'rise', 4);
   const set = pieceNumber(piece, 'set', 4);
   const gain = pieceNumber(piece, 'gain', kind.gain);

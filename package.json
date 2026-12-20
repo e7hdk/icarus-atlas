@@ -59,7 +59,8 @@
     "library:ovid-lineation": "tsx scripts/library-ovid-lineation.ts",
     "library:theogony-candidates": "tsx scripts/library-theogony-candidates.ts",
     "quarrels:doc": "tsx scripts/quarrels-doc.ts",
-    "seal-dedication": "tsx scripts/seal-dedication.ts"
+    "seal-dedication": "tsx scripts/seal-dedication.ts",
+    "validate-dedications": "tsx scripts/validate-dedications.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.7",

@@ -12,7 +12,11 @@ import { ease } from './Sprites';
  *  round a depth that gives none back, as a black hole is seen. They open as
  *  eyes open, a line of light that parts into an almond, and now and then they
  *  close for an instant. They hang before the camera, not in the galaxy:
- *  wherever the camera turns, they are still there. */
+ *  wherever the camera turns, they are still there.
+ *
+ *  `open`, `fade`: seconds they take to open and to go. `wide`: how far they
+ *  open (1: wide; less is a narrowed look). `slant`: how far their outer
+ *  corners are raised, in radians (more is a harder look). */
 
 const EYE_VERT = /* glsl */ `
 varying vec2 vP;
@@ -85,6 +89,8 @@ export function Eyes({ piece, dedication }: { piece: StagePiece; dedication: Ded
   const rightLight = useRef<THREE.ShaderMaterial>(null);
   const opening = pieceNumber(piece, 'open', 2.8);
   const closing = pieceNumber(piece, 'fade', 2.6);
+  const wide = pieceNumber(piece, 'wide', 1);
+  const slant = pieceNumber(piece, 'slant', 0.075);
 
   const materialArgs = useMemo(() => {
     const from = new THREE.Color(dedication.from);
@@ -136,15 +142,15 @@ export function Eyes({ piece, dedication }: { piece: StagePiece; dedication: Ded
     const sway = Math.sin(stage.time * 0.23) * reach * 0.04;
     left.current.position.set(-apart + sway, height, -depth);
     right.current.position.set(apart + sway, height, -depth);
-    left.current.rotation.z = -0.075;
-    right.current.rotation.z = 0.075;
+    left.current.rotation.z = -slant;
+    right.current.rotation.z = slant;
     left.current.scale.setScalar(reach * 2);
     right.current.scale.setScalar(reach * 2);
     // The gaze wanders a very little, both eyes together.
     const gazeX = 0.035 * Math.sin(stage.time * 0.41) + 0.02 * Math.sin(stage.time * 0.97 + 1.3);
     const gazeY = 0.02 * Math.sin(stage.time * 0.53 + 0.7);
 
-    let open = ease(since / opening);
+    let open = wide * ease(since / opening);
     for (const blink of BLINKS) {
       const at = since - blink;
       if (at > 0 && at < 0.5) open *= 1 - 0.94 * Math.sin((Math.PI * at) / 0.5) ** 2;

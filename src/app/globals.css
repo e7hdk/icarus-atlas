@@ -743,11 +743,98 @@ html.voyage-hide-scrollbar::-webkit-scrollbar {
   line-height: 1.72;
   color: rgb(241 245 249 / 0.94);
 }
-/* a line that wraps hangs under its own beginning */
+/* A row to a line: the line as it was written and, where the gift has an
+   English (features/dedication/english.ts), the English beside it. */
 .gift-poem li {
   position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: baseline;
+}
+/* a poem written in stanzas keeps the space between them */
+.gift-poem li[data-stanza] {
+  margin-top: 1.15em;
+}
+/* a line that wraps hangs under its own beginning */
+.gift-original,
+.gift-english {
   padding-left: 1.2em;
   text-indent: -1.2em;
+}
+.gift-english {
+  font-size: 0.875em;
+  font-style: italic;
+  color: rgb(178 186 206 / 0.94);
+}
+/* a star's name burns a little lower beside its own line */
+.gift-english a,
+.gift-english span {
+  opacity: 0.86;
+}
+/* Both: the leaf opens wide enough for the two to stand side by side, no line of either broken. */
+.gift-leaf[data-shown='both'] {
+  width: min(94vw, 70rem);
+}
+[data-shown='both'] .gift-poem li {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2.4rem;
+}
+[data-shown='original'] .gift-english,
+[data-shown='english'] .gift-original {
+  display: none;
+}
+/* English alone is read as the poem is, on a leaf cut to its longer lines. */
+.gift-leaf[data-shown='english'] {
+  width: min(92vw, 45rem);
+}
+[data-shown='english'] .gift-english {
+  font-size: 1em;
+  font-style: normal;
+  color: inherit;
+}
+[data-shown='english'] .gift-english a,
+[data-shown='english'] .gift-english span {
+  opacity: 1;
+}
+/* What stands under the poem keeps the measure of the single leaf. */
+.gift-echoes {
+  margin-inline: auto;
+  max-width: 33.4rem;
+}
+/* The reader's language, under the title. */
+.gift-language {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin: 1.8rem 0 0;
+}
+.gift-language button {
+  border: 1px solid var(--color-glass-border);
+  padding: 6px 14px;
+  font-family: var(--font-display);
+  font-size: 9.5px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-aether-muted);
+  transition: color 220ms ease, border-color 220ms ease, background-color 220ms ease;
+}
+.gift-language button:hover {
+  border-color: rgb(255 255 255 / 0.3);
+  color: var(--color-aether);
+}
+.gift-language button[aria-pressed='true'] {
+  border-color: color-mix(in srgb, var(--leaf-color) 45%, transparent);
+  background: color-mix(in srgb, var(--leaf-color) 8%, transparent);
+  color: var(--leaf-color);
+}
+.gift-language + .gift-poem {
+  margin-top: 2rem;
+}
+/* the poem comes in anew when the reader changes its language */
+@media (prefers-reduced-motion: no-preference) {
+  [data-shown] .gift-poem {
+    animation: gift-veil-in 520ms ease-out both;
+  }
 }
 .gift-poem li[data-n]::before {
   content: attr(data-n);
@@ -781,9 +868,25 @@ html.voyage-hide-scrollbar::-webkit-scrollbar {
     transition: opacity 600ms ease;
   }
 }
+/* A screen too narrow for two columns of unbroken verse: the English goes under each line. */
+@media (max-width: 1179px) {
+  .gift-leaf[data-shown='both'] {
+    width: min(92vw, 41rem);
+  }
+  [data-shown='both'] .gift-poem li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  [data-shown='both'] .gift-english {
+    margin-bottom: 0.62em;
+    line-height: 1.5;
+  }
+}
 @media (max-width: 520px) {
   .gift-leaf {
     padding-inline: 1rem;
+  }
+  .gift-language button {
+    padding: 9px 15px;
   }
   .gift-poem {
     padding-left: 1.6rem;
